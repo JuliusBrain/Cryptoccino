@@ -1,118 +1,100 @@
 {
-  "generated": "2026-11-28T17:37:46.260715+00:00",
-  "ts": 1795887466,
+  "generated": "2026-11-28T23:44:15.456923+00:00",
+  "ts": 1795909455,
   "market": [
     {
-      "headline": "Keel Infrastructure sells entire Bitcoin treasury worth $192M",
-      "take": "Keel Infrastructure sells entire Bitcoin treasury worth $192M",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/keel-infrastructure-sells-bitcoin-treasury/"
+      "headline": "Trumps\u2019 Crypto Token Sinks 50% as Billionaire Ups Attack",
+      "take": "Trump-backed crypto token fell fifty percent as billionaire escalates criticism",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack"
     },
     {
-      "headline": "Ripple\u2019s RLUSD stablecoin hits record supply as XRP slips below $1",
-      "take": "Ripple's RLUSD stablecoin hits record supply as XRP slips",
+      "headline": "More Americans own Bitcoin than ETFs, says Bloomberg\u2019s Eric Balchunas",
+      "take": "More Americans own Bitcoin directly than through ETFs, survey shows",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ripple-rlusd-record-supply-xrp-below-1/"
+      "link": "https://cryptobriefing.com/more-americans-own-bitcoin-than-etfs/"
     },
     {
       "headline": "Tether adds about $10M in Bitdeer stock after an 87% slide",
-      "take": "Tether adds $10M in Bitdeer stock after 87% decline",
+      "take": "Tether adds ten million dollars in Bitdeer stock after eighty-seven percent decline",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/tether-buys-10m-bitdeer-stock-after-drop/"
     },
     {
-      "headline": "Bitcoin sentiment hits new low as Jeff Park calls this cycle his toughest yet",
-      "take": "Bitcoin sentiment hits new low amid market downturn cycle",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-sentiment-new-low-jeff-park/"
-    },
-    {
-      "headline": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "take": "Trump-linked crypto token WLFI plunges 50% to record lows",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
-    }
-  ],
-  "business": [
-    {
       "headline": "BNB Chain tops four real-world asset metrics as RWA market cap hits $6.1B",
-      "take": "BNB Chain leads real-world asset metrics as market hits $6.1B",
+      "take": "BNB Chain leads real-world asset metrics as market cap reaches six-point-one billion",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/bnb-chain-rwa-market-cap-6-billion/"
     },
     {
-      "headline": "Plume\u2019s US arm secures broker-dealer registration to build out onchain finance",
-      "take": "Plume's US arm secures broker-dealer registration for onchain finance",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/plume-broker-dealer-registration-onchain-finance/"
-    },
-    {
-      "headline": "CoreWeave revenue more than doubles as Nvidia props up the AI cloud",
-      "take": "CoreWeave revenue more than doubles amid strong AI cloud demand",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coreweave-revenue-doubles-nvidia-backing/"
-    },
-    {
-      "headline": "Centrifuge\u2019s JAAA fills 91% of expanded Aave Horizon cap in three days",
-      "take": "Centrifuge's JAAA fills 91% of expanded Aave Horizon cap quickly",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/centrifuge-jaaa-aave-horizon-cap-91-percent/"
-    },
-    {
       "headline": "Anthropic shares tested in first weekend of 24/7 trading",
-      "take": "Anthropic shares tested in first weekend of 24/7 trading",
+      "take": "Anthropic shares tested in first weekend of continuous trading availability",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/anthropic-shares-first-weekend-24-7-trading/"
     }
   ],
-  "security": [
+  "business": [
     {
-      "headline": "Binance taps SAFU and futures insurance fund after $6.3B hack",
-      "take": "Binance taps SAFU and futures insurance fund after $6.3B hack",
+      "headline": "XRP Ledger\u2019s LendingProtocol amendment could go live Dec. 11",
+      "take": "XRP Ledger's LendingProtocol amendment could activate December eleventh",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/binance-safu-futures-fund-6-3b-hack/"
+      "link": "https://cryptobriefing.com/xrp-ledger-lendingprotocol-amendment-dec-11/"
     },
     {
-      "headline": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
-      "take": "Bybit's $1.4 billion hack postmortem remains undisclosed to public",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
+      "headline": "Stacks lets institutions earn yield on Bitcoin without moving it off layer 1",
+      "take": "Stacks enables institutions to earn Bitcoin yield without moving funds off-chain",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/stacks-institutions-stake-bitcoin-layer-1/"
+    },
+    {
+      "headline": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
+      "take": "Anthropic set for Nasdaq-100 inclusion, exposing QQQ fund to artificial intelligence",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/anthropic-nasdaq-100-inclusion-qqq/"
+    },
+    {
+      "headline": "Oklo teams up with Nvidia and Los Alamos on AI-powered nuclear fuel research",
+      "take": "Oklo partners with Nvidia and Los Alamos on AI-powered nuclear fuel research",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/oklo-nvidia-los-alamos-nuclear-fuel-ai/"
+    },
+    {
+      "headline": "Bank of Japan explores blockchain integration with stablecoins, tokenized finance",
+      "take": "Bank of Japan explores blockchain integration with stablecoins and tokenized finance",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bank-of-japan-explores-blockchain-integration-with-stablecoins-tokenized-finance/"
+    }
+  ],
+  "security": [
+    {
+      "headline": "Bybit declines to publish full postmortem of $1.4B hack",
+      "take": "Bybit declines to publish full postmortem of fourteen-hundred-million-dollar exchange hack",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bybit-declines-publish-hack-postmortem/"
     },
     {
       "headline": "Bitcoin wallet from 2010 wakes up, sparks AI hacking fears",
-      "take": "Bitcoin wallet from 2010 wakes up, sparks AI hacking concerns",
+      "take": "Bitcoin wallet from two-thousand-ten wakes up, sparks artificial intelligence hacking concerns",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/2010-bitcoin-wallet-ai-hacking-fears/"
-    },
-    {
-      "headline": "CZ says crypto leaders are discussing a security alliance after Binance\u2019s $6.3 billion hack",
-      "take": "CZ says crypto leaders discussing security alliance after major hack",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/binance-hack-cz-crypto-security-alliance/"
     }
   ],
   "policy": [
     {
-      "headline": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "take": "Bank of Japan explores stablecoins and tokenized finance integration",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
+      "headline": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "take": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607"
     },
     {
-      "headline": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "take": "ASEAN+3 agrees initiative to explore crypto payments cooperation",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Indonesia outlines three-part response to US AI chip export controls",
-      "take": "Indonesia outlines three-part response to US AI chip export controls",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/indonesia-response-us-ai-chip-export-controls/"
+      "headline": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "take": "Latvia's central bank pushes back on bitcoin reserve plans, cautious on tokenization",
+      "source": "coindesk",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
     },
     {
       "headline": "US rising debt may force Fed to reconsider monetary policy in 2026",
-      "take": "US rising debt may force Federal Reserve to reconsider policy",
+      "take": "Rising US debt may force Federal Reserve to reconsider monetary policy in 2026",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/us-rising-debt-may-force-fed-to-reconsider-monetary-policy-in-2026/"
     }

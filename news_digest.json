@@ -1,102 +1,96 @@
 {
-  "generated": "2026-11-30T00:25:08.002627+00:00",
-  "ts": 1795998308,
+  "generated": "2026-11-30T13:54:50.782719+00:00",
+  "ts": 1796046890,
   "market": [
     {
-      "headline": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "take": "Bitcoin ETFs saw record monthly outflows of $5.5 billion in November",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+      "headline": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
+      "take": "Bitcoin holding near $59,000, tracking worst month since mid-2022",
+      "source": "coindesk",
+      "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
     },
     {
-      "headline": "Over $317 million in crypto positions liquidated in 24 hours",
-      "take": "Over $317 million in crypto positions liquidated within a single day",
+      "headline": "Bitcoin put/call ratio hits highest levels since May 2021",
+      "take": "Bitcoin put/call ratio hits highest levels since May 2021",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-liquidations-317-million-24-hours/"
+      "link": "https://cryptobriefing.com/bitcoin-put-call-ratio-exceeds-2022-highs/"
     },
     {
-      "headline": "Binance founder CZ says this bear market is milder than previous ones",
-      "take": "CZ says current bear market appears milder than previous cryptocurrency downturns",
+      "headline": "Jefferies upgrades Coinbase to Buy with $151 price target",
+      "take": "Jefferies upgrades Coinbase to Buy with $151 price target",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cz-says-bear-market-milder-than-previous/"
+      "link": "https://cryptobriefing.com/jefferies-upgrades-coinbase-buy-151-target/"
     },
     {
-      "headline": "Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030",
-      "take": "Coinbase CEO suggests Bitcoin may have bottomed, projects $400k by 2030",
+      "headline": "230,000 BTC sit in exposed exchange wallets, and three platforms hold most of it",
+      "take": "230,000 BTC sit in exposed exchange wallets across three platforms",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/"
+      "link": "https://cryptobriefing.com/230k-btc-exposed-exchange-wallets-glassnode/"
     },
     {
-      "headline": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
-      "take": "Nasdaq 100 and copper prices hit highest correlation since 2012",
+      "headline": "Tokenized fund market cap on XRP Ledger surges 10.2x to $3.2B",
+      "take": "Tokenized fund market cap on XRP Ledger surges 10.2x to $3.2B",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nasdaq-100-copper-correlation-highest-since-2012/"
+      "link": "https://cryptobriefing.com/xrp-ledger-tokenized-fund-market-cap-3-2b/"
     }
   ],
   "business": [
     {
-      "headline": "Aptos accepts AIP-137 to enable post-quantum signatures for accounts",
-      "take": "Aptos enables post-quantum cryptographic signatures for user accounts",
+      "headline": "Strategy buys 1,195 Bitcoin ahead of MSCI index exclusion",
+      "take": "Strategy purchases 1,195 Bitcoin ahead of MSCI index exclusion",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/aptos-aip-137-post-quantum-signatures/"
+      "link": "https://cryptobriefing.com/strategy-buys-1195-bitcoin-ahead-of-msci-index-exclusion/"
     },
     {
-      "headline": "CEVA reports record AI licensing revenue, projects all-time high Q4",
-      "take": "CEVA reports record AI licensing revenue, projects all-time high Q4",
+      "headline": "MARA closes $1.5 billion Long Ridge Energy deal, lifting owned power capacity over 300%",
+      "take": "MARA closes $1.5B Long Ridge Energy deal, lifts power capacity 300%",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ceva-record-ai-licensing-q4-guidance/"
+      "link": "https://cryptobriefing.com/mara-completes-long-ridge-energy-acquisition/"
     },
     {
-      "headline": "Fidelity\u2019s Matthew Horn warns asset managers that delaying onchain moves could cost them",
-      "take": "Fidelity asset managers warned delaying onchain moves could cost them competitively",
+      "headline": "BitMine adds 7,640 ETH, pushing its stash to 6.09 million",
+      "take": "BitMine adds 7,640 ETH, bringing stash to 6.09 million",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fidelity-matthew-horn-onchain-asset-managers/"
+      "link": "https://cryptobriefing.com/bitmine-acquires-7640-eth-holdings-6-09m/"
     },
     {
-      "headline": "Belden signs $100M fiber supply contract for AI data centers",
-      "take": "Belden signs $100 million fiber supply contract for AI data centers",
+      "headline": "CoreWeave launches $4.3B GPU-backed loan ahead of Nov. 30 investor call",
+      "take": "CoreWeave launches $4.3B GPU-backed loan ahead of investor call",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/belden-100m-fiber-contract-ai-data-centers/"
+      "link": "https://cryptobriefing.com/coreweave-4-3b-gpu-financing-loan/"
     },
     {
-      "headline": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens",
-      "take": "Micron and SK Hynix post roughly 80% margins as AI memory demand surges",
+      "headline": "Hyperliquid adds Bitfinex as a spot oracle source in next upgrade",
+      "take": "Hyperliquid adds Bitfinex as spot oracle source in next upgrade",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/micron-sk-hynix-80-percent-margins-ai-memory/"
+      "link": "https://cryptobriefing.com/hyperliquid-adds-bitfinex-spot-oracle-source/"
     }
   ],
   "security": [
     {
-      "headline": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-      "take": "Leading cryptographers launch group for disclosing cryptographic research breakthroughs",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+      "headline": "CertiK reports $266M lost to exploits and phishing in November",
+      "take": "CertiK reports $266M lost to exploits and phishing in November",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/certik-november-exploits-phishing-losses/"
+    },
+    {
+      "headline": "Cryptographer Kaepora says Claude found a major cryptography result, and RSA is not the target",
+      "take": "Cryptographer says Claude found major cryptography result, RSA not target",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/kaepora-claude-cryptography-result-anthropic/"
     }
   ],
   "policy": [
     {
-      "headline": "Nvidia halts Southeast Asia orders amid US export controls: Semafor",
-      "take": "Nvidia halts Southeast Asia orders amid US export control enforcement actions",
+      "headline": "Anthropic\u2019s Amodei outlines five principles for frontier AI laws",
+      "take": "Anthropic CEO outlines five principles for frontier AI laws",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-halts-southeast-asia-orders-amid-us-export-controls-semafor/"
+      "link": "https://cryptobriefing.com/anthropic-amodei-principles-frontier-ai-laws/"
     },
     {
-      "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "take": "Russia's crypto pivot shows sanctions effective as evasion networks continue evolving",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
-    },
-    {
-      "headline": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens",
-      "take": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nevis-1-billion-tax-free-crypto-zone/"
-    },
-    {
-      "headline": "Prediction market court moves will take some time: State of Crypto",
-      "take": "Prediction market court moves will take considerable time to resolve",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+      "headline": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+      "take": "RUSI warns lagging governments risk becoming part of crypto crime threat",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi"
     }
   ]
 }

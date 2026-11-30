@@ -1,96 +1,102 @@
 {
-  "generated": "2026-11-29T17:57:01.678710+00:00",
-  "ts": 1795975021,
+  "generated": "2026-11-30T00:25:08.002627+00:00",
+  "ts": 1795998308,
   "market": [
     {
       "headline": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "take": "Bitcoin ETFs saw record monthly outflows of $5.5B in November",
+      "take": "Bitcoin ETFs saw record monthly outflows of $5.5 billion in November",
       "source": "decrypt",
       "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
     },
     {
-      "headline": "Nvidia shares jump 35% as Jensen Huang returns as CEO",
-      "take": "Nvidia shares jumped 35% after Jensen Huang returned as CEO",
+      "headline": "Over $317 million in crypto positions liquidated in 24 hours",
+      "take": "Over $317 million in crypto positions liquidated within a single day",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-shares-jump-35-as-jensen-huang-returns-as-ceo/"
+      "link": "https://cryptobriefing.com/crypto-liquidations-317-million-24-hours/"
     },
     {
-      "headline": "Retail investors pour $4.4B into Nvidia and Anthropic in November",
-      "take": "Retail investors poured $4.4B into Nvidia and Anthropic in November",
+      "headline": "Binance founder CZ says this bear market is milder than previous ones",
+      "take": "CZ says current bear market appears milder than previous cryptocurrency downturns",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/retail-investors-buy-nvidia-anthropic-november/"
+      "link": "https://cryptobriefing.com/cz-says-bear-market-milder-than-previous/"
     },
     {
-      "headline": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines",
-      "take": "Fed rate uncertainty and market declines weighed on S&P 500, NASDAQ",
+      "headline": "Coinbase CEO Brian Armstrong says Bitcoin may have bottomed, sees $400,000 by 2030",
+      "take": "Coinbase CEO suggests Bitcoin may have bottomed, projects $400k by 2030",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fed-rate-hike-uncertainty-weighs-on-sp-500-nasdaq-amid-market-declines/"
+      "link": "https://cryptobriefing.com/brian-armstrong-bitcoin-bottomed-400000-2030/"
     },
     {
-      "headline": "Cooling memory prices could ease costs for Taiwan\u2019s AI server giants",
-      "take": "Cooling memory prices could reduce costs for Taiwan's AI server makers",
+      "headline": "Nasdaq 100 and copper prices hit their highest correlation since 2012",
+      "take": "Nasdaq 100 and copper prices hit highest correlation since 2012",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cooling-memory-prices-taiwan-ai-server-makers/"
+      "link": "https://cryptobriefing.com/nasdaq-100-copper-correlation-highest-since-2012/"
     }
   ],
   "business": [
     {
-      "headline": "Alibaba\u2019s Qwen overtakes Meta\u2019s Llama as developers\u2019 go-to open AI model",
-      "take": "Alibaba's Qwen model overtook Meta's Llama as developers' preference",
+      "headline": "Aptos accepts AIP-137 to enable post-quantum signatures for accounts",
+      "take": "Aptos enables post-quantum cryptographic signatures for user accounts",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/"
+      "link": "https://cryptobriefing.com/aptos-aip-137-post-quantum-signatures/"
     },
     {
-      "headline": "Amazon outpaces Google with 4.6GW data center projects for AI expansion",
-      "take": "Amazon outpaced Google with 4.6GW data center projects for AI",
+      "headline": "CEVA reports record AI licensing revenue, projects all-time high Q4",
+      "take": "CEVA reports record AI licensing revenue, projects all-time high Q4",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/amazon-outpaces-google-with-46gw-data-center-projects-for-ai-expansion/"
+      "link": "https://cryptobriefing.com/ceva-record-ai-licensing-q4-guidance/"
     },
     {
-      "headline": "Hyperliquid expands market offerings with HIP-3 initiative",
-      "take": "Hyperliquid expanded market offerings with HIP-3 for stocks and commodities",
+      "headline": "Fidelity\u2019s Matthew Horn warns asset managers that delaying onchain moves could cost them",
+      "take": "Fidelity asset managers warned delaying onchain moves could cost them competitively",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hyperliquid-hip-3-builder-perps-expansion/"
+      "link": "https://cryptobriefing.com/fidelity-matthew-horn-onchain-asset-managers/"
     },
     {
-      "headline": "SpaceX gives retail investors a far bigger slice of its record IPO",
-      "take": "SpaceX increased retail investor allocation in its record IPO",
+      "headline": "Belden signs $100M fiber supply contract for AI data centers",
+      "take": "Belden signs $100 million fiber supply contract for AI data centers",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/spacex-ipo-retail-investor-allocation/"
+      "link": "https://cryptobriefing.com/belden-100m-fiber-contract-ai-data-centers/"
     },
     {
-      "headline": "Grayscale\u2019s Hyperliquid Staking ETF marks HYPE\u2019s second birthday as the largest fund of its kind",
-      "take": "Grayscale's Hyperliquid Staking ETF marked second birthday as largest fund",
+      "headline": "Micron and SK Hynix post roughly 80% margins as AI memory shortage deepens",
+      "take": "Micron and SK Hynix post roughly 80% margins as AI memory demand surges",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/grayscale-hyperliquid-staking-etf-largest-fund/"
+      "link": "https://cryptobriefing.com/micron-sk-hynix-80-percent-margins-ai-memory/"
     }
   ],
   "security": [
     {
-      "headline": "World Liberty Financial\u2019s WLFI token crashes over 63% in a week",
-      "take": "World Liberty Financial's WLFI token crashed over 63% in one week",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/world-liberty-financial-wlfi-token-crash/"
-    },
-    {
-      "headline": "Trader tops Aster competition leaderboard without placing a single trade",
-      "take": "Trader topped Aster leaderboard without placing a single trade",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/aster-trading-competition-no-trade-leader/"
+      "headline": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "take": "Leading cryptographers launch group for disclosing cryptographic research breakthroughs",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
     }
   ],
   "policy": [
     {
-      "headline": "Kalshi faces mounting state lawsuits as governments chase prediction market tax revenue",
-      "take": "Kalshi faces mounting state lawsuits over prediction market tax revenue",
+      "headline": "Nvidia halts Southeast Asia orders amid US export controls: Semafor",
+      "take": "Nvidia halts Southeast Asia orders amid US export control enforcement actions",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/kalshi-state-lawsuits-prediction-market-taxes/"
+      "link": "https://cryptobriefing.com/nvidia-halts-southeast-asia-orders-amid-us-export-controls-semafor/"
     },
     {
-      "headline": "Massachusetts faces January 5, 2027 deadline on statewide crypto ATM ban",
-      "take": "Massachusetts faces January 5, 2027 deadline on statewide crypto ATM ban",
+      "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "take": "Russia's crypto pivot shows sanctions effective as evasion networks continue evolving",
+      "source": "coindesk",
+      "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+    },
+    {
+      "headline": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens",
+      "take": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/massachusetts-crypto-atm-ban-deadline/"
+      "link": "https://cryptobriefing.com/nevis-1-billion-tax-free-crypto-zone/"
+    },
+    {
+      "headline": "Prediction market court moves will take some time: State of Crypto",
+      "take": "Prediction market court moves will take considerable time to resolve",
+      "source": "coindesk",
+      "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
     }
   ]
 }

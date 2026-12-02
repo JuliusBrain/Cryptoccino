@@ -1,108 +1,114 @@
 {
-  "generated": "2026-12-01T05:51:36.300412+00:00",
-  "ts": 1796104296,
+  "generated": "2026-12-02T02:54:19.158516+00:00",
+  "ts": 1796180059,
   "market": [
     {
-      "headline": "Bitcoin Holds Above $60,000 as Tech Shares Rally on AI Trade",
-      "take": "Bitcoin holds above $60k as tech stocks rally on AI optimism",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/bitcoin-holds-above-60-000-as-tech-shares-rally-on-ai-trade"
-    },
-    {
-      "headline": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-      "take": "Spot bitcoin ETFs see worst November on record with $6.2B outflows",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
-    },
-    {
-      "headline": "Nvidia AI chip rental rates fall nearly 50% after US export crackdown",
-      "take": "Nvidia AI chip rental rates fall nearly 50% after US export restrictions",
+      "headline": "Leveraged funds slash CME Bitcoin and Ether shorts as the basis trade unwinds",
+      "take": "Leveraged funds reduce Bitcoin and Ether shorts as basis trade unwinds",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-ai-chip-rental-rates-fall-export-controls/"
+      "link": "https://cryptobriefing.com/cme-bitcoin-ether-futures-basis-trade-unwinds/"
     },
     {
-      "headline": "S&P 500 enters correction as AI sell-off erases its gains",
-      "take": "S&P 500 enters correction as AI sector sell-off erases prior gains",
+      "headline": "Tether\u2019s USDT trades at a 7% premium in Argentina amid peso volatility",
+      "take": "Tether trades at seven percent premium in Argentina amid peso volatility",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sp-500-correction-ai-stock-selloff/"
+      "link": "https://cryptobriefing.com/tether-usdt-premium-argentina-peso/"
     },
     {
-      "headline": "Nasdaq Composite slides 4% in November as Nvidia leadership drama rattles tech",
-      "take": "Nasdaq Composite slides 4% in November amid Nvidia leadership uncertainty",
+      "headline": "XRP traders cash out as price steadies near $0.96",
+      "take": "XRP traders cash out as price steadies near ninety-six cents",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nasdaq-composite-drops-4-november-nvidia/"
+      "link": "https://cryptobriefing.com/xrp-traders-cash-out-price-near-096/"
+    },
+    {
+      "headline": "US stocks rally for third session on AI optimism, Nvidia gains amid Trump stake reports",
+      "take": "US stocks rally on AI optimism, Nvidia gains amid Trump stake reports",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-stocks-rally-for-third-session-on-ai-optimism-nvidia-gains-amid-trump-stake/"
+    },
+    {
+      "headline": "Strong US jobs data keeps gold prices pressured amid rate hike expectations",
+      "take": "Strong jobs data pressures gold prices amid rate hike expectations",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/strong-us-jobs-data-keeps-gold-prices-pressured-amid-rate-hike-expectations/"
     }
   ],
   "business": [
     {
-      "headline": "XRP Ledger\u2019s native lending protocol reportedly set for December 11 launch",
-      "take": "XRP Ledger native lending protocol scheduled for December 11 launch",
+      "headline": "AWS unveils Ergo AI model, Trainium3SR chips to boost AI deployment efficiency",
+      "take": "AWS unveils Ergo AI model and Trainium3SR chips for deployment efficiency",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/xrp-ledgers-native-lending-protocol-reportedly-set-for-december-11-launch/"
+      "link": "https://cryptobriefing.com/aws-unveils-ergo-ai-model-trainium3sr-chips-to-boost-ai-deployment-efficiency/"
     },
     {
-      "headline": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "take": "Trump Media borrows $450M against bitcoin holdings to pay prior debt",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
-    },
-    {
-      "headline": "SpaceX picks Bloom Energy fuel cells to power a 4.3-gigawatt AI data center in Texas",
-      "take": "SpaceX selects Bloom Energy fuel cells for 4.3-gigawatt AI data center",
+      "headline": "Stacks opens Bond 4, aiming for 60% more Bitcoin staking capacity",
+      "take": "Stacks opens Bond 4 aiming for sixty percent more Bitcoin staking capacity",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/spacex-bloom-energy-fuel-cells-texas-ai/"
+      "link": "https://cryptobriefing.com/stacks-bond-4-bitcoin-staking-capacity/"
     },
     {
-      "headline": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-      "take": "Zcash holders favor faster 20-second blocks; Foundry seeks mining fixes first",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
-    },
-    {
-      "headline": "EU reportedly set to name Amazon and Microsoft cloud units as gatekeepers",
-      "take": "EU reportedly set to name Amazon and Microsoft cloud units as gatekeepers",
+      "headline": "USDC Treasury mints 250M USDC on Solana, boosting liquidity",
+      "take": "USDC Treasury mints two hundred fifty million USDC on Solana",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/eu-amazon-microsoft-cloud-gatekeepers-dma/"
+      "link": "https://cryptobriefing.com/usdc-treasury-mints-250m-usdc-on-solana-boosting-liquidity/"
+    },
+    {
+      "headline": "CME to list Anthropic stock futures and micro futures",
+      "take": "CME to list Anthropic stock futures and micro futures contracts",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/cme-group-anthropic-futures-december-21/"
+    },
+    {
+      "headline": "Stacks invests in Caddy to enhance Bitcoin staking for institutions",
+      "take": "Stacks invests in Caddy to enhance Bitcoin staking for institutions",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/stacks-invests-caddy-bitcoin-staking-institutions/"
     }
   ],
   "security": [
     {
-      "headline": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "take": "Anthropic AI discovers encryption attack method with no real-world impact today",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
-    },
-    {
-      "headline": "Canada warns of service disruptions after AI-enabled cyberattack",
-      "take": "Canada warns of service disruptions following AI-enabled cyberattack",
+      "headline": "Anthropic reveals theoretical weakness in post-quantum cryptography",
+      "take": "Anthropic reveals theoretical weakness in post-quantum cryptography systems",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/canada-warns-ai-cyberattack-service-disruptions/"
+      "link": "https://cryptobriefing.com/anthropic-reveals-theoretical-weakness-in-post-quantum-cryptography/"
     },
     {
-      "headline": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "take": "Bitcoin researchers propose quantum-resistant signatures preserving wallet features",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures"
+      "headline": "Central banks worry over cyber threats to global payment systems: Reuters",
+      "take": "Central banks worry over cyber threats to global payment systems",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/central-banks-worry-over-cyber-threats-to-global-payment-systems-reuters/"
     },
     {
-      "headline": "This AI Chatbot Can Process Encrypted Prompts\u2014But Don't Share Your Secrets With It Just Yet",
-      "take": "AI chatbot can process encrypted prompts but shouldn't receive sensitive data",
+      "headline": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+      "take": "Binance kept executive who moved money linked to drug traffickers over year",
       "source": "decrypt",
-      "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets"
+      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt"
     }
   ],
   "policy": [
     {
-      "headline": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
-      "take": "CFTC nominees clear Senate committee; prediction markets and staffing debated",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148"
+      "headline": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "take": "Senate committee approves Trump's SEC picks advancing toward final confirmation",
+      "source": "coindesk",
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
     },
     {
-      "headline": "Nvidia CEO Jensen Huang set to testify on US export controls as Blackwell rack surfaces in Shanghai",
-      "take": "Nvidia CEO Jensen Huang to testify on US export controls and Blackwell scrutiny",
+      "headline": "Fed\u2019s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "take": "Fed's Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Jamaica plans new stablecoin rules amid fears of silent dollarization",
+      "take": "Jamaica plans new stablecoin rules amid fears of silent dollarization",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-jensen-huang-testify-export-controls/"
+      "link": "https://cryptobriefing.com/jamaica-stablecoin-conversion-jam-dex-law/"
+    },
+    {
+      "headline": "Banking lobby asks the Fed to loosen the rules on holding stablecoins",
+      "take": "Banking lobby asks Fed to loosen rules on holding stablecoins",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/banks-urge-fed-ease-stablecoin-rules/"
     }
   ]
 }

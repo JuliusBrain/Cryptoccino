@@ -1,126 +1,126 @@
 {
-  "generated": "2026-12-04T04:29:36.712285+00:00",
-  "ts": 1796358576,
+  "generated": "2026-12-04T14:59:19.843743+00:00",
+  "ts": 1796396359,
   "market": [
     {
-      "headline": "Fidelity ETF clients pull $203.55 million from Bitcoin and $41.55 million from Ether",
-      "take": "Fidelity Bitcoin and Ether ETF clients withdraw over $240 million combined",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fidelity-etf-bitcoin-ether-outflows/"
-    },
-    {
-      "headline": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
-      "take": "Bitcoin hovers near two-year low amid AI and quantum computing concerns",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic"
-    },
-    {
-      "headline": "JPMorgan says bitcoin short covering has begun after \u2018extreme\u2019 bearish positioning",
-      "take": "JPMorgan notes bitcoin short covering begins after extreme bearish positioning",
+      "headline": "Bitcoin ETFs shed $716 million as volume spikes amid \u2018largest capitulation day ever\u2019",
+      "take": "Bitcoin ETFs saw $716 million outflows amid high volume capitulation",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
     },
     {
-      "headline": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera",
-      "take": "Hashdex expands crypto ETF with five additional assets including BNB and Sui",
+      "headline": "Bitcoin futures open interest climbs back toward highs as traders reload leverage",
+      "take": "Bitcoin futures open interest rebounds toward recent highs as leverage reloads",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hashdex-nciq-etf-adds-bnb-litecoin-sui/"
+      "link": "https://cryptobriefing.com/bitcoin-futures-open-interest-leverage-rebound/"
     },
     {
-      "headline": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-      "take": "Zcash gains as Bitcoin falls, quantum-safe upgrade expected within weeks",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+      "headline": "US job market stalls as payrolls shed 6,000, unemployment rate eases to 4%",
+      "take": "US job market stalls with payroll losses, unemployment eases to 4%",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-employment-trends-november-2026/"
+    },
+    {
+      "headline": "Kraken launches stock perpetuals with fractional exposure from 0.01 share",
+      "take": "Kraken launches stock perpetuals offering fractional share exposure down to 0.01",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/kraken-launches-us-single-stock-perpetual-futures/"
+    },
+    {
+      "headline": "Futures slide as OpenAI\u2019s stalled revenue revives AI payoff fears before payrolls",
+      "take": "Futures slide as OpenAI revenue stall revives AI profitability concerns",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/futures-slide-openai-revenue-stall-payrolls/"
     }
   ],
   "business": [
     {
-      "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "take": "Metaplanet may sell up to $400 million Bitcoin, abandons 100,000 BTC goal",
-      "source": "coindesk",
-      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
+      "headline": "Lido moves wstETH cross-chain lanes to Chainlink CCIP 2.0 on December 8",
+      "take": "Lido moves wstETH cross-chain support to Chainlink CCIP 2.0 December 8",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/lido-wsteth-ccip-2-upgrade-december-8/"
     },
     {
-      "headline": "TeraWulf plans $3.5 billion debt raise for Kentucky AI data center",
-      "take": "TeraWulf plans $3.5 billion debt raise for Kentucky AI and data center expansion",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/terawulf-5-billion-bond-sale-kentucky/"
+      "headline": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+      "take": "Ark sells Cloudflare shares, adds positions in Coinbase and Circle",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140"
     },
     {
-      "headline": "BNB Chain unveils new L1 design that reserves block space for payments",
-      "take": "BNB Chain introduces new L1 design reserving block space for payments",
+      "headline": "Sembcorp and BB Holding break ground on $480 million data center in Vietnam",
+      "take": "Sembcorp and BB Holding break ground on $480M Vietnam data center",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bnb-chain-new-l1-payment-lane/"
+      "link": "https://cryptobriefing.com/sembcorp-bb-holding-vietnam-data-center/"
     },
     {
-      "headline": "Cognition valued at $78B after raising more than $3B for its Devin coding agent",
-      "take": "Cognition raises over $3 billion, valued at $78 billion for Devin coding agent",
+      "headline": "Cerebras and Nvidia collaborate on AI inference as infrastructure spending surges",
+      "take": "Cerebras and Nvidia collaborate on AI inference amid infrastructure spending surge",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cognition-78-billion-valuation-3-billion-round/"
+      "link": "https://cryptobriefing.com/cerebras-nvidia-partnership-ai-inference/"
     },
     {
-      "headline": "T. Rowe Price closes $880 million fund for late-stage startups",
-      "take": "T. Rowe Price closes $880 million late-stage startup venture fund",
+      "headline": "Nakamoto Inc. pays down another 15 million USDT of its Kraken loan",
+      "take": "Nakamoto Inc. pays down another 15 million USDT of Kraken loan",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/t-rowe-price-880-million-late-stage-fund/"
+      "link": "https://cryptobriefing.com/nakamoto-repays-15m-usdt-kraken-loan/"
     }
   ],
   "security": [
     {
-      "headline": "Bitcoin Core developers accelerate post-quantum upgrade plans, target proposals next month",
-      "take": "Bitcoin Core developers accelerate post-quantum upgrade plans for January 2027",
+      "headline": "Ripple CEO says firm \u2018moving faster\u2019 to make XRP \u2018quantum-safe\u2019 as crypto scrambles to upgrade security",
+      "take": "Ripple accelerates XRP quantum-safe upgrades as crypto industry scrambles",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165"
+    },
+    {
+      "headline": "Michael Saylor backs a post-quantum Bitcoin upgrade to protect owners and freeze lost coins",
+      "take": "Michael Saylor backs post-quantum Bitcoin upgrade for asset protection",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/"
+      "link": "https://cryptobriefing.com/michael-saylor-post-quantum-bitcoin-upgrade/"
     },
     {
-      "headline": "Binance hack funds move again as 11,997 ETH shifts between addresses",
-      "take": "Binance hack funds move again, 11,997 ETH transferred between addresses",
+      "headline": "Anza CEO Bryan Brink lays out Solana\u2019s plan for a post-quantum future",
+      "take": "Solana outlines post-quantum security roadmap for distributed blockchain future",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/binance-hack-11997-eth-stolen-funds-move/"
+      "link": "https://cryptobriefing.com/anza-ceo-solana-post-quantum-roadmap/"
     },
     {
-      "headline": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "take": "Coinbase CEO orders employees to accelerate post-quantum encryption protections",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+      "headline": "BlackRock-backed Bitcoin Security Consortium urges responsible disclosure of AI cryptography findings",
+      "take": "BlackRock consortium urges responsible disclosure of AI cryptography research findings",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/blackrock-backed-bitcoin-security-consortium-urges-responsible-disclosure-ai-cryptography-findings/"
     },
     {
-      "headline": "Bitcoin\u2019s (BTC) Quantum Reckoning Threatens a Third of Its Supply",
-      "take": "Bitcoin's quantum threat could compromise security of roughly one-third supply",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-s-btc-quantum-reckoning-threatens-a-third-of-its-supply"
-    },
-    {
-      "headline": "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
-      "take": "OpenAI and Anthropic have not broken RSA encryption, report clarifies",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
+      "headline": "Former NSA cybersecurity chief urges calm on quantum threat, says current encryption remains secure",
+      "take": "Former NSA chief says current encryption remains secure despite quantum concerns",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/encryption-security-amid-quantum-concerns/"
     }
   ],
   "policy": [
     {
-      "headline": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval",
-      "take": "Caroline Pham receives new opportunity after NFA withdraws principal approval",
+      "headline": "A16z urges US SEC to recognize blockchain as official record of securities ownership",
+      "take": "A16z urges SEC to recognize blockchain as official securities ownership record",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/caroline-pham-departs-moonpay-nfa/"
+      "link": "https://cryptobriefing.com/a16z-sec-blockchain-securities-ownership-record/"
     },
     {
-      "headline": "CZ says NSA and CISA warning is about cryptography, not crypto",
-      "take": "CZ clarifies NSA and CISA warning concerns cryptography, not cryptocurrency",
+      "headline": "Hyperliquid Policy Center files amicus brief backing CFTC in CME fight",
+      "take": "Hyperliquid Policy Center files amicus brief backing CFTC against CME",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cz-nsa-cisa-warning-cryptography-not-crypto/"
+      "link": "https://cryptobriefing.com/hyperliquid-policy-center-second-amicus-brief-cftc/"
     },
     {
-      "headline": "Stacks targets post-quantum security upgrades for April 2027",
-      "take": "Stacks targets post-quantum security upgrades for April 2027 deployment",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/stacks-post-quantum-upgrades-april-2027/"
+      "headline": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "take": "SEC charges Freedom Holding Corp and CEO Timur Turlov with fraud",
+      "source": "sec_press",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
     },
     {
-      "headline": "Ripple CEO pulls quantum-resistant XRP target forward to 2027",
-      "take": "Ripple CEO advances quantum-resistant XRP target from later date to 2027",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ripple-quantum-resistant-xrp-2027/"
+      "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "take": "SEC charges Nasdaq for microcap IPO listing rule compliance failures",
+      "source": "sec_press",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
     }
   ]
 }

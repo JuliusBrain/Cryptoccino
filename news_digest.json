@@ -1,126 +1,102 @@
 {
-  "generated": "2026-12-04T14:59:19.843743+00:00",
-  "ts": 1796396359,
+  "generated": "2026-12-04T22:33:36.459109+00:00",
+  "ts": 1796423616,
   "market": [
     {
-      "headline": "Bitcoin ETFs shed $716 million as volume spikes amid \u2018largest capitulation day ever\u2019",
-      "take": "Bitcoin ETFs saw $716 million outflows amid high volume capitulation",
+      "headline": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "take": "Bitcoin falls below $49,000, triggering over $1 billion in liquidations",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
     },
     {
-      "headline": "Bitcoin futures open interest climbs back toward highs as traders reload leverage",
-      "take": "Bitcoin futures open interest rebounds toward recent highs as leverage reloads",
+      "headline": "CME Bitcoin futures notch record 325,141 contracts in a single day",
+      "take": "CME Bitcoin futures hit record 325,141 contracts in single trading day",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-futures-open-interest-leverage-rebound/"
+      "link": "https://cryptobriefing.com/cme-bitcoin-futures-record-volume-december/"
     },
     {
-      "headline": "US job market stalls as payrolls shed 6,000, unemployment rate eases to 4%",
-      "take": "US job market stalls with payroll losses, unemployment eases to 4%",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-employment-trends-november-2026/"
+      "headline": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "take": "MSTR unrealized bitcoin losses approach $23 billion as stock falls",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
     },
     {
-      "headline": "Kraken launches stock perpetuals with fractional exposure from 0.01 share",
-      "take": "Kraken launches stock perpetuals offering fractional share exposure down to 0.01",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/kraken-launches-us-single-stock-perpetual-futures/"
+      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "take": "Fidelity files for NEAR and Hyperliquid spot ETFs with SEC",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
     },
     {
-      "headline": "Futures slide as OpenAI\u2019s stalled revenue revives AI payoff fears before payrolls",
-      "take": "Futures slide as OpenAI revenue stall revives AI profitability concerns",
+      "headline": "USDC leads DeFi stablecoins with $15.2 billion deployed across venues",
+      "take": "USDC leads DeFi stablecoins with $15.2 billion deployed across protocols",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/futures-slide-openai-revenue-stall-payrolls/"
+      "link": "https://cryptobriefing.com/usdc-leads-defi-stablecoin-deposits/"
     }
   ],
   "business": [
     {
-      "headline": "Lido moves wstETH cross-chain lanes to Chainlink CCIP 2.0 on December 8",
-      "take": "Lido moves wstETH cross-chain support to Chainlink CCIP 2.0 December 8",
+      "headline": "SpaceX finalizes GPU financing deal with Apollo, bigger than initially announced",
+      "take": "SpaceX closes larger-than-planned GPU financing deal with Apollo",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/lido-wsteth-ccip-2-upgrade-december-8/"
+      "link": "https://cryptobriefing.com/spacex-finalizes-gpu-financing-deal-with-apollo-bigger-than-initially-announced/"
     },
     {
-      "headline": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-      "take": "Ark sells Cloudflare shares, adds positions in Coinbase and Circle",
+      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "take": "Fidelity files for NEAR and Hyperliquid spot ETFs with SEC",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140"
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
     },
     {
-      "headline": "Sembcorp and BB Holding break ground on $480 million data center in Vietnam",
-      "take": "Sembcorp and BB Holding break ground on $480M Vietnam data center",
+      "headline": "Pump.fun launches Block0 fee to curb sniping and bundling",
+      "take": "Pump.fun launches Block0 fee mechanism to reduce sniping and bundling",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sembcorp-bb-holding-vietnam-data-center/"
+      "link": "https://cryptobriefing.com/pumpfun-block0-fee-sniping-bundling/"
     },
     {
-      "headline": "Cerebras and Nvidia collaborate on AI inference as infrastructure spending surges",
-      "take": "Cerebras and Nvidia collaborate on AI inference amid infrastructure spending surge",
+      "headline": "Phantom adds scale limit orders to Phantom Perps, a day after TWAP",
+      "take": "Phantom adds scale limit orders feature to Phantom Perps platform",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cerebras-nvidia-partnership-ai-inference/"
+      "link": "https://cryptobriefing.com/phantom-perps-scale-limit-orders/"
     },
     {
-      "headline": "Nakamoto Inc. pays down another 15 million USDT of its Kraken loan",
-      "take": "Nakamoto Inc. pays down another 15 million USDT of Kraken loan",
+      "headline": "Anthropic CFO Krishna Rao becomes a billionaire as shares climb 8% to a record",
+      "take": "Anthropic CFO Krishna Rao becomes billionaire as company shares surge",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nakamoto-repays-15m-usdt-kraken-loan/"
+      "link": "https://cryptobriefing.com/anthropic-cfo-krishna-rao-billionaire/"
     }
   ],
   "security": [
     {
-      "headline": "Ripple CEO says firm \u2018moving faster\u2019 to make XRP \u2018quantum-safe\u2019 as crypto scrambles to upgrade security",
-      "take": "Ripple accelerates XRP quantum-safe upgrades as crypto industry scrambles",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165"
+      "headline": "Stacks and Bitcoin push for post-quantum security upgrades",
+      "take": "Stacks and Bitcoin pursue post-quantum security upgrade implementations",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/stacks-and-bitcoin-push-for-post-quantum-security-upgrades/"
     },
     {
-      "headline": "Michael Saylor backs a post-quantum Bitcoin upgrade to protect owners and freeze lost coins",
-      "take": "Michael Saylor backs post-quantum Bitcoin upgrade for asset protection",
+      "headline": "NSA warns AI could compromise encryption, urges post-quantum cryptography adoption",
+      "take": "NSA warns AI could compromise encryption, urges post-quantum cryptography",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/michael-saylor-post-quantum-bitcoin-upgrade/"
-    },
-    {
-      "headline": "Anza CEO Bryan Brink lays out Solana\u2019s plan for a post-quantum future",
-      "take": "Solana outlines post-quantum security roadmap for distributed blockchain future",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anza-ceo-solana-post-quantum-roadmap/"
-    },
-    {
-      "headline": "BlackRock-backed Bitcoin Security Consortium urges responsible disclosure of AI cryptography findings",
-      "take": "BlackRock consortium urges responsible disclosure of AI cryptography research findings",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/blackrock-backed-bitcoin-security-consortium-urges-responsible-disclosure-ai-cryptography-findings/"
-    },
-    {
-      "headline": "Former NSA cybersecurity chief urges calm on quantum threat, says current encryption remains secure",
-      "take": "Former NSA chief says current encryption remains secure despite quantum concerns",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/encryption-security-amid-quantum-concerns/"
+      "link": "https://cryptobriefing.com/nsa-warns-ai-could-compromise-encryption-urges-post-quantum-cryptography/"
     }
   ],
   "policy": [
     {
-      "headline": "A16z urges US SEC to recognize blockchain as official record of securities ownership",
-      "take": "A16z urges SEC to recognize blockchain as official securities ownership record",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/a16z-sec-blockchain-securities-ownership-record/"
+      "headline": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "take": "Democrats push to block World Liberty Financial bank charter approval",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
     },
     {
-      "headline": "Hyperliquid Policy Center files amicus brief backing CFTC in CME fight",
-      "take": "Hyperliquid Policy Center files amicus brief backing CFTC against CME",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hyperliquid-policy-center-second-amicus-brief-cftc/"
+      "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "take": "FinCEN delays MEXC transfer ban by thirty days pending resolution talks",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-      "take": "SEC charges Freedom Holding Corp and CEO Timur Turlov with fraud",
-      "source": "sec_press",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
-    },
-    {
-      "headline": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "take": "SEC charges Nasdaq for microcap IPO listing rule compliance failures",
-      "source": "sec_press",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+      "headline": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "take": "CFTC restricts sports betting contracts in new prediction market rule",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
     }
   ]
 }

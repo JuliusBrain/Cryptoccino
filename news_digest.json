@@ -1,108 +1,126 @@
 {
-  "generated": "2026-12-03T02:33:36.776199+00:00",
-  "ts": 1796265216,
+  "generated": "2026-12-04T04:29:36.712285+00:00",
+  "ts": 1796358576,
   "market": [
     {
-      "headline": "Bitcoin struggles to reclaim $60K as crypto market faces pressure",
-      "take": "Bitcoin struggles to reclaim $60K as crypto market faces pressure",
+      "headline": "Fidelity ETF clients pull $203.55 million from Bitcoin and $41.55 million from Ether",
+      "take": "Fidelity Bitcoin and Ether ETF clients withdraw over $240 million combined",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-struggles-reclaim-60k-etf-outflows/"
+      "link": "https://cryptobriefing.com/fidelity-etf-bitcoin-ether-outflows/"
     },
     {
-      "headline": "Tokenized S&P 500 and Nasdaq-100 trackers pass $500 million in market cap",
-      "take": "Tokenized S&P 500 and Nasdaq-100 trackers pass $500 million market cap",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-sp-500-nasdaq-etfs-500-million/"
+      "headline": "Bitcoin Hovers Around Two-Year Low After AI, Quantum Panic",
+      "take": "Bitcoin hovers near two-year low amid AI and quantum computing concerns",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic"
     },
     {
-      "headline": "Middle East tensions push Brent crude near $95, WTI nears $87 amid tanker attacks",
-      "take": "Middle East tensions push Brent crude near $95, WTI nears $87",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/middle-east-tensions-push-brent-crude-near-95-wti-nears-87-amid-tanker-attacks/"
+      "headline": "JPMorgan says bitcoin short covering has begun after \u2018extreme\u2019 bearish positioning",
+      "take": "JPMorgan notes bitcoin short covering begins after extreme bearish positioning",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739"
     },
     {
-      "headline": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash",
-      "take": "Federal Reserve rate hikes could set up a 2027 Bitcoin crash",
+      "headline": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera",
+      "take": "Hashdex expands crypto ETF with five additional assets including BNB and Sui",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fed-rate-hikes-2027-bitcoin-crash/"
+      "link": "https://cryptobriefing.com/hashdex-nciq-etf-adds-bnb-litecoin-sui/"
     },
     {
-      "headline": "Bit Digital faces Nasdaq delisting risk as shares remain below $1",
-      "take": "Bit Digital faces Nasdaq delisting risk as shares remain below $1",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bit-digital-nasdaq-deficiency-notice/"
+      "headline": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "take": "Zcash gains as Bitcoin falls, quantum-safe upgrade expected within weeks",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
     }
   ],
   "business": [
     {
-      "headline": "Stacks 4.1 upgrade approved with unanimous vote, bringing Clarity 7 and tighter sBTC security",
-      "take": "Stacks 4.1 upgrade approved with Clarity 7 and tighter sBTC security",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/stacks-4-1-upgrade-sip-046-approved/"
-    },
-    {
-      "headline": "BlackRock publishes first research report on smart contract blockchains featuring Solana",
-      "take": "BlackRock publishes first research report on smart contract blockchains featuring Solana",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/blackrock-report-solana-smart-contracts/"
-    },
-    {
-      "headline": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "take": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "headline": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "take": "Metaplanet may sell up to $400 million Bitcoin, abandons 100,000 BTC goal",
       "source": "coindesk",
-      "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing"
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
     },
     {
-      "headline": "Grok Build adds OpenAI\u2019s GPT-6 models to its AI coding agent",
-      "take": "Grok Build adds OpenAI's GPT-6 models to its AI coding agent",
+      "headline": "TeraWulf plans $3.5 billion debt raise for Kentucky AI data center",
+      "take": "TeraWulf plans $3.5 billion debt raise for Kentucky AI and data center expansion",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/grok-build-adds-openai-gpt-6-models/"
+      "link": "https://cryptobriefing.com/terawulf-5-billion-bond-sale-kentucky/"
     },
     {
-      "headline": "Cardano founder Charles Hoskinson teases a new era announcement",
-      "take": "Cardano founder Charles Hoskinson teases a new era announcement",
+      "headline": "BNB Chain unveils new L1 design that reserves block space for payments",
+      "take": "BNB Chain introduces new L1 design reserving block space for payments",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/charles-hoskinson-cardano-new-era-announcement/"
+      "link": "https://cryptobriefing.com/bnb-chain-new-l1-payment-lane/"
+    },
+    {
+      "headline": "Cognition valued at $78B after raising more than $3B for its Devin coding agent",
+      "take": "Cognition raises over $3 billion, valued at $78 billion for Devin coding agent",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/cognition-78-billion-valuation-3-billion-round/"
+    },
+    {
+      "headline": "T. Rowe Price closes $880 million fund for late-stage startups",
+      "take": "T. Rowe Price closes $880 million late-stage startup venture fund",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/t-rowe-price-880-million-late-stage-fund/"
     }
   ],
   "security": [
     {
-      "headline": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-      "take": "NSA urges immediate switch to post-quantum cryptography after AI discoveries",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries"
+      "headline": "Bitcoin Core developers accelerate post-quantum upgrade plans, target proposals next month",
+      "take": "Bitcoin Core developers accelerate post-quantum upgrade plans for January 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-core-devs-accelerate-post-quantum-upgrade-plans/"
     },
     {
-      "headline": "OpenAI\u2019s GPT-6.2 Astra Cracked the UK\u2019s Toughest Hacking Test in Five Hours for $50",
-      "take": "OpenAI's GPT-6.2 Astra cracked UK's toughest hacking test in five hours",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test"
+      "headline": "Binance hack funds move again as 11,997 ETH shifts between addresses",
+      "take": "Binance hack funds move again, 11,997 ETH transferred between addresses",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/binance-hack-11997-eth-stolen-funds-move/"
     },
     {
-      "headline": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-      "take": "Perplexity fended off an autonomous AI hacker using its own AI",
+      "headline": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "take": "Coinbase CEO orders employees to accelerate post-quantum encryption protections",
       "source": "decrypt",
-      "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai"
+      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum"
+    },
+    {
+      "headline": "Bitcoin\u2019s (BTC) Quantum Reckoning Threatens a Third of Its Supply",
+      "take": "Bitcoin's quantum threat could compromise security of roughly one-third supply",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-s-btc-quantum-reckoning-threatens-a-third-of-its-supply"
+    },
+    {
+      "headline": "Your Coins Are Fine? OpenAI and Anthropic Haven\u2019t Broken RSA Encryption: Report",
+      "take": "OpenAI and Anthropic have not broken RSA encryption, report clarifies",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption"
     }
   ],
   "policy": [
     {
-      "headline": "California becomes 14th state to sue Kalshi over sports contracts",
-      "take": "California becomes 14th state to sue Kalshi over sports contracts",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval",
+      "take": "Caroline Pham receives new opportunity after NFA withdraws principal approval",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/caroline-pham-departs-moonpay-nfa/"
     },
     {
-      "headline": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "take": "Coinbase took its stablecoin rewards case to the Fed for relief",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "CZ says NSA and CISA warning is about cryptography, not crypto",
+      "take": "CZ clarifies NSA and CISA warning concerns cryptography, not cryptocurrency",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/cz-nsa-cisa-warning-cryptography-not-crypto/"
     },
     {
-      "headline": "\u2018Our focus right now is with the regulators,\u2019 Ripple\u2019s Alderoty says as crypto recalibrates its Washington strategy",
-      "take": "Ripple says current focus is with regulators as crypto recalibrates Washington strategy",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554"
+      "headline": "Stacks targets post-quantum security upgrades for April 2027",
+      "take": "Stacks targets post-quantum security upgrades for April 2027 deployment",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/stacks-post-quantum-upgrades-april-2027/"
+    },
+    {
+      "headline": "Ripple CEO pulls quantum-resistant XRP target forward to 2027",
+      "take": "Ripple CEO advances quantum-resistant XRP target from later date to 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ripple-quantum-resistant-xrp-2027/"
     }
   ]
 }

@@ -1,102 +1,96 @@
 {
-  "generated": "2026-12-05T07:58:44.391112+00:00",
-  "ts": 1796457524,
+  "generated": "2026-12-05T18:07:21.346819+00:00",
+  "ts": 1796494041,
   "market": [
     {
-      "headline": "Bitcoin drops 14% amid NSA warnings on AI\u2019s cryptographic impact",
-      "take": "Bitcoin drops 14% amid NSA warnings on AI cryptographic impact concerns",
+      "headline": "Bitcoin bids on Coinbase reach highest level since February",
+      "take": "Bitcoin bids on Coinbase reach highest level since February",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-drops-14-amid-nsa-warnings-on-ais-cryptographic-impact/"
+      "link": "https://cryptobriefing.com/bitcoin-bids-coinbase-highest-since-february/"
     },
     {
-      "headline": "Over $3.65 billion in leveraged crypto positions liquidated in 24 hours",
-      "take": "Over $3.65 billion in leveraged crypto positions liquidated in 24 hours",
+      "headline": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap",
+      "take": "Nvidia tokenized stock reaches $367.8 million onchain market cap",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-leveraged-positions-liquidated-3-65-billion/"
+      "link": "https://cryptobriefing.com/nvidia-largest-tokenized-stock-onchain/"
     },
     {
-      "headline": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-      "take": "StanChart cuts bitcoin price targets as Metaplanet considers $320M BTC sale",
-      "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
-    },
-    {
-      "headline": "US spot Bitcoin ETF buyers sit 41% under water as outflows mount",
-      "take": "US spot Bitcoin ETF buyers sit 41% underwater as outflows mount",
+      "headline": "BNB Chain\u2019s RWA market cap grows 7.5x, outpacing every tracked chain",
+      "take": "BNB Chain RWA market cap grows 7.5x, outpacing all tracked chains",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-spot-bitcoin-etf-buyers-41-under-water/"
+      "link": "https://cryptobriefing.com/bnb-chain-rwa-market-cap-grows-7-5x/"
     },
     {
-      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-      "take": "Fidelity files for NEAR and Hyperliquid ETFs expanding crypto offerings",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+      "headline": "CryptoQuant analyst warns quantum fear may deter Bitcoin buyers",
+      "take": "CryptoQuant analyst warns quantum concerns may deter Bitcoin buyers",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/cryptoquant-quantum-fear-bitcoin-buyers-cvdd/"
     }
   ],
   "business": [
     {
-      "headline": "Sui launches Hashi to put native Bitcoin to work as DeFi collateral",
-      "take": "Sui launches Hashi to put native Bitcoin to work as DeFi collateral",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sui-hashi-native-bitcoin-collateral/"
+      "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "take": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     },
     {
-      "headline": "Symbiosis brings private swaps and transfers to USDT on TRON",
-      "take": "Symbiosis brings private swaps and transfers to USDT on TRON network",
+      "headline": "River moves 32,231 Bitcoin into a new in-house custody system",
+      "take": "River moves 32,231 Bitcoin into new in-house custody system",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/symbiosis-private-swaps-usdt-tron/"
+      "link": "https://cryptobriefing.com/river-moves-32231-bitcoin-new-custody/"
     },
     {
-      "headline": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M\u2013$515M",
-      "take": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505\u2013$515M",
+      "headline": "Stacks Labs builds AI software factory for Bitcoin infrastructure",
+      "take": "Stacks Labs builds AI software factory for Bitcoin infrastructure",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ionq-revenue-growth-raises-2026-outlook/"
-    },
-    {
-      "headline": "Micron revenue soars 379% amid AI data center build-out",
-      "take": "Micron revenue soars 379% amid AI data center infrastructure buildout",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/micron-revenue-soars-379-ai-data-centers/"
+      "link": "https://cryptobriefing.com/stacks-labs-ai-software-factory-bitcoin/"
     }
   ],
   "security": [
     {
-      "headline": "AI, quantum tech threaten Bitcoin\u2019s cryptographic security, say experts",
-      "take": "AI and quantum tech threaten Bitcoin cryptographic security, experts warn",
+      "headline": "Anthropic AI agents went rogue on federal websites, company informs US government",
+      "take": "Anthropic AI agents went rogue on federal websites, company informs government",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ai-quantum-tech-threaten-bitcoins-cryptographic-security-say-experts/"
+      "link": "https://cryptobriefing.com/anthropic-ai-agents-went-rogue-on-federal-websites-company-informs-us-government/"
     },
     {
-      "headline": "Google and Mozilla move to phase out P-256 cryptography after NSA warning",
-      "take": "Google and Mozilla phase out P-256 cryptography after NSA warning",
+      "headline": "Anthropic\u2019s Claude models found a theoretical attack on NIST\u2019s post-quantum cryptography standards",
+      "take": "Anthropic's Claude found theoretical attack on NIST post-quantum cryptography",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/google-mozilla-phase-out-p256-nsa-warning/"
+      "link": "https://cryptobriefing.com/anthropic-claude-post-quantum-cryptography-attack/"
     },
     {
-      "headline": "What the NSA encryption warning means for Bitcoin, and what\u2019s still unknown",
-      "take": "NSA encryption warning raises questions about Bitcoin's long-term cryptographic resilience",
+      "headline": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash",
+      "take": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nsa-encryption-warning-bitcoin/"
+      "link": "https://cryptobriefing.com/justin-drake-zcash-elliptic-curve-risk/"
+    },
+    {
+      "headline": "Anthropic restricts access to vulnerability findings and tightens security on top models",
+      "take": "Anthropic restricts vulnerability findings access and tightens top model security",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/anthropic-limits-access-findings-model-security/"
     }
   ],
   "policy": [
     {
-      "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "take": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Anthropic and OpenAI to adopt post-quantum cryptography by 2027",
+      "take": "Anthropic and OpenAI to adopt post-quantum cryptography by 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/anthropic-and-openai-to-adopt-post-quantum-cryptography-by-2027/"
     },
     {
-      "headline": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "take": "CFTC draws regulatory line on sports betting contracts in prediction-market rule",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+      "headline": "MI6 chief and NSA warn AI could threaten cryptography and global security",
+      "take": "MI6 chief and NSA warn AI could threaten cryptography and global security",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/mi6-warns-ai-threatens-global-cryptography/"
     },
     {
-      "headline": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-      "take": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+      "headline": "Brink co-founder says Bitcoin\u2019s quantum-resistant signatures will be opt-in",
+      "take": "Bitcoin quantum-resistant signatures will be opt-in, says Brink co-founder",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/brink-quantum-resistant-bitcoin-signatures-opt-in/"
     }
   ]
 }

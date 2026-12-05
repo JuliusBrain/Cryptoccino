@@ -1,102 +1,102 @@
 {
-  "generated": "2026-12-04T22:33:36.459109+00:00",
-  "ts": 1796423616,
+  "generated": "2026-12-05T07:58:44.391112+00:00",
+  "ts": 1796457524,
   "market": [
     {
-      "headline": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-      "take": "Bitcoin falls below $49,000, triggering over $1 billion in liquidations",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
-    },
-    {
-      "headline": "CME Bitcoin futures notch record 325,141 contracts in a single day",
-      "take": "CME Bitcoin futures hit record 325,141 contracts in single trading day",
+      "headline": "Bitcoin drops 14% amid NSA warnings on AI\u2019s cryptographic impact",
+      "take": "Bitcoin drops 14% amid NSA warnings on AI cryptographic impact concerns",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cme-bitcoin-futures-record-volume-december/"
+      "link": "https://cryptobriefing.com/bitcoin-drops-14-amid-nsa-warnings-on-ais-cryptographic-impact/"
     },
     {
-      "headline": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-      "take": "MSTR unrealized bitcoin losses approach $23 billion as stock falls",
+      "headline": "Over $3.65 billion in leveraged crypto positions liquidated in 24 hours",
+      "take": "Over $3.65 billion in leveraged crypto positions liquidated in 24 hours",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/crypto-leveraged-positions-liquidated-3-65-billion/"
+    },
+    {
+      "headline": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "take": "StanChart cuts bitcoin price targets as Metaplanet considers $320M BTC sale",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739"
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718"
+    },
+    {
+      "headline": "US spot Bitcoin ETF buyers sit 41% under water as outflows mount",
+      "take": "US spot Bitcoin ETF buyers sit 41% underwater as outflows mount",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-spot-bitcoin-etf-buyers-41-under-water/"
     },
     {
       "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-      "take": "Fidelity files for NEAR and Hyperliquid spot ETFs with SEC",
+      "take": "Fidelity files for NEAR and Hyperliquid ETFs expanding crypto offerings",
       "source": "theblock",
       "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
-    },
-    {
-      "headline": "USDC leads DeFi stablecoins with $15.2 billion deployed across venues",
-      "take": "USDC leads DeFi stablecoins with $15.2 billion deployed across protocols",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/usdc-leads-defi-stablecoin-deposits/"
     }
   ],
   "business": [
     {
-      "headline": "SpaceX finalizes GPU financing deal with Apollo, bigger than initially announced",
-      "take": "SpaceX closes larger-than-planned GPU financing deal with Apollo",
+      "headline": "Sui launches Hashi to put native Bitcoin to work as DeFi collateral",
+      "take": "Sui launches Hashi to put native Bitcoin to work as DeFi collateral",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/spacex-finalizes-gpu-financing-deal-with-apollo-bigger-than-initially-announced/"
+      "link": "https://cryptobriefing.com/sui-hashi-native-bitcoin-collateral/"
     },
     {
-      "headline": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-      "take": "Fidelity files for NEAR and Hyperliquid spot ETFs with SEC",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
+      "headline": "Symbiosis brings private swaps and transfers to USDT on TRON",
+      "take": "Symbiosis brings private swaps and transfers to USDT on TRON network",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/symbiosis-private-swaps-usdt-tron/"
     },
     {
-      "headline": "Pump.fun launches Block0 fee to curb sniping and bundling",
-      "take": "Pump.fun launches Block0 fee mechanism to reduce sniping and bundling",
+      "headline": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M\u2013$515M",
+      "take": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505\u2013$515M",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/pumpfun-block0-fee-sniping-bundling/"
+      "link": "https://cryptobriefing.com/ionq-revenue-growth-raises-2026-outlook/"
     },
     {
-      "headline": "Phantom adds scale limit orders to Phantom Perps, a day after TWAP",
-      "take": "Phantom adds scale limit orders feature to Phantom Perps platform",
+      "headline": "Micron revenue soars 379% amid AI data center build-out",
+      "take": "Micron revenue soars 379% amid AI data center infrastructure buildout",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/phantom-perps-scale-limit-orders/"
-    },
-    {
-      "headline": "Anthropic CFO Krishna Rao becomes a billionaire as shares climb 8% to a record",
-      "take": "Anthropic CFO Krishna Rao becomes billionaire as company shares surge",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-cfo-krishna-rao-billionaire/"
+      "link": "https://cryptobriefing.com/micron-revenue-soars-379-ai-data-centers/"
     }
   ],
   "security": [
     {
-      "headline": "Stacks and Bitcoin push for post-quantum security upgrades",
-      "take": "Stacks and Bitcoin pursue post-quantum security upgrade implementations",
+      "headline": "AI, quantum tech threaten Bitcoin\u2019s cryptographic security, say experts",
+      "take": "AI and quantum tech threaten Bitcoin cryptographic security, experts warn",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/stacks-and-bitcoin-push-for-post-quantum-security-upgrades/"
+      "link": "https://cryptobriefing.com/ai-quantum-tech-threaten-bitcoins-cryptographic-security-say-experts/"
     },
     {
-      "headline": "NSA warns AI could compromise encryption, urges post-quantum cryptography adoption",
-      "take": "NSA warns AI could compromise encryption, urges post-quantum cryptography",
+      "headline": "Google and Mozilla move to phase out P-256 cryptography after NSA warning",
+      "take": "Google and Mozilla phase out P-256 cryptography after NSA warning",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nsa-warns-ai-could-compromise-encryption-urges-post-quantum-cryptography/"
+      "link": "https://cryptobriefing.com/google-mozilla-phase-out-p256-nsa-warning/"
+    },
+    {
+      "headline": "What the NSA encryption warning means for Bitcoin, and what\u2019s still unknown",
+      "take": "NSA encryption warning raises questions about Bitcoin's long-term cryptographic resilience",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/nsa-encryption-warning-bitcoin/"
     }
   ],
   "policy": [
     {
-      "headline": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-      "take": "Democrats push to block World Liberty Financial bank charter approval",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
-    },
-    {
       "headline": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "take": "FinCEN delays MEXC transfer ban by thirty days pending resolution talks",
+      "take": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
       "headline": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "take": "CFTC restricts sports betting contracts in new prediction market rule",
+      "take": "CFTC draws regulatory line on sports betting contracts in prediction-market rule",
       "source": "decrypt",
       "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
+    },
+    {
+      "headline": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "take": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
     }
   ]
 }

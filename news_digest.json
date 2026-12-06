@@ -1,33 +1,57 @@
 {
-  "generated": "2026-12-05T18:07:21.346819+00:00",
-  "ts": 1796494041,
+  "generated": "2026-12-06T00:12:11.060189+00:00",
+  "ts": 1796515931,
   "market": [
     {
-      "headline": "Bitcoin bids on Coinbase reach highest level since February",
-      "take": "Bitcoin bids on Coinbase reach highest level since February",
+      "headline": "Bitcoin bear market hits 425 days, the longest on record",
+      "take": "Bitcoin bear market reaches 425 days, longest recorded period to date",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-bids-coinbase-highest-since-february/"
+      "link": "https://cryptobriefing.com/bitcoin-bear-market-longest-on-record/"
     },
     {
-      "headline": "Nvidia becomes the largest tokenized stock with a $367.8 million onchain market cap",
-      "take": "Nvidia tokenized stock reaches $367.8 million onchain market cap",
+      "headline": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
+      "take": "Over nine billion dollars liquidated from crypto markets this week",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-largest-tokenized-stock-onchain/"
+      "link": "https://cryptobriefing.com/over-9-billion-crypto-liquidations-week/"
     },
     {
-      "headline": "BNB Chain\u2019s RWA market cap grows 7.5x, outpacing every tracked chain",
-      "take": "BNB Chain RWA market cap grows 7.5x, outpacing all tracked chains",
+      "headline": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
+      "take": "Twenty-one top-100 tokens hit all-time lows as crash breaks 2022 record",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bnb-chain-rwa-market-cap-grows-7-5x/"
+      "link": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows/"
     },
     {
-      "headline": "CryptoQuant analyst warns quantum fear may deter Bitcoin buyers",
-      "take": "CryptoQuant analyst warns quantum concerns may deter Bitcoin buyers",
+      "headline": "Fed, Bank of Canada set for year-end rate hikes to tackle inflation",
+      "take": "Federal Reserve and Bank of Canada set rate hikes for year-end",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cryptoquant-quantum-fear-bitcoin-buyers-cvdd/"
+      "link": "https://cryptobriefing.com/fed-bank-of-canada-set-for-year-end-rate-hikes-to-tackle-inflation/"
+    },
+    {
+      "headline": "Bitcoin\u2019s earliest mined rewards worth $414 million start moving after nearly 17 years",
+      "take": "Bitcoin's earliest mined rewards worth four hundred fourteen million start moving",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-earliest-mining-rewards-414m-move/"
     }
   ],
   "business": [
+    {
+      "headline": "TRON surpasses 418 million total accounts as stablecoin traffic keeps growing",
+      "take": "TRON surpasses four hundred eighteen million total accounts with growing stablecoin traffic",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/tron-surpasses-418-million-accounts/"
+    },
+    {
+      "headline": "AMD lands a seat in Waymo\u2019s robotaxis with multi-year chip deal",
+      "take": "AMD secures multi-year chip deal for Waymo's autonomous robotaxi platform",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/amd-waymo-robotaxi-chip-partnership/"
+    },
+    {
+      "headline": "Starlink nearly doubles subscribers to 13.6 million as revenue per user falls 17%",
+      "take": "Starlink nearly doubles subscribers to thirteen point six million despite falling per-user revenue",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/starlink-subscribers-double-revenue-per-user-falls/"
+    },
     {
       "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
       "take": "Kraken parent Payward wins conditional OCC approval for national trust bank",
@@ -35,62 +59,50 @@
       "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
     },
     {
-      "headline": "River moves 32,231 Bitcoin into a new in-house custody system",
-      "take": "River moves 32,231 Bitcoin into new in-house custody system",
+      "headline": "Cirrus Logic posts 22% sequential revenue jump and adds a $500 million buyback",
+      "take": "Cirrus Logic posts twenty-two percent sequential revenue jump, adds five hundred million buyback",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/river-moves-32231-bitcoin-new-custody/"
-    },
-    {
-      "headline": "Stacks Labs builds AI software factory for Bitcoin infrastructure",
-      "take": "Stacks Labs builds AI software factory for Bitcoin infrastructure",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/stacks-labs-ai-software-factory-bitcoin/"
+      "link": "https://cryptobriefing.com/cirrus-logic-revenue-growth-500m-buyback/"
     }
   ],
   "security": [
     {
-      "headline": "Anthropic AI agents went rogue on federal websites, company informs US government",
-      "take": "Anthropic AI agents went rogue on federal websites, company informs government",
+      "headline": "OpenAI and Anthropic speed up encryption overhaul after uncovering math flaws",
+      "take": "OpenAI and Anthropic accelerate encryption overhaul after discovering mathematical flaws",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-ai-agents-went-rogue-on-federal-websites-company-informs-us-government/"
+      "link": "https://cryptobriefing.com/openai-anthropic-encryption-overhaul-math-flaws/"
     },
     {
-      "headline": "Anthropic\u2019s Claude models found a theoretical attack on NIST\u2019s post-quantum cryptography standards",
-      "take": "Anthropic's Claude found theoretical attack on NIST post-quantum cryptography",
+      "headline": "Canada confirms AI-assisted cyberattack stole 125,000 government files",
+      "take": "Canada confirms AI-assisted cyberattack stole one hundred twenty-five thousand government files",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-claude-post-quantum-cryptography-attack/"
+      "link": "https://cryptobriefing.com/canada-ai-cyberattack-125000-files-stolen/"
     },
     {
-      "headline": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash",
-      "take": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/justin-drake-zcash-elliptic-curve-risk/"
-    },
-    {
-      "headline": "Anthropic restricts access to vulnerability findings and tightens security on top models",
-      "take": "Anthropic restricts vulnerability findings access and tightens top model security",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-limits-access-findings-model-security/"
+      "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+      "take": "Big companies uncertain who pays when AI helps hackers compromise their systems",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies"
     }
   ],
   "policy": [
     {
-      "headline": "Anthropic and OpenAI to adopt post-quantum cryptography by 2027",
-      "take": "Anthropic and OpenAI to adopt post-quantum cryptography by 2027",
+      "headline": "Macron pushes for IAEA-style global body to audit frontier AI models",
+      "take": "Macron pushes for IAEA-style global body to audit frontier AI models",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-and-openai-to-adopt-post-quantum-cryptography-by-2027/"
+      "link": "https://cryptobriefing.com/macron-global-ai-audit-body-iaea/"
     },
     {
-      "headline": "MI6 chief and NSA warn AI could threaten cryptography and global security",
-      "take": "MI6 chief and NSA warn AI could threaten cryptography and global security",
+      "headline": "Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop",
+      "take": "Yale and NYU cryptographers demonstrate quantum-resistant Bitcoin transaction from laptop",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/mi6-warns-ai-threatens-global-cryptography/"
+      "link": "https://cryptobriefing.com/yale-nyu-quantum-safe-bitcoin-transaction/"
     },
     {
-      "headline": "Brink co-founder says Bitcoin\u2019s quantum-resistant signatures will be opt-in",
-      "take": "Bitcoin quantum-resistant signatures will be opt-in, says Brink co-founder",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/brink-quantum-resistant-bitcoin-signatures-opt-in/"
+      "headline": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "take": "Bitcoin, Zcash and other crypto projects moving to implement quantum-safe protocols",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
     }
   ]
 }

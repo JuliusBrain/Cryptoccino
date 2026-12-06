@@ -1,90 +1,78 @@
 {
-  "generated": "2026-12-06T07:45:03.584058+00:00",
-  "ts": 1796543103,
+  "generated": "2026-12-06T17:57:47.654183+00:00",
+  "ts": 1796579867,
   "market": [
     {
-      "headline": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
-      "take": "Twenty-one top-100 tokens hit all-time lows as crypto markets decline sharply",
+      "headline": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion",
+      "take": "Bitcoin ETFs face sustained outflows, $5B in 12-day decline",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows/"
+      "link": "https://cryptobriefing.com/bitcoin-etfs-712-million-outflow-session/"
     },
     {
-      "headline": "Tether\u2019s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales",
-      "take": "Tether's reserve buffer may have shrunk to $2-3 billion, Bitcoin untouched",
+      "headline": "Total crypto market adds $100 billion in 24 hours as Bitcoin reclaims $45,000",
+      "take": "Crypto market gains $100B in 24 hours, Bitcoin near $45K",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tether-reserve-buffer-galaxy-no-bitcoin-sales/"
+      "link": "https://cryptobriefing.com/crypto-market-adds-100-billion-24-hours/"
     },
     {
-      "headline": "Uniswap reports over $20B in protocol volume in one week",
-      "take": "Uniswap protocol volume exceeded $20 billion in a single week",
+      "headline": "Glassnode reports $2.1B in Bitcoin losses for long-term holders",
+      "take": "Long-term Bitcoin holders report $2.1B in realized losses",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/uniswap-20-billion-weekly-volume/"
+      "link": "https://cryptobriefing.com/glassnode-bitcoin-long-term-holder-losses/"
     },
     {
-      "headline": "Ethereum staking exits outpace entries for the first time since December 2025",
-      "take": "Ethereum staking exits outpace entries for first time since December 2025",
+      "headline": "Gold gains 5% as Bitcoin drops 26% after NSA\u2019s quantum directive",
+      "take": "Bitcoin drops 26% after NSA quantum directive, gold rises 5%",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ethereum-staking-exit-queue-tops-entries/"
-    },
-    {
-      "headline": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration",
-      "take": "Solana handles 42% of tokenized stock trading; DTCC plans 2027 integration",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/solana-tokenized-stocks-dtcc-2027/"
+      "link": "https://cryptobriefing.com/gold-gains-bitcoin-drops-nsa-quantum-directive/"
     }
   ],
   "business": [
     {
-      "headline": "BNB Chain\u2019s new L1 litepaper maps the full transaction lifecycle",
-      "take": "BNB Chain publishes litepaper mapping full transaction lifecycle architecture",
+      "headline": "DTCC taps Chainlink to power its Collateral AppChain",
+      "take": "DTCC taps Chainlink to power collateral management blockchain",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bnb-chain-new-l1-litepaper-transaction-lifecycle/"
+      "link": "https://cryptobriefing.com/dtcc-chainlink-collateral-appchain-integration/"
     },
     {
-      "headline": "TRON surpasses 418 million total accounts as stablecoin traffic keeps growing",
-      "take": "TRON surpasses 418 million total accounts as stablecoin traffic accelerates",
+      "headline": "Blip launches zero-fee white-label API for Solana crypto cards",
+      "take": "Blip launches zero-fee white-label API for Solana crypto cards",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tron-surpasses-418-million-accounts/"
+      "link": "https://cryptobriefing.com/blip-zero-fee-white-label-solana-crypto-cards/"
     },
     {
-      "headline": "Cirrus Logic posts 22% sequential revenue jump and adds a $500 million buyback",
-      "take": "Cirrus Logic posts 22% sequential revenue jump, announces $500M buyback",
+      "headline": "Payward wins conditional OCC approval for US national trust bank",
+      "take": "Payward wins conditional OCC approval for US national trust bank",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Espresso Systems unveils method to shield Bitcoin from quantum attacks",
+      "take": "Espresso Systems unveils quantum-resistant protection for Bitcoin",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cirrus-logic-revenue-growth-500m-buyback/"
+      "link": "https://cryptobriefing.com/espresso-systems-pqsb-quantum-safe-bitcoin/"
     }
   ],
   "security": [
     {
-      "headline": "Canada confirms AI-assisted cyberattack stole 125,000 government files",
-      "take": "AI-assisted cyberattack stole 125,000 Canadian government files in breach",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/canada-ai-cyberattack-125000-files-stolen/"
-    },
-    {
-      "headline": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-      "take": "OpenAI, Anthropic AI models found weaknesses in internet cryptography systems",
+      "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "take": "Ethereum Foundation warns BN254 cryptography weak, urges Tornado Cash withdrawal",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
     },
     {
-      "headline": "Robert Kiyosaki exits all crypto investments, cites AI hacking fears",
-      "take": "Robert Kiyosaki exits all crypto holdings citing AI hacking security fears",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/robert-kiyosaki-exits-crypto-ai-hacking-fears/"
+      "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "take": "AI-discovered crypto weaknesses pose no immediate threat, experts say",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
     }
   ],
   "policy": [
     {
-      "headline": "NCUA sends final GENIUS Act stablecoin rule to the White House",
-      "take": "NCUA sends final GENIUS Act stablecoin rule to White House for approval",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ncua-genius-act-stablecoin-rule-white-house/"
-    },
-    {
-      "headline": "China weighs export curbs on YMTC\u2019s NAND bonding tech, putting Samsung and SK hynix deals at risk",
-      "take": "China weighs export curbs on YMTC NAND bonding tech affecting chip makers",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/china-export-restrictions-ymtc-nand-bonding/"
+      "headline": "France\u2019s DeFi liability proposal could leave platforms paying",
+      "take": "France proposes DeFi liability rules that could burden platforms",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

@@ -1,108 +1,90 @@
 {
-  "generated": "2026-12-06T00:12:11.060189+00:00",
-  "ts": 1796515931,
+  "generated": "2026-12-06T07:45:03.584058+00:00",
+  "ts": 1796543103,
   "market": [
     {
-      "headline": "Bitcoin bear market hits 425 days, the longest on record",
-      "take": "Bitcoin bear market reaches 425 days, longest recorded period to date",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-bear-market-longest-on-record/"
-    },
-    {
-      "headline": "Over $9 billion liquidated from crypto market this week as longs take the brunt",
-      "take": "Over nine billion dollars liquidated from crypto markets this week",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/over-9-billion-crypto-liquidations-week/"
-    },
-    {
       "headline": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows",
-      "take": "Twenty-one top-100 tokens hit all-time lows as crash breaks 2022 record",
+      "take": "Twenty-one top-100 tokens hit all-time lows as crypto markets decline sharply",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/crypto-crash-21-tokens-all-time-lows/"
     },
     {
-      "headline": "Fed, Bank of Canada set for year-end rate hikes to tackle inflation",
-      "take": "Federal Reserve and Bank of Canada set rate hikes for year-end",
+      "headline": "Tether\u2019s reserve buffer may have shrunk to $2-3 billion, but Galaxy finds no Bitcoin sales",
+      "take": "Tether's reserve buffer may have shrunk to $2-3 billion, Bitcoin untouched",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fed-bank-of-canada-set-for-year-end-rate-hikes-to-tackle-inflation/"
+      "link": "https://cryptobriefing.com/tether-reserve-buffer-galaxy-no-bitcoin-sales/"
     },
     {
-      "headline": "Bitcoin\u2019s earliest mined rewards worth $414 million start moving after nearly 17 years",
-      "take": "Bitcoin's earliest mined rewards worth four hundred fourteen million start moving",
+      "headline": "Uniswap reports over $20B in protocol volume in one week",
+      "take": "Uniswap protocol volume exceeded $20 billion in a single week",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-earliest-mining-rewards-414m-move/"
+      "link": "https://cryptobriefing.com/uniswap-20-billion-weekly-volume/"
+    },
+    {
+      "headline": "Ethereum staking exits outpace entries for the first time since December 2025",
+      "take": "Ethereum staking exits outpace entries for first time since December 2025",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ethereum-staking-exit-queue-tops-entries/"
+    },
+    {
+      "headline": "Solana handles 42% of tokenized stock trading as DTCC plans 2027 integration",
+      "take": "Solana handles 42% of tokenized stock trading; DTCC plans 2027 integration",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/solana-tokenized-stocks-dtcc-2027/"
     }
   ],
   "business": [
     {
+      "headline": "BNB Chain\u2019s new L1 litepaper maps the full transaction lifecycle",
+      "take": "BNB Chain publishes litepaper mapping full transaction lifecycle architecture",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bnb-chain-new-l1-litepaper-transaction-lifecycle/"
+    },
+    {
       "headline": "TRON surpasses 418 million total accounts as stablecoin traffic keeps growing",
-      "take": "TRON surpasses four hundred eighteen million total accounts with growing stablecoin traffic",
+      "take": "TRON surpasses 418 million total accounts as stablecoin traffic accelerates",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/tron-surpasses-418-million-accounts/"
     },
     {
-      "headline": "AMD lands a seat in Waymo\u2019s robotaxis with multi-year chip deal",
-      "take": "AMD secures multi-year chip deal for Waymo's autonomous robotaxi platform",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/amd-waymo-robotaxi-chip-partnership/"
-    },
-    {
-      "headline": "Starlink nearly doubles subscribers to 13.6 million as revenue per user falls 17%",
-      "take": "Starlink nearly doubles subscribers to thirteen point six million despite falling per-user revenue",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/starlink-subscribers-double-revenue-per-user-falls/"
-    },
-    {
-      "headline": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "take": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
-    },
-    {
       "headline": "Cirrus Logic posts 22% sequential revenue jump and adds a $500 million buyback",
-      "take": "Cirrus Logic posts twenty-two percent sequential revenue jump, adds five hundred million buyback",
+      "take": "Cirrus Logic posts 22% sequential revenue jump, announces $500M buyback",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/cirrus-logic-revenue-growth-500m-buyback/"
     }
   ],
   "security": [
     {
-      "headline": "OpenAI and Anthropic speed up encryption overhaul after uncovering math flaws",
-      "take": "OpenAI and Anthropic accelerate encryption overhaul after discovering mathematical flaws",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/openai-anthropic-encryption-overhaul-math-flaws/"
-    },
-    {
       "headline": "Canada confirms AI-assisted cyberattack stole 125,000 government files",
-      "take": "Canada confirms AI-assisted cyberattack stole one hundred twenty-five thousand government files",
+      "take": "AI-assisted cyberattack stole 125,000 Canadian government files in breach",
       "source": "cryptobriefing",
       "link": "https://cryptobriefing.com/canada-ai-cyberattack-125000-files-stolen/"
     },
     {
-      "headline": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
-      "take": "Big companies uncertain who pays when AI helps hackers compromise their systems",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies"
+      "headline": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "take": "OpenAI, Anthropic AI models found weaknesses in internet cryptography systems",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "headline": "Robert Kiyosaki exits all crypto investments, cites AI hacking fears",
+      "take": "Robert Kiyosaki exits all crypto holdings citing AI hacking security fears",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/robert-kiyosaki-exits-crypto-ai-hacking-fears/"
     }
   ],
   "policy": [
     {
-      "headline": "Macron pushes for IAEA-style global body to audit frontier AI models",
-      "take": "Macron pushes for IAEA-style global body to audit frontier AI models",
+      "headline": "NCUA sends final GENIUS Act stablecoin rule to the White House",
+      "take": "NCUA sends final GENIUS Act stablecoin rule to White House for approval",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/macron-global-ai-audit-body-iaea/"
+      "link": "https://cryptobriefing.com/ncua-genius-act-stablecoin-rule-white-house/"
     },
     {
-      "headline": "Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop",
-      "take": "Yale and NYU cryptographers demonstrate quantum-resistant Bitcoin transaction from laptop",
+      "headline": "China weighs export curbs on YMTC\u2019s NAND bonding tech, putting Samsung and SK hynix deals at risk",
+      "take": "China weighs export curbs on YMTC NAND bonding tech affecting chip makers",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/yale-nyu-quantum-safe-bitcoin-transaction/"
-    },
-    {
-      "headline": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "take": "Bitcoin, Zcash and other crypto projects moving to implement quantum-safe protocols",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
+      "link": "https://cryptobriefing.com/china-export-restrictions-ymtc-nand-bonding/"
     }
   ]
 }

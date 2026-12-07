@@ -1,96 +1,96 @@
 {
-  "generated": "2026-12-07T08:38:25.312622+00:00",
-  "ts": 1796632705,
+  "generated": "2026-12-07T22:58:42.647811+00:00",
+  "ts": 1796684322,
   "market": [
     {
-      "headline": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-      "take": "Spot bitcoin ETFs see second-largest weekly outflow on record at $1.8B",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
+      "headline": "Bitcoin drops 22.5% in a week as longs absorb most liquidations",
+      "take": "Bitcoin fell 22.5% weekly as leveraged longs faced major liquidations",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-drops-week-longs-liquidated/"
     },
     {
-      "headline": "STRK climbs 7% in an hour after Upbit listing",
-      "take": "STRK climbs 7% following Upbit listing announcement",
+      "headline": "Top investors sell Bitcoin as ETFs face $4.7B outflows",
+      "take": "Bitcoin ETFs saw $4.7B in outflows as large investors sold positions",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/strk-rises-7-percent-upbit-listing/"
+      "link": "https://cryptobriefing.com/top-investors-sell-bitcoin-etf-outflows/"
     },
     {
-      "headline": "The Smarter Web Company sells 805 BTC for $36M to repay debt",
-      "take": "Smarter Web Company sells 805 BTC for $36M to repay debt",
+      "headline": "Solana perp markets see $306M in weekly liquidations as lending outflows climb",
+      "take": "Solana perp markets liquidated $306M weekly amid lending outflows",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/smarter-web-company-sells-805-btc-repay-debt/"
+      "link": "https://cryptobriefing.com/solana-defi-306m-liquidations-lending-outflows/"
     },
     {
-      "headline": "Remixpoint adds 127.5 Bitcoin to treasury in \u00a51B purchase",
-      "take": "Remixpoint adds 127.5 Bitcoin to treasury via \u00a51B purchase",
+      "headline": "Ionic Digital sells remaining 2,991 bitcoin for $175M",
+      "take": "Ionic Digital sold remaining 2,991 bitcoin for $175 million total",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/remixpoint-adds-127-bitcoin-treasury/"
+      "link": "https://cryptobriefing.com/ionic-digital-sells-remaining-bitcoin-175m/"
+    },
+    {
+      "headline": "Wall Street expects tokenization to move from issuance to everyday use in 2027",
+      "take": "Wall Street expects tokenization adoption to accelerate from issuance to daily use",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/wall-street-tokenization-2027-collateral-trading/"
     }
   ],
   "business": [
     {
-      "headline": "Hanwha Asset Management signs deal with Securitize to explore tokenized ETFs",
-      "take": "Hanwha Asset Management partners with Securitize to explore tokenized ETFs",
+      "headline": "Hyperliquid aims for US expansion before 2029 amid regulatory challenges",
+      "take": "Hyperliquid plans US expansion before 2029 despite regulatory headwinds",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hanwha-asset-management-securitize-tokenize-etfs/"
+      "link": "https://cryptobriefing.com/hyperliquid-us-expansion-before-2029/"
     },
     {
-      "headline": "LayerZero launches Zero mainnet with ATLAS onchain trading engine",
-      "take": "LayerZero launches Zero mainnet with ATLAS onchain trading engine",
+      "headline": "CMCC Global\u2019s tokenized funds begin trading on Bitfinex Securities",
+      "take": "CMCC Global's tokenized funds began trading on Bitfinex Securities platform",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/layerzero-launches-zero-atlas-trading-venue/"
+      "link": "https://cryptobriefing.com/cmcc-global-tokenized-funds-bitfinex-securities/"
     },
     {
-      "headline": "Droplinked launches cross-border trade finance on Avalanche",
-      "take": "Droplinked launches cross-border trade finance platform on Avalanche",
+      "headline": "Robinhood\u2019s 24 Hour Market has processed about $340 billion in volume",
+      "take": "Robinhood's 24-hour market processed approximately $340 billion in volume",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/droplinked-cross-border-trade-finance-avalanche/"
-    },
-    {
-      "headline": "ARK Invest joins LayerZero\u2019s Zero chain as a genesis validator",
-      "take": "ARK Invest joins LayerZero's Zero chain as genesis validator",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ark-invest-layerzero-zero-genesis-validator/"
-    },
-    {
-      "headline": "Aztec open sources Oxide to add a TEE safety net for onchain privacy",
-      "take": "Aztec open sources Oxide privacy layer with TEE safety net",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/aztec-open-sources-oxide-privacy-protocol/"
+      "link": "https://cryptobriefing.com/robinhood-24-hour-market-340-billion-volume/"
     }
   ],
   "security": [
     {
-      "headline": "Ethereum to conduct 65,536-validator test for quantum-resistant security",
-      "take": "Ethereum to conduct 65,536-validator quantum-resistant security test",
+      "headline": "Bitkey reports unauthorized access to customer order data via AfterShip",
+      "take": "Bitkey customers experienced unauthorized access to order data via AfterShip",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ethereum-to-conduct-65536-validator-test-for-quantum-resistant-security/"
+      "link": "https://cryptobriefing.com/bitkey-aftership-customer-order-data-breach/"
     },
     {
-      "headline": "Suspected cyberattack disrupts LG Electronics, halts LG Energy Solution factories worldwide",
-      "take": "Suspected cyberattack disrupts LG Electronics and LG Energy Solution globally",
+      "headline": "One-third of Bitcoin at risk from quantum threats, Delphi Digital warns",
+      "take": "One-third of Bitcoin supply potentially vulnerable to quantum computing threats",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/lg-cyberattack-lg-energy-solution-factories-halt/"
+      "link": "https://cryptobriefing.com/one-third-of-bitcoin-at-risk-from-quantum-threats-delphi-digital-warns/"
     },
     {
-      "headline": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-      "take": "NSA weighs restrictions on AI-powered cryptography research by tech firms",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+      "headline": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "take": "Binance moved $15 billion in Bitcoin citing quantum and AI security concerns",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+    },
+    {
+      "headline": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "take": "Nestl\u00e9 breach victims demand $80 million in Bitcoin or Monero ransom",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
     }
   ],
   "policy": [
     {
-      "headline": "UK regulators set out 18-point roadmap to take tokenization mainstream",
-      "take": "UK regulators publish 18-point roadmap to mainstream tokenization",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/uk-fca-bank-of-england-tokenization-roadmap/"
+      "headline": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
+      "take": "Bank lobby supports Maxine Waters' effort to reclaim House committee chairmanship",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23",
-      "take": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hkma-weekly-rmb-tenders-december-23/"
+      "headline": "Kalshi urges Supreme Court to pump the brakes on New Jersey\u2019s prediction market challenge",
+      "take": "Kalshi asks Supreme Court to pause New Jersey's prediction market legal challenge",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152"
     }
   ]
 }

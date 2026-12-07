@@ -1,90 +1,96 @@
 {
-  "generated": "2026-12-07T00:20:25.161971+00:00",
-  "ts": 1796602825,
+  "generated": "2026-12-07T08:38:25.312622+00:00",
+  "ts": 1796632705,
   "market": [
     {
-      "headline": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms",
-      "take": "Bitcoin supply in loss reaches 55%, matching historical bear-market bottom levels",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-supply-in-loss-hits-55-percent-2/"
+      "headline": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "take": "Spot bitcoin ETFs see second-largest weekly outflow on record at $1.8B",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864"
     },
     {
-      "headline": "Michael Saylor outlines Bitcoin\u2019s quantum security strategy as price slides below $42,000",
-      "take": "Bitcoin price slides below $42,000 amid quantum security strategy discussions",
+      "headline": "STRK climbs 7% in an hour after Upbit listing",
+      "take": "STRK climbs 7% following Upbit listing announcement",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/saylor-bitcoin-quantum-security-strategy/"
+      "link": "https://cryptobriefing.com/strk-rises-7-percent-upbit-listing/"
     },
     {
-      "headline": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-      "take": "Bitcoin steadies after market reassesses AI encryption threat concerns",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
+      "headline": "The Smarter Web Company sells 805 BTC for $36M to repay debt",
+      "take": "Smarter Web Company sells 805 BTC for $36M to repay debt",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/smarter-web-company-sells-805-btc-repay-debt/"
+    },
+    {
+      "headline": "Remixpoint adds 127.5 Bitcoin to treasury in \u00a51B purchase",
+      "take": "Remixpoint adds 127.5 Bitcoin to treasury via \u00a51B purchase",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/remixpoint-adds-127-bitcoin-treasury/"
     }
   ],
   "business": [
     {
-      "headline": "Aptos unveils USDC Vault with a path to post-quantum security",
-      "take": "Aptos launches USDC Vault with post-quantum security pathway",
+      "headline": "Hanwha Asset Management signs deal with Securitize to explore tokenized ETFs",
+      "take": "Hanwha Asset Management partners with Securitize to explore tokenized ETFs",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/aptos-usdc-vault-post-quantum-security/"
+      "link": "https://cryptobriefing.com/hanwha-asset-management-securitize-tokenize-etfs/"
     },
     {
-      "headline": "Anything shuts down AI app builder a year after $100M valuation",
-      "take": "Anything shuts down AI app builder one year after $100M valuation",
+      "headline": "LayerZero launches Zero mainnet with ATLAS onchain trading engine",
+      "take": "LayerZero launches Zero mainnet with ATLAS onchain trading engine",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anything-shuts-down-ai-app-builder-a-year-after-100m-valuation/"
+      "link": "https://cryptobriefing.com/layerzero-launches-zero-atlas-trading-venue/"
     },
     {
-      "headline": "Payward wins conditional OCC approval for US national trust bank",
-      "take": "Payward wins conditional OCC approval to operate US national trust bank",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Droplinked launches cross-border trade finance on Avalanche",
+      "take": "Droplinked launches cross-border trade finance platform on Avalanche",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/droplinked-cross-border-trade-finance-avalanche/"
+    },
+    {
+      "headline": "ARK Invest joins LayerZero\u2019s Zero chain as a genesis validator",
+      "take": "ARK Invest joins LayerZero's Zero chain as genesis validator",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ark-invest-layerzero-zero-genesis-validator/"
+    },
+    {
+      "headline": "Aztec open sources Oxide to add a TEE safety net for onchain privacy",
+      "take": "Aztec open sources Oxide privacy layer with TEE safety net",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/aztec-open-sources-oxide-privacy-protocol/"
     }
   ],
   "security": [
     {
-      "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "take": "Ethereum Foundation flags BN254 cryptography weakness, urges fund withdrawals",
+      "headline": "Ethereum to conduct 65,536-validator test for quantum-resistant security",
+      "take": "Ethereum to conduct 65,536-validator quantum-resistant security test",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ethereum-to-conduct-65536-validator-test-for-quantum-resistant-security/"
+    },
+    {
+      "headline": "Suspected cyberattack disrupts LG Electronics, halts LG Energy Solution factories worldwide",
+      "take": "Suspected cyberattack disrupts LG Electronics and LG Energy Solution globally",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/lg-cyberattack-lg-energy-solution-factories-halt/"
+    },
+    {
+      "headline": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "take": "NSA weighs restrictions on AI-powered cryptography research by tech firms",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
-    },
-    {
-      "headline": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
-      "take": "Vitalik Buterin warns Ethereum validator cryptography no longer comfortably safe",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/vitalik-buterin-ethereum-validator-cryptography-bls12-381/"
-    },
-    {
-      "headline": "Bitcoin Core developers prioritize post-quantum signature proposals by January",
-      "take": "Bitcoin Core developers prioritize post-quantum signature proposals by January",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-core-developers-post-quantum-signatures/"
-    },
-    {
-      "headline": "US investigates Nvidia over export-control compliance concerns",
-      "take": "US investigates Nvidia over export-control compliance concerns and practices",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-investigates-nvidia-over-export-control-compliance-concerns/"
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
     }
   ],
   "policy": [
     {
-      "headline": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-      "take": "NSA weighs security clearances for AI researchers working on encryption",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-    },
-    {
-      "headline": "UK government prioritises AI growth, rejects calls for new AI laws",
-      "take": "UK government prioritizes AI growth, rejects calls for new AI regulations",
+      "headline": "UK regulators set out 18-point roadmap to take tokenization mainstream",
+      "take": "UK regulators publish 18-point roadmap to mainstream tokenization",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/"
+      "link": "https://cryptobriefing.com/uk-fca-bank-of-england-tokenization-roadmap/"
     },
     {
-      "headline": "France\u2019s DeFi liability proposal could leave platforms paying",
-      "take": "France proposes DeFi liability framework potentially requiring platform payment obligations",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23",
+      "take": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/hkma-weekly-rmb-tenders-december-23/"
     }
   ]
 }

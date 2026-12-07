@@ -1,76 +1,88 @@
 {
-  "generated": "2026-12-06T17:57:47.654183+00:00",
-  "ts": 1796579867,
+  "generated": "2026-12-07T00:20:25.161971+00:00",
+  "ts": 1796602825,
   "market": [
     {
-      "headline": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion",
-      "take": "Bitcoin ETFs face sustained outflows, $5B in 12-day decline",
+      "headline": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms",
+      "take": "Bitcoin supply in loss reaches 55%, matching historical bear-market bottom levels",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-etfs-712-million-outflow-session/"
+      "link": "https://cryptobriefing.com/bitcoin-supply-in-loss-hits-55-percent-2/"
     },
     {
-      "headline": "Total crypto market adds $100 billion in 24 hours as Bitcoin reclaims $45,000",
-      "take": "Crypto market gains $100B in 24 hours, Bitcoin near $45K",
+      "headline": "Michael Saylor outlines Bitcoin\u2019s quantum security strategy as price slides below $42,000",
+      "take": "Bitcoin price slides below $42,000 amid quantum security strategy discussions",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-market-adds-100-billion-24-hours/"
+      "link": "https://cryptobriefing.com/saylor-bitcoin-quantum-security-strategy/"
     },
     {
-      "headline": "Glassnode reports $2.1B in Bitcoin losses for long-term holders",
-      "take": "Long-term Bitcoin holders report $2.1B in realized losses",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/glassnode-bitcoin-long-term-holder-losses/"
-    },
-    {
-      "headline": "Gold gains 5% as Bitcoin drops 26% after NSA\u2019s quantum directive",
-      "take": "Bitcoin drops 26% after NSA quantum directive, gold rises 5%",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gold-gains-bitcoin-drops-nsa-quantum-directive/"
+      "headline": "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+      "take": "Bitcoin steadies after market reassesses AI encryption threat concerns",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
     }
   ],
   "business": [
     {
-      "headline": "DTCC taps Chainlink to power its Collateral AppChain",
-      "take": "DTCC taps Chainlink to power collateral management blockchain",
+      "headline": "Aptos unveils USDC Vault with a path to post-quantum security",
+      "take": "Aptos launches USDC Vault with post-quantum security pathway",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/dtcc-chainlink-collateral-appchain-integration/"
+      "link": "https://cryptobriefing.com/aptos-usdc-vault-post-quantum-security/"
     },
     {
-      "headline": "Blip launches zero-fee white-label API for Solana crypto cards",
-      "take": "Blip launches zero-fee white-label API for Solana crypto cards",
+      "headline": "Anything shuts down AI app builder a year after $100M valuation",
+      "take": "Anything shuts down AI app builder one year after $100M valuation",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/blip-zero-fee-white-label-solana-crypto-cards/"
+      "link": "https://cryptobriefing.com/anything-shuts-down-ai-app-builder-a-year-after-100m-valuation/"
     },
     {
       "headline": "Payward wins conditional OCC approval for US national trust bank",
-      "take": "Payward wins conditional OCC approval for US national trust bank",
+      "take": "Payward wins conditional OCC approval to operate US national trust bank",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Espresso Systems unveils method to shield Bitcoin from quantum attacks",
-      "take": "Espresso Systems unveils quantum-resistant protection for Bitcoin",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/espresso-systems-pqsb-quantum-safe-bitcoin/"
     }
   ],
   "security": [
     {
       "headline": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "take": "Ethereum Foundation warns BN254 cryptography weak, urges Tornado Cash withdrawal",
+      "take": "Ethereum Foundation flags BN254 cryptography weakness, urges fund withdrawals",
       "source": "theblock",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
     },
     {
-      "headline": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "take": "AI-discovered crypto weaknesses pose no immediate threat, experts say",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+      "headline": "Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe",
+      "take": "Vitalik Buterin warns Ethereum validator cryptography no longer comfortably safe",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/vitalik-buterin-ethereum-validator-cryptography-bls12-381/"
+    },
+    {
+      "headline": "Bitcoin Core developers prioritize post-quantum signature proposals by January",
+      "take": "Bitcoin Core developers prioritize post-quantum signature proposals by January",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-core-developers-post-quantum-signatures/"
+    },
+    {
+      "headline": "US investigates Nvidia over export-control compliance concerns",
+      "take": "US investigates Nvidia over export-control compliance concerns and practices",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-investigates-nvidia-over-export-control-compliance-concerns/"
     }
   ],
   "policy": [
     {
+      "headline": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "take": "NSA weighs security clearances for AI researchers working on encryption",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+      "headline": "UK government prioritises AI growth, rejects calls for new AI laws",
+      "take": "UK government prioritizes AI growth, rejects calls for new AI regulations",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/"
+    },
+    {
       "headline": "France\u2019s DeFi liability proposal could leave platforms paying",
-      "take": "France proposes DeFi liability rules that could burden platforms",
+      "take": "France proposes DeFi liability framework potentially requiring platform payment obligations",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }

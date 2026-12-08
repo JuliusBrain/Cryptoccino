@@ -1,96 +1,108 @@
 {
-  "generated": "2026-12-07T22:58:42.647811+00:00",
-  "ts": 1796684322,
+  "generated": "2026-12-08T10:59:49.986410+00:00",
+  "ts": 1796727589,
   "market": [
     {
-      "headline": "Bitcoin drops 22.5% in a week as longs absorb most liquidations",
-      "take": "Bitcoin fell 22.5% weekly as leveraged longs faced major liquidations",
+      "headline": "Hyperliquid\u2019s weekly revenue hits record $33M, up 84% amid bitcoin volatility",
+      "take": "Hyperliquid weekly revenue hits $33M, up 84% amid bitcoin volatility",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-drops-week-longs-liquidated/"
+      "link": "https://cryptobriefing.com/hyperliquids-weekly-revenue-hits-record-33m-up-84-amid-bitcoin-volatility/"
     },
     {
-      "headline": "Top investors sell Bitcoin as ETFs face $4.7B outflows",
-      "take": "Bitcoin ETFs saw $4.7B in outflows as large investors sold positions",
+      "headline": "Bitcoin realized cap posts sharpest 30-day drop since the FTX crash",
+      "take": "Bitcoin realized cap posts sharpest 30-day drop since FTX collapse",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/top-investors-sell-bitcoin-etf-outflows/"
+      "link": "https://cryptobriefing.com/bitcoin-realized-cap-sharpest-drop-since-ftx/"
     },
     {
-      "headline": "Solana perp markets see $306M in weekly liquidations as lending outflows climb",
-      "take": "Solana perp markets liquidated $306M weekly amid lending outflows",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/solana-defi-306m-liquidations-lending-outflows/"
+      "headline": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "take": "Ionic Digital sells entire bitcoin treasury for $175M to fund AI",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236"
     },
     {
-      "headline": "Ionic Digital sells remaining 2,991 bitcoin for $175M",
-      "take": "Ionic Digital sold remaining 2,991 bitcoin for $175 million total",
+      "headline": "Binance migrates $15B in Bitcoin amid quantum security concerns",
+      "take": "Binance migrates $15B in Bitcoin citing quantum security concerns",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ionic-digital-sells-remaining-bitcoin-175m/"
+      "link": "https://cryptobriefing.com/binance-migrates-15b-in-bitcoin-amid-quantum-security-concerns/"
     },
     {
-      "headline": "Wall Street expects tokenization to move from issuance to everyday use in 2027",
-      "take": "Wall Street expects tokenization adoption to accelerate from issuance to daily use",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/wall-street-tokenization-2027-collateral-trading/"
+      "headline": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "take": "Bitcoin OG miner moves $879M then pauses; analysts monitor position",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216"
     }
   ],
   "business": [
     {
-      "headline": "Hyperliquid aims for US expansion before 2029 amid regulatory challenges",
-      "take": "Hyperliquid plans US expansion before 2029 despite regulatory headwinds",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hyperliquid-us-expansion-before-2029/"
+      "headline": "DBS launches tokenized physical gold from as little as 1 gram",
+      "take": "DBS launches tokenized physical gold starting from one gram minimum",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224"
     },
     {
-      "headline": "CMCC Global\u2019s tokenized funds begin trading on Bitfinex Securities",
-      "take": "CMCC Global's tokenized funds began trading on Bitfinex Securities platform",
+      "headline": "CoreWeave secures over $9.5 billion in financing to cover backlog through 2027",
+      "take": "CoreWeave secures $9.5B financing to cover backlog through 2027",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cmcc-global-tokenized-funds-bitfinex-securities/"
+      "link": "https://cryptobriefing.com/coreweave-secures-over-95-billion-in-financing-to-cover-backlog-through-2027/"
     },
     {
-      "headline": "Robinhood\u2019s 24 Hour Market has processed about $340 billion in volume",
-      "take": "Robinhood's 24-hour market processed approximately $340 billion in volume",
+      "headline": "Brickken develops Ethereum standards for AI agent authorization",
+      "take": "Brickken develops Ethereum standards for AI agent authorization framework",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/robinhood-24-hour-market-340-billion-volume/"
+      "link": "https://cryptobriefing.com/brickken-ethereum-standards-ai-agent-authorization/"
+    },
+    {
+      "headline": "White Circle confirms $11M seed round; $60M Series A claims unverified",
+      "take": "White Circle confirms $11M seed round; Series A claims remain unverified",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/white-circle-60m-series-a-ai-safety/"
     }
   ],
   "security": [
     {
-      "headline": "Bitkey reports unauthorized access to customer order data via AfterShip",
-      "take": "Bitkey customers experienced unauthorized access to order data via AfterShip",
+      "headline": "Bitkey discloses breach exposing 8,708 customer emails through AfterShip",
+      "take": "Bitkey breach exposes 8,708 customer emails via shipping partner AfterShip",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitkey-aftership-customer-order-data-breach/"
+      "link": "https://cryptobriefing.com/bitkey-data-breach-aftership-customer-emails/"
     },
     {
-      "headline": "One-third of Bitcoin at risk from quantum threats, Delphi Digital warns",
-      "take": "One-third of Bitcoin supply potentially vulnerable to quantum computing threats",
+      "headline": "AI labs identify potential ECC vulnerability, sparking crypto divestment rumors",
+      "take": "AI labs identify potential ECC vulnerability sparking cryptography concerns",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/one-third-of-bitcoin-at-risk-from-quantum-threats-delphi-digital-warns/"
+      "link": "https://cryptobriefing.com/ai-labs-identify-potential-ecc-vulnerability-sparking-crypto-divestment-rumors/"
     },
     {
-      "headline": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "take": "Binance moved $15 billion in Bitcoin citing quantum and AI security concerns",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+      "headline": "Chainlink begins post-quantum upgrades, plans AI risk fixes by 2027",
+      "take": "Chainlink begins post-quantum upgrades, plans AI risk fixes by 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/chainlink-begins-post-quantum-upgrades-plans-ai-risk-fixes-by-2027/"
     },
     {
-      "headline": "Nestl\u00e9 Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "take": "Nestl\u00e9 breach victims demand $80 million in Bitcoin or Monero ransom",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
+      "headline": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "take": "Bitcoin developers detail post-quantum upgrade with industry support pledge",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
     }
   ],
   "policy": [
     {
-      "headline": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
-      "take": "Bank lobby supports Maxine Waters' effort to reclaim House committee chairmanship",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "ECB will accept DLT-issued assets as collateral for Eurosystem credit operations",
+      "take": "ECB will accept DLT-issued assets as collateral for Eurosystem credit",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ecb-dlt-assets-eurosystem-collateral/"
     },
     {
-      "headline": "Kalshi urges Supreme Court to pump the brakes on New Jersey\u2019s prediction market challenge",
-      "take": "Kalshi asks Supreme Court to pause New Jersey's prediction market legal challenge",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-07-kalshi-urges-supreme-court-pump-brakes-new-jersey-prediction-market-challenge-451152"
+      "headline": "Special forces soldier goes on trial over $400,000 Polymarket bets on Maduro raid",
+      "take": "Special forces soldier tried for $400K Polymarket bets on Maduro raid",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/soldier-trial-polymarket-maduro-raid-bets/"
+    },
+    {
+      "headline": "Japan targets more than 20 GW of AI data center capacity by fiscal 2035",
+      "take": "Japan targets over 20 GW AI data center capacity by fiscal 2035",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/japan-ai-data-center-capacity-20-gw/"
     }
   ]
 }

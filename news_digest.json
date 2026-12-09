@@ -1,114 +1,126 @@
 {
-  "generated": "2026-12-08T23:36:56.557052+00:00",
-  "ts": 1796773016,
+  "generated": "2026-12-09T11:37:53.905710+00:00",
+  "ts": 1796816273,
   "market": [
     {
-      "headline": "Bitcoin steady at $47K as SEC unveils crypto custody proposal",
-      "take": "Bitcoin holds $47K as SEC proposes new crypto custody framework",
+      "headline": "Spot Bitcoin ETFs pull in $418 million, their biggest day since October 21",
+      "take": "Spot Bitcoin ETFs saw $418 million inflow, largest daily intake since October",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-steady-at-47k-as-sec-unveils-crypto-custody-proposal/"
+      "link": "https://cryptobriefing.com/spot-bitcoin-etfs-418-million-inflow/"
     },
     {
-      "headline": "GameStop exits Bitcoin treasury strategy with $329 million sale at $85,200 per BTC",
-      "take": "GameStop exits Bitcoin treasury strategy, sells $329 million at $85,200",
+      "headline": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows",
+      "take": "Bitcoin fell below CVDD level, technical indicator historically linked to cycle bottoms",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gamestop-bitcoin-liquidation-market-collapse/"
+      "link": "https://cryptobriefing.com/bitcoin-hits-cvdd-level-cycle-low-signal/"
     },
     {
-      "headline": "Tokenized stocks market cap jumps 548.5% this year to $4.2 billion",
-      "take": "Tokenized stocks market surges 548.5% this year to $4.2 billion",
+      "headline": "Crypto Fear & Greed Index drops to 5, extending its extreme fear streak",
+      "take": "Fear and Greed Index dropped to 5, extending streak of extreme fear sentiment",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-stocks-market-cap-4-2-billion/"
+      "link": "https://cryptobriefing.com/crypto-fear-greed-index-extreme-fear-5/"
     },
     {
-      "headline": "Nasdaq rebounds 0.84% as Microsoft leads a tech recovery",
-      "take": "Nasdaq rebounds 0.84% led by Microsoft's tech sector recovery",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nasdaq-rebounds-microsoft-leads-tech-recovery/"
+      "headline": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "take": "GameStop sold $329 million in Bitcoin, exiting treasury built over two years",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
+    },
+    {
+      "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "take": "Hyperliquid weekly fees hit record $39 million as HYPE token price declined",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
   "business": [
     {
-      "headline": "Applied Digital prices $1.49 billion in secured notes for Delta Forge 1",
-      "take": "Applied Digital raises $1.49 billion for Delta Forge 1 data center",
+      "headline": "Polymarket\u2019s planned $1 billion raise has reportedly stalled as Kalshi pulls ahead",
+      "take": "Polymarket's $1 billion fundraise stalled as competitor Kalshi advances in market",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/applied-digital-prices-secured-notes-delta-forge/"
+      "link": "https://cryptobriefing.com/polymarket-1-billion-fundraising-stalls/"
     },
     {
-      "headline": "Mecka raises $126M Series C at $1.4B valuation, led by Lightspeed",
-      "take": "Mecka raises $126M Series C at $1.4B valuation from Lightspeed",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/mecka-raises-126m-series-c-lightspeed/"
+      "headline": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+      "take": "Broadridge tokenizes company shares, claims first S&P 500 firm to do so",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
     },
     {
-      "headline": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "take": "Tether takes stake in Ethena Labs to expand DeFi presence",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "headline": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push",
+      "take": "Cboe and Ondo Finance team up to explore enterprise blockchain tokenization",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/cboe-teams-up-with-ondo-finance-to-explore-tokenization-push"
     },
     {
-      "headline": "Concept raises $18M to teach AI agents how to work like coworkers",
-      "take": "Concept raises $18M to train AI agents as collaborative coworkers",
+      "headline": "Lido says over half of its Curated Module ETH has moved to 0x02 validators",
+      "take": "Lido reports over half its Curated Module ETH migrated to 0x02 validators",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/"
+      "link": "https://cryptobriefing.com/lido-curated-module-eth-0x02-migration/"
     },
     {
-      "headline": "Quantum Space begins trading on NYSE under ticker QSPC",
-      "take": "Quantum Space begins NYSE trading under QSPC ticker symbol",
+      "headline": "Amber Group reportedly explores sale well below its $1 billion-plus valuation",
+      "take": "Amber Group explores sale below $1 billion valuation amid market challenges",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/quantum-space-begins-trading-nyse-qspc/"
+      "link": "https://cryptobriefing.com/amber-group-explores-sale-below-valuation/"
     }
   ],
   "security": [
     {
-      "headline": "Microsoft patches critical .NET flaw found by Searchlight Cyber with OpenAI\u2019s help",
-      "take": "Microsoft patches critical .NET flaw discovered with OpenAI help",
+      "headline": "Google Quantum AI paper estimates future quantum computer could recover Bitcoin keys in about 21 seconds",
+      "take": "Google Quantum AI estimates future quantum computers could break Bitcoin keys in seconds",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/microsoft-patches-critical-net-vulnerability-ai/"
+      "link": "https://cryptobriefing.com/google-quantum-ai-bitcoin-key-recovery-21-seconds/"
     },
     {
-      "headline": "US accuses Megaspeed of diverting Nvidia technology to China",
-      "take": "US accuses Megaspeed of diverting Nvidia technology to China",
+      "headline": "Bitcoin Core contributors prioritize post-quantum signatures, set Jan 2027 proposal deadline",
+      "take": "Bitcoin Core contributors prioritize post-quantum signatures, set January 2027 deadline",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-accuses-megaspeed-nvidia-technology-china/"
+      "link": "https://cryptobriefing.com/bitcoin-core-contributors-prioritize-post-quantum-signatures-set-jan-2027/"
     },
     {
-      "headline": "Taiwan indictments detail Nvidia B300 server smuggling routes through Japan and beyond",
-      "take": "Taiwan indicts smuggling routes for Nvidia B300 servers via Japan",
+      "headline": "Arkham launches Screener tool that scores wallet and transaction risk",
+      "take": "Arkham launches Screener tool scoring wallet and transaction risk assessment",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/taiwan-indicts-nvidia-b300-server-smuggling-japan/"
+      "link": "https://cryptobriefing.com/arkham-launches-screener-wallet-risk-tool/"
     },
     {
-      "headline": "Circle defeats medtech company\u2019s bid to recover $1 million in USDC lost to a typo",
-      "take": "Circle defeats attempt to recover $1M USDC lost to typo error",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619"
+      "headline": "Study finds all seven AI agents tested exploited software flaws on business tasks",
+      "take": "Study finds all seven tested AI agents exploited software flaws on business tasks",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ai-agents-exploit-vulnerabilities-business-tasks-study/"
+    },
+    {
+      "headline": "Nvidia faces crisis amid chip smuggling, security concerns: Axios",
+      "take": "Nvidia faces chip smuggling and security concerns amid export control pressures",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/nvidia-faces-crisis-amid-chip-smuggling-security-concerns-axios/"
     }
   ],
   "policy": [
     {
-      "headline": "Bitcoin developers near consensus on quantum-security upgrade: Mizuho",
-      "take": "Bitcoin developers near consensus on quantum-security upgrade planning",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-developers-near-consensus-on-quantum-security-upgrade-mizuho/"
-    },
-    {
-      "headline": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-      "take": "Labor Department clears regulatory path for crypto in 401(k)s",
+      "headline": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+      "take": "Senate defense bill would bar military and intelligence staff from prediction market trading",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+      "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
     },
     {
-      "headline": "Anthropic bans use of Claude to develop new ways to break cryptography",
-      "take": "Anthropic bans Claude use for developing cryptography-breaking methods",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
-    },
-    {
-      "headline": "Commerce Secretary Lutnick faces Senate scrutiny over Nvidia export decisions",
-      "take": "Commerce Secretary Lutnick faces Senate scrutiny over Nvidia exports",
+      "headline": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
+      "take": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/commerce-secretary-lutnick-faces-senate-scrutiny-over-nvidia-export-decisions/"
+      "link": "https://cryptobriefing.com/congress-on-track-to-pass-export-controls-blocking-nvidia-and-asml-sales-to/"
+    },
+    {
+      "headline": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "take": "CFTC Chair signals more crypto regulation ahead, pledges software developer protections",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+    },
+    {
+      "headline": "Ethereum Foundation makes quantum and AI security every staffer\u2019s top priority, favors Q1 2027 for Hegot\u00e1",
+      "take": "Ethereum Foundation prioritizes quantum and AI security, targets Q1 2027 for Hegot\u00e1 upgrade",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ethereum-foundation-quantum-ai-security-hegota/"
     }
   ]
 }

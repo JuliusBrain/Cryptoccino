@@ -1,126 +1,114 @@
 {
-  "generated": "2026-12-09T11:37:53.905710+00:00",
-  "ts": 1796816273,
+  "generated": "2026-12-10T03:16:08.820246+00:00",
+  "ts": 1796872568,
   "market": [
     {
-      "headline": "Spot Bitcoin ETFs pull in $418 million, their biggest day since October 21",
-      "take": "Spot Bitcoin ETFs saw $418 million inflow, largest daily intake since October",
+      "headline": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+      "take": "Bitcoin and ether retreat as Fed raises rates despite Trump pressure",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+    },
+    {
+      "headline": "Broadcom raises fiscal 2027 AI revenue forecast to $125 billion",
+      "take": "Broadcom raises fiscal 2027 AI revenue forecast to $125 billion",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/spot-bitcoin-etfs-418-million-inflow/"
+      "link": "https://cryptobriefing.com/broadcom-raises-fy27-ai-revenue-forecast/"
     },
     {
-      "headline": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows",
-      "take": "Bitcoin fell below CVDD level, technical indicator historically linked to cycle bottoms",
+      "headline": "WTI drops near $81 on supply surplus concerns, rising US crude inventories: FX",
+      "take": "WTI crude drops near $81 on supply surplus and rising inventories",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-hits-cvdd-level-cycle-low-signal/"
-    },
-    {
-      "headline": "Crypto Fear & Greed Index drops to 5, extending its extreme fear streak",
-      "take": "Fear and Greed Index dropped to 5, extending streak of extreme fear sentiment",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-fear-greed-index-extreme-fear-5/"
-    },
-    {
-      "headline": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-      "take": "GameStop sold $329 million in Bitcoin, exiting treasury built over two years",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
-    },
-    {
-      "headline": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "take": "Hyperliquid weekly fees hit record $39 million as HYPE token price declined",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "link": "https://cryptobriefing.com/wti-drops-near-81-on-supply-surplus-concerns-rising-us-crude-inventories-fx/"
     }
   ],
   "business": [
     {
-      "headline": "Polymarket\u2019s planned $1 billion raise has reportedly stalled as Kalshi pulls ahead",
-      "take": "Polymarket's $1 billion fundraise stalled as competitor Kalshi advances in market",
+      "headline": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "take": "Solana assembles 60-member quantum defense squad with Coinbase, Mastercard, Stripe",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+    },
+    {
+      "headline": "SEALSQ signs Texas Instruments deals that could bring in up to $50 million for post-quantum chips",
+      "take": "SEALSQ signs Texas Instruments deals potentially worth $50 million for post-quantum chips",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/polymarket-1-billion-fundraising-stalls/"
+      "link": "https://cryptobriefing.com/sealsq-texas-instruments-post-quantum-chips/"
     },
     {
-      "headline": "Broadridge tokenizes its own shares, claiming S&P 500 first",
-      "take": "Broadridge tokenizes company shares, claims first S&P 500 firm to do so",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
-    },
-    {
-      "headline": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push",
-      "take": "Cboe and Ondo Finance team up to explore enterprise blockchain tokenization",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/cboe-teams-up-with-ondo-finance-to-explore-tokenization-push"
-    },
-    {
-      "headline": "Lido says over half of its Curated Module ETH has moved to 0x02 validators",
-      "take": "Lido reports over half its Curated Module ETH migrated to 0x02 validators",
+      "headline": "Optimism reportedly lays off roughly half its staff in second round of cuts this year",
+      "take": "Optimism lays off roughly half its staff in second cut this year",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/lido-curated-module-eth-0x02-migration/"
+      "link": "https://cryptobriefing.com/optimism-reportedly-lays-off-half-staff/"
     },
     {
-      "headline": "Amber Group reportedly explores sale well below its $1 billion-plus valuation",
-      "take": "Amber Group explores sale below $1 billion valuation amid market challenges",
+      "headline": "Figure and Provenance publish post-quantum migration plan for Layer 1 network",
+      "take": "Figure and Provenance publish post-quantum migration plan for Layer 1",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/amber-group-explores-sale-below-valuation/"
+      "link": "https://cryptobriefing.com/figure-and-provenance-publish-post-quantum-migration-plan-for-layer-1-network/"
+    },
+    {
+      "headline": "Adobe beats fourth-quarter earnings and revenue estimates",
+      "take": "Adobe beats fourth-quarter earnings and revenue estimates",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/adobe-beats-q4-earnings-revenue-estimates/"
     }
   ],
   "security": [
     {
-      "headline": "Google Quantum AI paper estimates future quantum computer could recover Bitcoin keys in about 21 seconds",
-      "take": "Google Quantum AI estimates future quantum computers could break Bitcoin keys in seconds",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/google-quantum-ai-bitcoin-key-recovery-21-seconds/"
+      "headline": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "take": "Ethereum Foundation enters war mode against quantum threat, eyes early 2027",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
     },
     {
-      "headline": "Bitcoin Core contributors prioritize post-quantum signatures, set Jan 2027 proposal deadline",
-      "take": "Bitcoin Core contributors prioritize post-quantum signatures, set January 2027 deadline",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-core-contributors-prioritize-post-quantum-signatures-set-jan-2027/"
+      "headline": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
+      "take": "Git and ClickFix attacks traced to same OtterCandy infrastructure",
+      "source": "seal_radar",
+      "link": "https://radar.securityalliance.org/tracing-contagious-interviews-git-and-clickfix-attacks-to-the-same-ottercandy-infrastructure/"
     },
     {
-      "headline": "Arkham launches Screener tool that scores wallet and transaction risk",
-      "take": "Arkham launches Screener tool scoring wallet and transaction risk assessment",
+      "headline": "Coinbase CFO says most stored Bitcoin can resist quantum attacks",
+      "take": "Coinbase CFO says most stored Bitcoin resists quantum attacks currently",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/arkham-launches-screener-wallet-risk-tool/"
+      "link": "https://cryptobriefing.com/coinbase-cfo-says-most-stored-bitcoin-can-resist-quantum-attacks/"
     },
     {
-      "headline": "Study finds all seven AI agents tested exploited software flaws on business tasks",
-      "take": "Study finds all seven tested AI agents exploited software flaws on business tasks",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ai-agents-exploit-vulnerabilities-business-tasks-study/"
-    },
-    {
-      "headline": "Nvidia faces crisis amid chip smuggling, security concerns: Axios",
-      "take": "Nvidia faces chip smuggling and security concerns amid export control pressures",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nvidia-faces-crisis-amid-chip-smuggling-security-concerns-axios/"
+      "headline": "Chainalysis Targets Scam Centers in Thai Police\u2019s \u2018Operation Disruption Week\u2019",
+      "take": "Chainalysis targets scam centers in Thai police's Operation Disruption Week",
+      "source": "chainalysis",
+      "link": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/"
     }
   ],
   "policy": [
     {
-      "headline": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
-      "take": "Senate defense bill would bar military and intelligence staff from prediction market trading",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
+      "headline": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "take": "Hong Kong passes crypto tax break to court funds and family offices",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
-      "take": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
+      "headline": "EU reaches deal on digital euro and safeguards for cash payments",
+      "take": "EU reaches deal on digital euro with safeguards for cash payments",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/congress-on-track-to-pass-export-controls-blocking-nvidia-and-asml-sales-to/"
+      "link": "https://cryptobriefing.com/eu-digital-euro-agreement-cash/"
     },
     {
-      "headline": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
-      "take": "CFTC Chair signals more crypto regulation ahead, pledges software developer protections",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540"
+      "headline": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "take": "Lummis says stalled CLARITY Act could serve as regulatory blueprint",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Ethereum Foundation makes quantum and AI security every staffer\u2019s top priority, favors Q1 2027 for Hegot\u00e1",
-      "take": "Ethereum Foundation prioritizes quantum and AI security, targets Q1 2027 for Hegot\u00e1 upgrade",
+      "headline": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+      "take": "Bipartisan bill would require KYC checks for open-weight AI model users",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ethereum-foundation-quantum-ai-security-hegota/"
+      "link": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/"
+    },
+    {
+      "headline": "Maxine Waters urges regulators to act on unauthorized AI agents in bank accounts",
+      "take": "Maxine Waters urges regulators to act on unauthorized AI agents in banks",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/maxine-waters-unauthorized-ai-agents-banking/"
     }
   ]
 }

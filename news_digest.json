@@ -1,114 +1,114 @@
 {
-  "generated": "2026-12-10T03:16:08.820246+00:00",
-  "ts": 1796872568,
+  "generated": "2026-12-10T18:30:59.165503+00:00",
+  "ts": 1796927459,
   "market": [
     {
-      "headline": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-      "take": "Bitcoin and ether retreat as Fed raises rates despite Trump pressure",
+      "headline": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "take": "Bitcoin falls below $48k as US inflation concerns rattle global markets",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+    },
+    {
+      "headline": "UBS sees higher risk of Fed rate hikes in January, first half of 2027",
+      "take": "UBS warns of higher Fed rate hike risk in January and first half 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ubs-sees-higher-risk-of-fed-rate-hikes-in-january-first-half-of-2027/"
+    },
+    {
+      "headline": "Hyperliquid\u2019s top traders flip net long on Bitcoin with $36M in longs",
+      "take": "Hyperliquid's top traders flip net long on Bitcoin with $36M positions",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/hyperliquid-top-traders-net-long-bitcoin/"
+    },
+    {
+      "headline": "Tokenized Treasuries Now Pay More Yield Than Aave",
+      "take": "Tokenized Treasuries now offer higher yields than Aave lending protocol",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595"
     },
     {
-      "headline": "Broadcom raises fiscal 2027 AI revenue forecast to $125 billion",
-      "take": "Broadcom raises fiscal 2027 AI revenue forecast to $125 billion",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/broadcom-raises-fy27-ai-revenue-forecast/"
-    },
-    {
-      "headline": "WTI drops near $81 on supply surplus concerns, rising US crude inventories: FX",
-      "take": "WTI crude drops near $81 on supply surplus and rising inventories",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/wti-drops-near-81-on-supply-surplus-concerns-rising-us-crude-inventories-fx/"
+      "headline": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+      "take": "Bitwise CIO sees path to crypto highs as Christmas crash bets fade",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364"
     }
   ],
   "business": [
     {
-      "headline": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "take": "Solana assembles 60-member quantum defense squad with Coinbase, Mastercard, Stripe",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+      "headline": "Navra says institutions bought, held and financed Figure\u2019s onchain AAA HELOC bonds",
+      "take": "Institutions bought and financed Figure's $261M onchain AAA HELOC bonds",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/navra-figure-onchain-aaa-heloc-bonds/"
     },
     {
-      "headline": "SEALSQ signs Texas Instruments deals that could bring in up to $50 million for post-quantum chips",
-      "take": "SEALSQ signs Texas Instruments deals potentially worth $50 million for post-quantum chips",
+      "headline": "UAE dirham stablecoin DDSC adopts Chainlink for reserve checks and distribution",
+      "take": "UAE's DDSC stablecoin adopts Chainlink for reserve checks and distribution",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sealsq-texas-instruments-post-quantum-chips/"
+      "link": "https://cryptobriefing.com/ddsc-dirham-stablecoin-adopts-chainlink/"
     },
     {
-      "headline": "Optimism reportedly lays off roughly half its staff in second round of cuts this year",
-      "take": "Optimism lays off roughly half its staff in second cut this year",
+      "headline": "Tokenized real-world assets grew 66% in 2026 while DeFi collateral share fell, RedStone says",
+      "take": "Tokenized real-world assets grew 66% in 2026 while DeFi collateral fell",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/optimism-reportedly-lays-off-half-staff/"
+      "link": "https://cryptobriefing.com/tokenized-rwas-grow-66-percent-2026-redstone/"
     },
     {
-      "headline": "Figure and Provenance publish post-quantum migration plan for Layer 1 network",
-      "take": "Figure and Provenance publish post-quantum migration plan for Layer 1",
+      "headline": "Centrifuge is integrating with CoinList\u2019s Passage to bring three tokenized funds to apps",
+      "take": "Centrifuge integrates with CoinList Passage to bring tokenized funds onchain",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/figure-and-provenance-publish-post-quantum-migration-plan-for-layer-1-network/"
+      "link": "https://cryptobriefing.com/centrifuge-passage-coinlist-tokenized-funds/"
     },
     {
-      "headline": "Adobe beats fourth-quarter earnings and revenue estimates",
-      "take": "Adobe beats fourth-quarter earnings and revenue estimates",
+      "headline": "Stacks 4.1 upgrade activates at Bitcoin block 979,500",
+      "take": "Stacks 4.1 upgrade activates at Bitcoin block 979,500",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/adobe-beats-q4-earnings-revenue-estimates/"
+      "link": "https://cryptobriefing.com/stacks-4-1-upgrade-activates-bitcoin-block/"
     }
   ],
   "security": [
     {
-      "headline": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "take": "Ethereum Foundation enters war mode against quantum threat, eyes early 2027",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
-    },
-    {
-      "headline": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
-      "take": "Git and ClickFix attacks traced to same OtterCandy infrastructure",
-      "source": "seal_radar",
-      "link": "https://radar.securityalliance.org/tracing-contagious-interviews-git-and-clickfix-attacks-to-the-same-ottercandy-infrastructure/"
-    },
-    {
-      "headline": "Coinbase CFO says most stored Bitcoin can resist quantum attacks",
-      "take": "Coinbase CFO says most stored Bitcoin resists quantum attacks currently",
+      "headline": "Blockstream is building a quantum-ready Bitcoin signature and says the network can upgrade quickly",
+      "take": "Blockstream building quantum-ready Bitcoin signature; network can upgrade quickly",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-cfo-says-most-stored-bitcoin-can-resist-quantum-attacks/"
+      "link": "https://cryptobriefing.com/blockstream-quantum-ready-bitcoin-signature/"
     },
     {
-      "headline": "Chainalysis Targets Scam Centers in Thai Police\u2019s \u2018Operation Disruption Week\u2019",
-      "take": "Chainalysis targets scam centers in Thai police's Operation Disruption Week",
-      "source": "chainalysis",
-      "link": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/"
+      "headline": "Gemini blocks the most hijacked agent tool calls in Latent Space decision model test",
+      "take": "Gemini blocks most hijacked agent tool calls in Latent Space decision tests",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/gemini-jev-clef-decision-model-security-test/"
+    },
+    {
+      "headline": "River says it stores Bitcoin keys in underground vaults built to survive nuclear war",
+      "take": "River stores Bitcoin keys in underground vaults designed to survive nuclear war",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/river-underground-vaults-bitcoin-key-storage/"
     }
   ],
   "policy": [
     {
-      "headline": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "take": "Hong Kong passes crypto tax break to court funds and family offices",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "EU reaches deal on digital euro and safeguards for cash payments",
-      "take": "EU reaches deal on digital euro with safeguards for cash payments",
+      "headline": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act",
+      "take": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/eu-digital-euro-agreement-cash/"
+      "link": "https://cryptobriefing.com/fdic-stablecoin-regulation-rule-genius-act/"
     },
     {
-      "headline": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "take": "Lummis says stalled CLARITY Act could serve as regulatory blueprint",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+      "take": "Maxine Waters retakes House Financial Services chair; Democrats eye crypto scrutiny",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256"
     },
     {
-      "headline": "Bipartisan bill would require KYC checks for users of open-weight AI models",
-      "take": "Bipartisan bill would require KYC checks for open-weight AI model users",
+      "headline": "Kalshi publicly defends its model after California sues the prediction market",
+      "take": "Kalshi defends prediction market model after California files lawsuit",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/"
+      "link": "https://cryptobriefing.com/kalshi-defends-model-california-lawsuit/"
     },
     {
-      "headline": "Maxine Waters urges regulators to act on unauthorized AI agents in bank accounts",
-      "take": "Maxine Waters urges regulators to act on unauthorized AI agents in banks",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/maxine-waters-unauthorized-ai-agents-banking/"
+      "headline": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "take": "SEC proposes amendments to modernize adviser recordkeeping and off-channel communications",
+      "source": "sec_press",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
     }
   ]
 }

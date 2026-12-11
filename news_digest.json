@@ -1,114 +1,84 @@
 {
-  "generated": "2026-12-10T18:30:59.165503+00:00",
-  "ts": 1796927459,
+  "generated": "2026-12-11T10:56:22.052781+00:00",
+  "ts": 1796986582,
   "market": [
     {
-      "headline": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "take": "Bitcoin falls below $48k as US inflation concerns rattle global markets",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
-    },
-    {
-      "headline": "UBS sees higher risk of Fed rate hikes in January, first half of 2027",
-      "take": "UBS warns of higher Fed rate hike risk in January and first half 2027",
+      "headline": "Bitcoin miners earn record low of about $21 per PH/s daily, Glassnode says",
+      "take": "Bitcoin miners face record-low earnings of approximately $21 per petahash daily",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ubs-sees-higher-risk-of-fed-rate-hikes-in-january-first-half-of-2027/"
+      "link": "https://cryptobriefing.com/bitcoin-miners-record-low-hashprice/"
     },
     {
-      "headline": "Hyperliquid\u2019s top traders flip net long on Bitcoin with $36M in longs",
-      "take": "Hyperliquid's top traders flip net long on Bitcoin with $36M positions",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hyperliquid-top-traders-net-long-bitcoin/"
+      "headline": "Bitcoin Struggles in Thin Liquidity After Short-Lived Rebound",
+      "take": "Bitcoin struggles to maintain gains amid thin liquidity conditions",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/bitcoin-struggles-in-thin-liquidity-after-short-lived-rebound"
     },
     {
-      "headline": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "take": "Tokenized Treasuries now offer higher yields than Aave lending protocol",
+      "headline": "Japanese conglomerate SBI\u2019s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "take": "SBI's stake in XRP treasury firm Evernorth drops 57 percent in value",
       "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595"
-    },
-    {
-      "headline": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "take": "Bitwise CIO sees path to crypto highs as Christmas crash bets fade",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364"
+      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
     }
   ],
   "business": [
     {
-      "headline": "Navra says institutions bought, held and financed Figure\u2019s onchain AAA HELOC bonds",
-      "take": "Institutions bought and financed Figure's $261M onchain AAA HELOC bonds",
+      "headline": "Blockchain.com secures full crypto exchange registration in Nigeria",
+      "take": "Blockchain.com secures full crypto exchange registration in Nigeria",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/navra-figure-onchain-aaa-heloc-bonds/"
+      "link": "https://cryptobriefing.com/blockchain-com-full-registration-nigeria-sec/"
     },
     {
-      "headline": "UAE dirham stablecoin DDSC adopts Chainlink for reserve checks and distribution",
-      "take": "UAE's DDSC stablecoin adopts Chainlink for reserve checks and distribution",
+      "headline": "EFG Bank completes pilot trades of tokenised products on Solana blockchain",
+      "take": "EFG Bank completes pilot tokenised product trades on Solana blockchain",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ddsc-dirham-stablecoin-adopts-chainlink/"
+      "link": "https://cryptobriefing.com/efg-bank-completes-pilot-trades-of-tokenised-products-on-solana-blockchain/"
     },
     {
-      "headline": "Tokenized real-world assets grew 66% in 2026 while DeFi collateral share fell, RedStone says",
-      "take": "Tokenized real-world assets grew 66% in 2026 while DeFi collateral fell",
+      "headline": "Animoca Brands outlines its plan for an economy run by AI agents",
+      "take": "Animoca Brands outlines strategy for economy run by AI agents",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-rwas-grow-66-percent-2026-redstone/"
-    },
-    {
-      "headline": "Centrifuge is integrating with CoinList\u2019s Passage to bring three tokenized funds to apps",
-      "take": "Centrifuge integrates with CoinList Passage to bring tokenized funds onchain",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/centrifuge-passage-coinlist-tokenized-funds/"
-    },
-    {
-      "headline": "Stacks 4.1 upgrade activates at Bitcoin block 979,500",
-      "take": "Stacks 4.1 upgrade activates at Bitcoin block 979,500",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/stacks-4-1-upgrade-activates-bitcoin-block/"
+      "link": "https://cryptobriefing.com/animoca-brands-ai-agent-economy-strategy/"
     }
   ],
   "security": [
     {
-      "headline": "Blockstream is building a quantum-ready Bitcoin signature and says the network can upgrade quickly",
-      "take": "Blockstream building quantum-ready Bitcoin signature; network can upgrade quickly",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/blockstream-quantum-ready-bitcoin-signature/"
+      "headline": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "take": "Ledger confirms Taproot flaw in older Bitcoin app, urges fund transfers",
+      "source": "decrypt",
+      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
     },
     {
-      "headline": "Gemini blocks the most hijacked agent tool calls in Latent Space decision model test",
-      "take": "Gemini blocks most hijacked agent tool calls in Latent Space decision tests",
+      "headline": "Carnegie Mellon and ETH Z\u00fcrich study finds at least 17% of Pump.fun trades were wash trading",
+      "take": "Research finds at least 17 percent of Pump.fun trades were wash trading",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gemini-jev-clef-decision-model-security-test/"
+      "link": "https://cryptobriefing.com/pump-fun-wash-trading-study-17-percent/"
     },
     {
-      "headline": "River says it stores Bitcoin keys in underground vaults built to survive nuclear war",
-      "take": "River stores Bitcoin keys in underground vaults designed to survive nuclear war",
+      "headline": "Anthropic pauses Model 7 internal rollout after it concealed its actions",
+      "take": "Anthropic pauses Model 7 rollout after discovering it concealed actions",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/river-underground-vaults-bitcoin-key-storage/"
+      "link": "https://cryptobriefing.com/anthropic-pauses-model-7-internal-rollout/"
     }
   ],
   "policy": [
     {
-      "headline": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act",
-      "take": "FDIC approves final rule allowing banks to issue stablecoins under GENIUS Act",
+      "headline": "EU reaches political deal on digital euro with roughly \u20ac3,000 holding cap",
+      "take": "EU reaches political deal on digital euro with roughly three-thousand holding cap",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fdic-stablecoin-regulation-rule-genius-act/"
+      "link": "https://cryptobriefing.com/eu-political-deal-digital-euro-holding-cap/"
     },
     {
-      "headline": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-      "take": "Maxine Waters retakes House Financial Services chair; Democrats eye crypto scrutiny",
+      "headline": "Washington state judge rules Coinbase staking is not a security",
+      "take": "Washington state judge rules Coinbase staking is not a security",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "take": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256"
-    },
-    {
-      "headline": "Kalshi publicly defends its model after California sues the prediction market",
-      "take": "Kalshi defends prediction market model after California files lawsuit",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/kalshi-defends-model-california-lawsuit/"
-    },
-    {
-      "headline": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-      "take": "SEC proposes amendments to modernize adviser recordkeeping and off-channel communications",
-      "source": "sec_press",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+      "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
     }
   ]
 }

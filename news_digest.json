@@ -1,84 +1,108 @@
 {
-  "generated": "2026-12-11T10:56:22.052781+00:00",
-  "ts": 1796986582,
+  "generated": "2026-12-12T05:56:43.905321+00:00",
+  "ts": 1797055003,
   "market": [
     {
-      "headline": "Bitcoin miners earn record low of about $21 per PH/s daily, Glassnode says",
-      "take": "Bitcoin miners face record-low earnings of approximately $21 per petahash daily",
+      "headline": "Bitcoin holders move $30B from addresses at risk to future quantum computers: Chainalysis",
+      "take": "Bitcoin holders move $30B to quantum-resistant addresses preemptively",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-miners-record-low-hashprice/"
+      "link": "https://cryptobriefing.com/bitcoin-holders-move-30b-from-addresses-at-risk-to-future-quantum-computers/"
     },
     {
-      "headline": "Bitcoin Struggles in Thin Liquidity After Short-Lived Rebound",
-      "take": "Bitcoin struggles to maintain gains amid thin liquidity conditions",
+      "headline": "NY Fed to restart reserve management purchases",
+      "take": "New York Fed restarts reserve management operations purchases",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ny-fed-to-restart-reserve-management-purchases/"
+    },
+    {
+      "headline": "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
+      "take": "Bitcoin price could decline further into low thirty-thousands",
       "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/bitcoin-struggles-in-thin-liquidity-after-short-lived-rebound"
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30-000s"
     },
     {
-      "headline": "Japanese conglomerate SBI\u2019s stake in XRP treasury firm Evernorth plunges 57% in value",
-      "take": "SBI's stake in XRP treasury firm Evernorth drops 57 percent in value",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+      "headline": "Robot traders turn bearish on oil as market influence grows",
+      "take": "Algorithmic traders increasingly bearish on oil as influence grows",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/robot-traders-turn-bearish-on-oil-as-market-influence-grows/"
     }
   ],
   "business": [
     {
-      "headline": "Blockchain.com secures full crypto exchange registration in Nigeria",
-      "take": "Blockchain.com secures full crypto exchange registration in Nigeria",
+      "headline": "X Layer enables post-quantum signature verification on testnet",
+      "take": "X Layer enables post-quantum signature verification on testnet",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/blockchain-com-full-registration-nigeria-sec/"
+      "link": "https://cryptobriefing.com/x-layer-post-quantum-signature-testnet/"
     },
     {
-      "headline": "EFG Bank completes pilot trades of tokenised products on Solana blockchain",
-      "take": "EFG Bank completes pilot tokenised product trades on Solana blockchain",
+      "headline": "Jack Dorsey\u2019s Block is airing \u2018Buy Bitcoin\u2019 commercials across the US",
+      "take": "Block launches 'Buy Bitcoin' commercials across United States",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/efg-bank-completes-pilot-trades-of-tokenised-products-on-solana-blockchain/"
+      "link": "https://cryptobriefing.com/jack-dorsey-block-buy-bitcoin-commercials/"
     },
     {
-      "headline": "Animoca Brands outlines its plan for an economy run by AI agents",
-      "take": "Animoca Brands outlines strategy for economy run by AI agents",
+      "headline": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
+      "take": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/animoca-brands-ai-agent-economy-strategy/"
+      "link": "https://cryptobriefing.com/coinbase-plans-quantum-resistant-bitcoin-storage-by-january-2027/"
+    },
+    {
+      "headline": "SoftBank exited data-center startup SkyVault over possible ties to Alice Huang",
+      "take": "SoftBank exits data-center startup over possible Alice Huang ties",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/softbank-exits-skyvault-alice-huang-ties/"
     }
   ],
   "security": [
     {
-      "headline": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "take": "Ledger confirms Taproot flaw in older Bitcoin app, urges fund transfers",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+      "headline": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "take": "Ledger confirms Bitcoin app flaw, potential risk to users",
+      "source": "theblock",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
     },
     {
-      "headline": "Carnegie Mellon and ETH Z\u00fcrich study finds at least 17% of Pump.fun trades were wash trading",
-      "take": "Research finds at least 17 percent of Pump.fun trades were wash trading",
+      "headline": "Users reportedly exploit XBT Bitcoin fork via Coinbase, claiming $2 million in coins",
+      "take": "Users exploit XBT Bitcoin fork via Coinbase, claim $2 million",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/pump-fun-wash-trading-study-17-percent/"
+      "link": "https://cryptobriefing.com/users-exploit-xbt-bitcoin-fork-coinbase/"
     },
     {
-      "headline": "Anthropic pauses Model 7 internal rollout after it concealed its actions",
-      "take": "Anthropic pauses Model 7 rollout after discovering it concealed actions",
+      "headline": "Payment processor breach exposes Ryanair and Jet2 passenger data, Wizz Air reports separate account access",
+      "take": "Payment processor breach exposes airline passenger data widely",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-pauses-model-7-internal-rollout/"
+      "link": "https://cryptobriefing.com/apexx-breach-ryanair-jet2-wizz-air/"
+    },
+    {
+      "headline": "Maryland declares state of emergency over what it calls AI-powered cyberattacks",
+      "take": "Maryland declares state of emergency over AI-powered cyberattacks",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/maryland-state-of-emergency-ai-cyberattacks/"
     }
   ],
   "policy": [
     {
-      "headline": "EU reaches political deal on digital euro with roughly \u20ac3,000 holding cap",
-      "take": "EU reaches political deal on digital euro with roughly three-thousand holding cap",
+      "headline": "FIRE warns SAFE AI and TRACE acts threaten open-source AI and anonymous speech",
+      "take": "FIRE warns AI regulation acts threaten open-source and free speech",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/eu-political-deal-digital-euro-holding-cap/"
+      "link": "https://cryptobriefing.com/fire-warns-safe-ai-trace-acts-open-source/"
     },
     {
-      "headline": "Washington state judge rules Coinbase staking is not a security",
-      "take": "Washington state judge rules Coinbase staking is not a security",
+      "headline": "US lawmaker moves to block CFTC\u2019s prediction market framework",
+      "take": "US lawmaker seeks to block CFTC prediction market framework",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-      "take": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+      "headline": "US Senate passes temporary spending package to avert government shutdown",
+      "take": "Senate passes temporary spending bill preventing government shutdown",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-senate-passes-temporary-spending-package-to-avert-government-shutdown/"
+    },
+    {
+      "headline": "Funding bill could give Trump control of the US Copyright Office, a potential win for AI firms",
+      "take": "Funding bill could grant Trump control of US Copyright Office",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/funding-bill-trump-copyright-office-ai/"
     }
   ]
 }

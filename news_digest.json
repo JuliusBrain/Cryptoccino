@@ -1,108 +1,102 @@
 {
-  "generated": "2026-12-12T05:56:43.905321+00:00",
-  "ts": 1797055003,
+  "generated": "2026-12-12T22:24:05.909579+00:00",
+  "ts": 1797114245,
   "market": [
     {
-      "headline": "Bitcoin holders move $30B from addresses at risk to future quantum computers: Chainalysis",
-      "take": "Bitcoin holders move $30B to quantum-resistant addresses preemptively",
+      "headline": "Bitcoin\u2019s market cap adds $26 billion in a single day",
+      "take": "Bitcoin market cap gained $26 billion in single day",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-holders-move-30b-from-addresses-at-risk-to-future-quantum-computers/"
+      "link": "https://cryptobriefing.com/bitcoin-market-cap-adds-26-billion/"
     },
     {
-      "headline": "NY Fed to restart reserve management purchases",
-      "take": "New York Fed restarts reserve management operations purchases",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ny-fed-to-restart-reserve-management-purchases/"
+      "headline": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "take": "Bitcoin ETFs saw $571 million inflow, breaking six-week outflow streak",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
     },
     {
-      "headline": "Scaramucci Says Bitcoin Rout May Deepen Into the Low $30,000s",
-      "take": "Bitcoin price could decline further into low thirty-thousands",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/scaramucci-says-bitcoin-rout-may-deepen-into-the-low-30-000s"
+      "headline": "Bitcoin mining difficulty falls 7.18% after hashprice low",
+      "take": "Bitcoin mining difficulty fell 7.18% following hashprice lows",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-mining-difficulty-falls-hashprice-low/"
     },
     {
-      "headline": "Robot traders turn bearish on oil as market influence grows",
-      "take": "Algorithmic traders increasingly bearish on oil as influence grows",
+      "headline": "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says",
+      "take": "Bitcoin spot buyers flipped to net sellers after $50K rebound",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/robot-traders-turn-bearish-on-oil-as-market-influence-grows/"
+      "link": "https://cryptobriefing.com/bitcoin-spot-buyers-turn-net-sellers/"
+    },
+    {
+      "headline": "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says",
+      "take": "Bitcoin holders facing record $355 billion in unrealized losses",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bitcoin-holders-record-355-billion-paper-losses/"
     }
   ],
   "business": [
     {
-      "headline": "X Layer enables post-quantum signature verification on testnet",
-      "take": "X Layer enables post-quantum signature verification on testnet",
+      "headline": "Base aims for 12 to 24 hard forks next year, says Jesse Pollak",
+      "take": "Base blockchain plans 12 to 24 hard forks throughout next year",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/x-layer-post-quantum-signature-testnet/"
+      "link": "https://cryptobriefing.com/base-aims-12-to-24-hard-forks-next-year/"
     },
     {
-      "headline": "Jack Dorsey\u2019s Block is airing \u2018Buy Bitcoin\u2019 commercials across the US",
-      "take": "Block launches 'Buy Bitcoin' commercials across United States",
+      "headline": "Token Terminal data shows backed tokens dominate tokenized stocks, synthetics under 1%",
+      "take": "Backed tokens dominate tokenized stock market, synthetics under 1%",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/jack-dorsey-block-buy-bitcoin-commercials/"
+      "link": "https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/"
     },
     {
-      "headline": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
-      "take": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
+      "headline": "Uniswap says it has processed over $25 billion in stock token volume",
+      "take": "Uniswap processed over $25 billion in stock token volume",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-plans-quantum-resistant-bitcoin-storage-by-january-2027/"
+      "link": "https://cryptobriefing.com/uniswap-25-billion-stock-token-volume/"
     },
     {
-      "headline": "SoftBank exited data-center startup SkyVault over possible ties to Alice Huang",
-      "take": "SoftBank exits data-center startup over possible Alice Huang ties",
+      "headline": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows",
+      "take": "Solana and BNB Chain control 67% of tokenized stock market",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/softbank-exits-skyvault-alice-huang-ties/"
+      "link": "https://cryptobriefing.com/solana-bnb-chain-tokenized-stock-market-cap/"
+    },
+    {
+      "headline": "Conflux executive says Venezuelans swap paychecks for USDT to outrun inflation",
+      "take": "Venezuelans swapping paychecks for USDT to escape inflation pressures",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/venezuelans-swap-paychecks-for-usdt-inflation/"
     }
   ],
   "security": [
     {
-      "headline": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-      "take": "Ledger confirms Bitcoin app flaw, potential risk to users",
+      "headline": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "take": "Hacker stole $5.2 million from Solana protocol Hylo in 12 seconds",
       "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
     },
     {
-      "headline": "Users reportedly exploit XBT Bitcoin fork via Coinbase, claiming $2 million in coins",
-      "take": "Users exploit XBT Bitcoin fork via Coinbase, claim $2 million",
+      "headline": "Social Security Administration cuts off some state unemployment connections amid cyberattacks",
+      "take": "Social Security Administration cut state unemployment connections after cyberattacks",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/users-exploit-xbt-bitcoin-fork-coinbase/"
-    },
-    {
-      "headline": "Payment processor breach exposes Ryanair and Jet2 passenger data, Wizz Air reports separate account access",
-      "take": "Payment processor breach exposes airline passenger data widely",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/apexx-breach-ryanair-jet2-wizz-air/"
-    },
-    {
-      "headline": "Maryland declares state of emergency over what it calls AI-powered cyberattacks",
-      "take": "Maryland declares state of emergency over AI-powered cyberattacks",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/maryland-state-of-emergency-ai-cyberattacks/"
+      "link": "https://cryptobriefing.com/social-security-cuts-state-unemployment-connections/"
     }
   ],
   "policy": [
     {
-      "headline": "FIRE warns SAFE AI and TRACE acts threaten open-source AI and anonymous speech",
-      "take": "FIRE warns AI regulation acts threaten open-source and free speech",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fire-warns-safe-ai-trace-acts-open-source/"
+      "headline": "Bitcoin cryptographer says moving to new signature cryptography \u2018has to be Bitcoin\u2019s top priority\u2019",
+      "take": "Bitcoin cryptographer says new signature cryptography should be top priority",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
     },
     {
-      "headline": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-      "take": "US lawmaker seeks to block CFTC prediction market framework",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules",
+      "take": "Former OpenAI and Anthropic safety staff urge lawmakers for AI rules",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/former-openai-anthropic-staff-push-ai-legislation/"
     },
     {
-      "headline": "US Senate passes temporary spending package to avert government shutdown",
-      "take": "Senate passes temporary spending bill preventing government shutdown",
+      "headline": "Trump signs 3-month funding stopgap to avoid holiday shutdown",
+      "take": "Trump signs three-month funding stopgap avoiding holiday government shutdown",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-senate-passes-temporary-spending-package-to-avert-government-shutdown/"
-    },
-    {
-      "headline": "Funding bill could give Trump control of the US Copyright Office, a potential win for AI firms",
-      "take": "Funding bill could grant Trump control of US Copyright Office",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/funding-bill-trump-copyright-office-ai/"
+      "link": "https://cryptobriefing.com/trump-signs-3-month-funding-stopgap-to-avoid-holiday-shutdown/"
     }
   ]
 }

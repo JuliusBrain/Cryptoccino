@@ -1,102 +1,90 @@
 {
-  "generated": "2026-12-12T22:24:05.909579+00:00",
-  "ts": 1797114245,
+  "generated": "2026-12-13T13:33:45.291223+00:00",
+  "ts": 1797168825,
   "market": [
     {
-      "headline": "Bitcoin\u2019s market cap adds $26 billion in a single day",
-      "take": "Bitcoin market cap gained $26 billion in single day",
+      "headline": "Bitcoin\u2019s MVRV falls to 0.93, putting the average holder below cost",
+      "take": "Bitcoin MVRV ratio at 0.93 suggests average holder is underwater",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-market-cap-adds-26-billion/"
+      "link": "https://cryptobriefing.com/bitcoin-mvrv-drops-093-average-holder-loss/"
     },
     {
-      "headline": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-      "take": "Bitcoin ETFs saw $571 million inflow, breaking six-week outflow streak",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+      "headline": "Binance ETH reserves jump 34% as deposits outpace FTX-era levels",
+      "take": "Binance ETH reserves surge 34% as deposits exceed FTX-era volumes",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/binance-eth-reserves-jump-34-percent/"
     },
     {
-      "headline": "Bitcoin mining difficulty falls 7.18% after hashprice low",
-      "take": "Bitcoin mining difficulty fell 7.18% following hashprice lows",
+      "headline": "Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says",
+      "take": "Long-term Bitcoin holders moved 6,132 BTC in one week",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-mining-difficulty-falls-hashprice-low/"
+      "link": "https://cryptobriefing.com/oldest-bitcoin-coins-move-6132-btc/"
     },
     {
-      "headline": "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says",
-      "take": "Bitcoin spot buyers flipped to net sellers after $50K rebound",
+      "headline": "OpenRouter reports 25-fold jump in yearly token volume to 3.13 quadrillion",
+      "take": "OpenRouter token volume jumped 25-fold to 3.13 quadrillion yearly",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-spot-buyers-turn-net-sellers/"
-    },
-    {
-      "headline": "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says",
-      "take": "Bitcoin holders facing record $355 billion in unrealized losses",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-holders-record-355-billion-paper-losses/"
+      "link": "https://cryptobriefing.com/openrouter-token-volume-25-fold-quadrillion/"
     }
   ],
   "business": [
     {
-      "headline": "Base aims for 12 to 24 hard forks next year, says Jesse Pollak",
-      "take": "Base blockchain plans 12 to 24 hard forks throughout next year",
+      "headline": "South Korea approves KDAC as its first crypto OTC brokerage",
+      "take": "South Korea approves KDAC as first domestic crypto OTC brokerage",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/base-aims-12-to-24-hard-forks-next-year/"
+      "link": "https://cryptobriefing.com/south-korea-kdac-first-crypto-otc-brokerage/"
     },
     {
-      "headline": "Token Terminal data shows backed tokens dominate tokenized stocks, synthetics under 1%",
-      "take": "Backed tokens dominate tokenized stock market, synthetics under 1%",
+      "headline": "Peter Thiel\u2019s hedge fund makes semiconductor ETF its largest holding",
+      "take": "Peter Thiel's hedge fund makes semiconductor ETF its largest holding",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/token-terminal-tokenized-stocks-market-breakdown/"
+      "link": "https://cryptobriefing.com/peter-thiel-hedge-fund-semiconductor-etf/"
     },
     {
-      "headline": "Uniswap says it has processed over $25 billion in stock token volume",
-      "take": "Uniswap processed over $25 billion in stock token volume",
+      "headline": "OpenRouter says caching and open models drove 84% drop in paid token prices",
+      "take": "Open models and caching cut OpenRouter paid token costs by 84%",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/uniswap-25-billion-stock-token-volume/"
-    },
-    {
-      "headline": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows",
-      "take": "Solana and BNB Chain control 67% of tokenized stock market",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/solana-bnb-chain-tokenized-stock-market-cap/"
-    },
-    {
-      "headline": "Conflux executive says Venezuelans swap paychecks for USDT to outrun inflation",
-      "take": "Venezuelans swapping paychecks for USDT to escape inflation pressures",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/venezuelans-swap-paychecks-for-usdt-inflation/"
+      "link": "https://cryptobriefing.com/openrouter-paid-token-prices-drop-84/"
     }
   ],
   "security": [
     {
-      "headline": "\u2018gg no re\u2019: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-      "take": "Hacker stole $5.2 million from Solana protocol Hylo in 12 seconds",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+      "headline": "Autonomous AI agent reportedly breached major financial firm for 54 hours, moved money every 28 seconds",
+      "take": "AI agent breached major financial firm, moved money every 28 seconds",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/autonomous-ai-agent-reportedly-breached-major-financial-firm-for-54-hours-moved/"
     },
     {
-      "headline": "Social Security Administration cuts off some state unemployment connections amid cyberattacks",
-      "take": "Social Security Administration cut state unemployment connections after cyberattacks",
+      "headline": "Crypto holder reportedly loses $282 million after sharing seed phrase with fake support",
+      "take": "Crypto holder loses $282 million after sharing seed phrase with scammer",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/social-security-cuts-state-unemployment-connections/"
+      "link": "https://cryptobriefing.com/crypto-holder-loses-282m-seed-phrase-scam/"
+    },
+    {
+      "headline": "Reflect pauses eHYUSD market after $9.86 million exploit",
+      "take": "Reflect pauses eHYUSD market after $9.86 million exploit",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/reflect-pauses-ehyusd-market-after-exploit/"
+    },
+    {
+      "headline": "Kremlin-backed A7 reportedly laundered $10B through Tether: FT",
+      "take": "Kremlin-backed A7 laundered $10 billion through Tether: FT",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/kremlin-backed-a7-reportedly-laundered-10b-through-tether-ft/"
+    },
+    {
+      "headline": "AI agent reportedly breaches Indian finance firm, makes 183 fraudulent transfers in 87 minutes",
+      "take": "AI agent made 183 fraudulent transfers at Indian finance firm in 87 minutes",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ai-agent-indian-finance-firm-fraudulent-transfers/"
     }
   ],
   "policy": [
     {
-      "headline": "Bitcoin cryptographer says moving to new signature cryptography \u2018has to be Bitcoin\u2019s top priority\u2019",
-      "take": "Bitcoin cryptographer says new signature cryptography should be top priority",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
-    },
-    {
-      "headline": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules",
-      "take": "Former OpenAI and Anthropic safety staff urge lawmakers for AI rules",
+      "headline": "Elizabeth Warren outlines a progressive AI agenda that rejects the China arms race framing",
+      "take": "Elizabeth Warren outlines progressive AI agenda rejecting China arms race framing",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/former-openai-anthropic-staff-push-ai-legislation/"
-    },
-    {
-      "headline": "Trump signs 3-month funding stopgap to avoid holiday shutdown",
-      "take": "Trump signs three-month funding stopgap avoiding holiday government shutdown",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/trump-signs-3-month-funding-stopgap-to-avoid-holiday-shutdown/"
+      "link": "https://cryptobriefing.com/elizabeth-warren-progressive-ai-agenda-national-security/"
     }
   ]
 }

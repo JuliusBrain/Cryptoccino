@@ -1,108 +1,120 @@
 {
-  "generated": "2026-12-15T02:02:00.502398+00:00",
-  "ts": 1797300120,
+  "generated": "2026-12-15T23:21:54.615479+00:00",
+  "ts": 1797376914,
   "market": [
     {
-      "headline": "Fed may be near \u2018peak hawkishness\u2019 as bank, credit stress mounts, CoinShares manager says",
-      "take": "Fed near peak hawkishness as banking and credit stress mount",
+      "headline": "Tokenized stocks hit $84.2 billion in DEX trading volume this year, Token Terminal data shows",
+      "take": "Tokenized stocks accumulated $84.2 billion in DEX trading volume during the year",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fed-peak-hawkishness-coinshares-manager/"
+      "link": "https://cryptobriefing.com/tokenized-stocks-84-billion-dex-volume/"
     },
     {
-      "headline": "Fed raises rates despite Trump\u2019s calls for cuts",
-      "take": "Federal Reserve raises rates despite Trump administration pressure for cuts",
+      "headline": "Bitcoin three-day implied volatility drops 11.7 points in one week, Coinbase Markets says",
+      "take": "Bitcoin three-day implied volatility declined 11.7 points over the week",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/fed-raises-rates-despite-trumps-calls-for-cuts/"
+      "link": "https://cryptobriefing.com/bitcoin-three-day-implied-volatility-drops/"
     },
     {
-      "headline": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
-      "take": "Bitcoin weakens amid macro headwinds and security concerns",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
+      "headline": "Direxion files for OpenAI ETF built on perpetual futures",
+      "take": "Direxion filed for OpenAI ETF based on perpetual futures contracts",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/direxion-files-openai-etf-perpetual-futures/"
     },
     {
-      "headline": "Global oil supply rise may lead to surplus in 2027, prices fall",
-      "take": "Global oil supply rise may create surplus in 2027, pressing prices",
+      "headline": "Metaplanet moves 8,410 BTC to Coinbase Prime, lifting net deposits to 21,900 BTC",
+      "take": "Metaplanet moved 8,410 BTC to Coinbase Prime, raising net deposits",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/global-oil-supply-rise-may-lead-to-surplus-in-2027-prices-fall/"
-    },
-    {
-      "headline": "Gold holds drop on strong dollar, US rate hike expectations",
-      "take": "Gold drops on strong dollar and rising US rate expectations",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gold-holds-drop-on-strong-dollar-us-rate-hike-expectations/"
+      "link": "https://cryptobriefing.com/metaplanet-transfers-8410-btc-coinbase-prime/"
     }
   ],
   "business": [
     {
-      "headline": "OpenAI may account for nearly half of Oracle\u2019s $638 billion cloud backlog",
-      "take": "OpenAI may account for nearly half of Oracle's cloud backlog",
+      "headline": "All Purpose raises $180M at a valuation above $1 billion to build AI agent swarms",
+      "take": "All Purpose raised $180 million to build AI agent swarms at billion-dollar valuation",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/openai-oracle-cloud-backlog-638-billion/"
+      "link": "https://cryptobriefing.com/all-purpose-raises-180m-ai-agent-swarms/"
     },
     {
-      "headline": "Oracle sticks to $90 billion to $95 billion capex plan after roughly $59.3 billion first-half spend",
-      "take": "Oracle maintains aggressive capex plan despite massive first-half spending",
+      "headline": "Coinbase\u2019s tokenized Nvidia stock trades around the clock against USDC on Aero",
+      "take": "Coinbase tokenized Nvidia stock now trades around the clock on Aero",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/oracle-capex-guidance-fiscal-2027/"
+      "link": "https://cryptobriefing.com/coinbase-tokenized-nvidia-stock-aero-usdc/"
     },
     {
-      "headline": "Anthropic launches Claude reseller program in Japan and South Korea",
-      "take": "Anthropic launches Claude reseller program across Japan and South Korea",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-claude-reseller-program-japan-korea/"
+      "headline": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "take": "WisdomTree secured SEC relief for tokenized ETF shares",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "SpaceX wins Arizona zoning approval for proposed $50 billion Colossus 3 AI campus",
-      "take": "SpaceX wins Arizona zoning for proposed fifty billion dollar AI campus",
+      "headline": "Zcash Foundation ships Zebra 8.0.0 ahead of first post-quantum mainnet upgrade",
+      "take": "Zcash Foundation shipped Zebra 8.0.0 ahead of post-quantum mainnet upgrade",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/spacex-colossus-3-arizona-zoning-approval/"
+      "link": "https://cryptobriefing.com/zcash-zebra-8-post-quantum-nu8-upgrade/"
     },
     {
-      "headline": "Tokenized Anthropic stock tops DeFi deposit growth with $3.1 million, Token Terminal says",
-      "take": "Tokenized Anthropic stock leads DeFi deposit growth at 3.1 million",
+      "headline": "OpenAI\u2019s Ari Weinstein and Frontier Interfaces team launch Skydive",
+      "take": "OpenAI's Ari Weinstein and team launched Skydive application",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-anthropic-stock-defi-deposit-growth/"
+      "link": "https://cryptobriefing.com/openai-skydive-ari-weinstein-computer-interface/"
     }
   ],
   "security": [
     {
-      "headline": "NSA reportedly tells OpenAI and Anthropic to stop investigating an attack",
-      "take": "NSA reportedly directs OpenAI and Anthropic to cease attack investigation",
+      "headline": "AI-assisted attacker exploited VMware vCenter flaw to steal SSO signing key, The Register reports",
+      "take": "AI-assisted attacker exploited VMware vCenter flaw to steal SSO signing key",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nsa-openai-anthropic-stop-investigating-attack/"
+      "link": "https://cryptobriefing.com/vmware-vcenter-bug-exploited-sso-signing-key/"
     },
     {
-      "headline": "Chinese operators reportedly use 126,000 Nvidia GPUs despite export controls",
-      "take": "Chinese operators reportedly deploy 126,000 Nvidia GPUs circumventing export controls",
+      "headline": "Air Security details AI-Hulud, a self-replicating worm that spreads through AI coding agents",
+      "take": "AI-Hulk is self-replicating worm spreading through AI coding agents",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/chinese-operators-reportedly-use-126000-nvidia-gpus-despite-export-controls/"
+      "link": "https://cryptobriefing.com/ai-hulud-worm-targets-ai-coding-agents/"
+    },
+    {
+      "headline": "Researcher publishes iOS sandbox escape zero day, says Apple sat on report for months",
+      "take": "Researcher published iOS sandbox escape zero day after Apple delayed response",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ios-zero-day-hotd0g-apple-sandbox-escape/"
+    },
+    {
+      "headline": "Bitcoin Holders Move Tokens to Reduce Exposure to Quantum Attack",
+      "take": "Bitcoin holders moving tokens to reduce exposure to quantum computing attacks",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack"
     }
   ],
   "policy": [
     {
-      "headline": "US states sue to block CFTC\u2019s new prediction market rule",
-      "take": "US states sue to block CFTC's new prediction market rule",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
-      "take": "NYC Council threatens Polymarket with subpoena over prediction market regulation",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371"
-    },
-    {
-      "headline": "US regulator kicks off stablecoin licensing under new federal rules",
-      "take": "OCC opens stablecoin licensing window under new federal regulatory framework",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "take": "Massachusetts top court upholds ban on Kalshi sports prediction contracts",
+      "headline": "Tom Emmer says he wanted the House to pass GENIUS and Clarity as a package",
+      "take": "Tom Emmer said House should pass GENIUS and Clarity crypto bills as package",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/"
+      "link": "https://cryptobriefing.com/emmer-genius-clarity-package/"
+    },
+    {
+      "headline": "Bank of England lays out final terms for sterling stablecoins",
+      "take": "Bank of England set final terms for sterling stablecoins regulation",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Solana Policy Institute urges CFTC to exempt non-custodial wallets from registration",
+      "take": "Solana Policy Institute urged CFTC to exempt non-custodial wallets from registration",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/solana-policy-institute-cftc-wallet-exemption/"
+    },
+    {
+      "headline": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+      "take": "Senators pressed OCC over World Liberty Financial bank charter application",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693"
+    },
+    {
+      "headline": "US government equity stakes in strategic industries near $31 billion, trackers show",
+      "take": "US government equity stakes in strategic industries reached nearly thirty-one billion dollars",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-government-equity-stakes-31-billion/"
     }
   ]
 }

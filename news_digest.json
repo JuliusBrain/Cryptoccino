@@ -1,90 +1,108 @@
 {
-  "generated": "2026-12-14T05:42:40.961207+00:00",
-  "ts": 1797226960,
+  "generated": "2026-12-15T02:02:00.502398+00:00",
+  "ts": 1797300120,
   "market": [
     {
-      "headline": "Bitcoin ends 9-week losing streak with nearly 3% gain",
-      "take": "Bitcoin breaks nine-week losing streak with nearly three percent gain",
+      "headline": "Fed may be near \u2018peak hawkishness\u2019 as bank, credit stress mounts, CoinShares manager says",
+      "take": "Fed near peak hawkishness as banking and credit stress mount",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-ends-nine-week-losing-streak/"
+      "link": "https://cryptobriefing.com/fed-peak-hawkishness-coinshares-manager/"
     },
     {
-      "headline": "Bank of England rhetoric fuels expectation of consecutive rate hikes",
-      "take": "Bank of England rhetoric fuels expectation of consecutive rate hikes",
+      "headline": "Fed raises rates despite Trump\u2019s calls for cuts",
+      "take": "Federal Reserve raises rates despite Trump administration pressure for cuts",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bank-of-england-rhetoric-fuels-expectation-of-consecutive-rate-hikes/"
+      "link": "https://cryptobriefing.com/fed-raises-rates-despite-trumps-calls-for-cuts/"
     },
     {
-      "headline": "Bitcoin market cap fell $843 billion over the past year, Kalshi says",
-      "take": "Bitcoin market cap fell $843 billion over the past year",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-market-cap-falls-843-billion-kalshi/"
+      "headline": "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
+      "take": "Bitcoin weakens amid macro headwinds and security concerns",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns"
     },
     {
-      "headline": "Gold stays below $4,000, on track for worst annual performance since 2013",
-      "take": "Gold stays below $4,000, on track for worst year since 2013",
+      "headline": "Global oil supply rise may lead to surplus in 2027, prices fall",
+      "take": "Global oil supply rise may create surplus in 2027, pressing prices",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gold-stays-below-4000-on-track-for-worst-annual-performance-since-2013/"
+      "link": "https://cryptobriefing.com/global-oil-supply-rise-may-lead-to-surplus-in-2027-prices-fall/"
     },
     {
-      "headline": "Citadel Securities finds AI token usage up 89% while prices fell 47%",
-      "take": "AI token usage up 89 percent while prices fell 47 percent",
+      "headline": "Gold holds drop on strong dollar, US rate hike expectations",
+      "take": "Gold drops on strong dollar and rising US rate expectations",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/citadel-ai-token-usage-up-prices-down/"
+      "link": "https://cryptobriefing.com/gold-holds-drop-on-strong-dollar-us-rate-hike-expectations/"
     }
   ],
   "business": [
     {
-      "headline": "Kbank and SBI Holdings sign MOU to explore yen stablecoin remittances",
-      "take": "Kbank and SBI Holdings explore yen stablecoin remittances via MOU",
+      "headline": "OpenAI may account for nearly half of Oracle\u2019s $638 billion cloud backlog",
+      "take": "OpenAI may account for nearly half of Oracle's cloud backlog",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/kbank-sbi-holdings-jpysc-remittances-mou/"
+      "link": "https://cryptobriefing.com/openai-oracle-cloud-backlog-638-billion/"
     },
     {
-      "headline": "Crypto.com to delist WBTC on December 17 at 10 p.m. ET",
-      "take": "Crypto.com to delist WBTC on December 17 at 10 p.m. ET",
+      "headline": "Oracle sticks to $90 billion to $95 billion capex plan after roughly $59.3 billion first-half spend",
+      "take": "Oracle maintains aggressive capex plan despite massive first-half spending",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/crypto-com-delist-wbtc-december-17/"
+      "link": "https://cryptobriefing.com/oracle-capex-guidance-fiscal-2027/"
     },
     {
-      "headline": "Consensys research is helping speed up P-521 for Bitcoin\u2019s post-quantum work, Lubin says",
-      "take": "Consensys research speeds up P-521 for Bitcoin post-quantum work",
+      "headline": "Anthropic launches Claude reseller program in Japan and South Korea",
+      "take": "Anthropic launches Claude reseller program across Japan and South Korea",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/consensys-p521-bitcoin-post-quantum/"
+      "link": "https://cryptobriefing.com/anthropic-claude-reseller-program-japan-korea/"
     },
     {
-      "headline": "Saylor hints at another bitcoin buy as Strategy\u2019s STRC buybacks top $2 billion this quarter",
-      "take": "Saylor hints at another bitcoin buy as Strategy STRC buybacks top $2 billion",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+      "headline": "SpaceX wins Arizona zoning approval for proposed $50 billion Colossus 3 AI campus",
+      "take": "SpaceX wins Arizona zoning for proposed fifty billion dollar AI campus",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/spacex-colossus-3-arizona-zoning-approval/"
+    },
+    {
+      "headline": "Tokenized Anthropic stock tops DeFi deposit growth with $3.1 million, Token Terminal says",
+      "take": "Tokenized Anthropic stock leads DeFi deposit growth at 3.1 million",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/tokenized-anthropic-stock-defi-deposit-growth/"
     }
   ],
   "security": [
     {
-      "headline": "Nearly $1 billion in dormant Bitcoin moved to quantum-safer addresses, not exchanges",
-      "take": "Nearly one billion in dormant Bitcoin moved to quantum-safer addresses",
+      "headline": "NSA reportedly tells OpenAI and Anthropic to stop investigating an attack",
+      "take": "NSA reportedly directs OpenAI and Anthropic to cease attack investigation",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/dormant-bitcoin-moves-quantum-safer-addresses/"
+      "link": "https://cryptobriefing.com/nsa-openai-anthropic-stop-investigating-attack/"
     },
     {
-      "headline": "David Chaum proposes quantum-resistant shadow key scheme for Bitcoin",
-      "take": "David Chaum proposes quantum-resistant shadow key scheme for Bitcoin",
+      "headline": "Chinese operators reportedly use 126,000 Nvidia GPUs despite export controls",
+      "take": "Chinese operators reportedly deploy 126,000 Nvidia GPUs circumventing export controls",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/david-chaum-q-proof-quantum-bitcoin/"
-    },
-    {
-      "headline": "Anthropic CEO Dario Amodei says our codes were less secure than we thought",
-      "take": "Anthropic CEO says company codes were less secure than thought",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/dario-amodei-codes-less-secure-than-thought/"
+      "link": "https://cryptobriefing.com/chinese-operators-reportedly-use-126000-nvidia-gpus-despite-export-controls/"
     }
   ],
   "policy": [
     {
-      "headline": "US chip curbs push China toward self-reliance, quantum computing focus",
-      "take": "US chip curbs push China toward self-reliance and quantum computing focus",
+      "headline": "US states sue to block CFTC\u2019s new prediction market rule",
+      "take": "US states sue to block CFTC's new prediction market rule",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "take": "NYC Council threatens Polymarket with subpoena over prediction market regulation",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371"
+    },
+    {
+      "headline": "US regulator kicks off stablecoin licensing under new federal rules",
+      "take": "OCC opens stablecoin licensing window under new federal regulatory framework",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "take": "Massachusetts top court upholds ban on Kalshi sports prediction contracts",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-chip-curbs-push-china-toward-self-reliance-quantum-computing-focus/"
+      "link": "https://cryptobriefing.com/massachusetts-court-upholds-kalshi-sports-ban/"
     }
   ]
 }

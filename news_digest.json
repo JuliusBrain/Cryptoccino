@@ -1,120 +1,114 @@
 {
-  "generated": "2026-12-15T23:21:54.615479+00:00",
-  "ts": 1797376914,
+  "generated": "2026-12-16T11:47:09.839050+00:00",
+  "ts": 1797421629,
   "market": [
     {
-      "headline": "Tokenized stocks hit $84.2 billion in DEX trading volume this year, Token Terminal data shows",
-      "take": "Tokenized stocks accumulated $84.2 billion in DEX trading volume during the year",
+      "headline": "$226 million in crypto long positions liquidated in 24 hours",
+      "take": "226 million dollars in crypto long positions liquidated in 24 hours",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-stocks-84-billion-dex-volume/"
+      "link": "https://cryptobriefing.com/226-million-crypto-longs-liquidated-24-hours/"
     },
     {
-      "headline": "Bitcoin three-day implied volatility drops 11.7 points in one week, Coinbase Markets says",
-      "take": "Bitcoin three-day implied volatility declined 11.7 points over the week",
+      "headline": "Gemini may sell Bitcoin to fund redemptions on $50 million yield notes",
+      "take": "Gemini may sell Bitcoin to fund 50 million dollars in yield note redemptions",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bitcoin-three-day-implied-volatility-drops/"
+      "link": "https://cryptobriefing.com/gemini-yield-notes-funding-redemptions/"
     },
     {
-      "headline": "Direxion files for OpenAI ETF built on perpetual futures",
-      "take": "Direxion filed for OpenAI ETF based on perpetual futures contracts",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/direxion-files-openai-etf-perpetual-futures/"
+      "headline": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "take": "Ark Invest accumulates Coinbase and Circle shares at 52-week lows",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
     },
     {
-      "headline": "Metaplanet moves 8,410 BTC to Coinbase Prime, lifting net deposits to 21,900 BTC",
-      "take": "Metaplanet moved 8,410 BTC to Coinbase Prime, raising net deposits",
+      "headline": "Goldman Sachs: Fed may raise rates in January 2027 after Williams\u2019 comments",
+      "take": "Goldman Sachs expects Fed rate increase in January 2027 after Williams comments",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/metaplanet-transfers-8410-btc-coinbase-prime/"
+      "link": "https://cryptobriefing.com/goldman-sachs-fed-may-raise-rates-in-january-2027-after-williams-comments/"
+    },
+    {
+      "headline": "TRON adds 265,941 new accounts in a day as daily growth hits 29.92%",
+      "take": "TRON adds 265K accounts in single day amid accelerating network growth",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/tron-adds-265941-new-accounts-daily-growth/"
     }
   ],
   "business": [
     {
-      "headline": "All Purpose raises $180M at a valuation above $1 billion to build AI agent swarms",
-      "take": "All Purpose raised $180 million to build AI agent swarms at billion-dollar valuation",
+      "headline": "WisdomTree launches tokenized Treasury money market fund on Tempo",
+      "take": "WisdomTree launches tokenized Treasury money market fund on Tempo",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/all-purpose-raises-180m-ai-agent-swarms/"
+      "link": "https://cryptobriefing.com/wisdomtree-tokenized-treasury-fund-tempo/"
     },
     {
-      "headline": "Coinbase\u2019s tokenized Nvidia stock trades around the clock against USDC on Aero",
-      "take": "Coinbase tokenized Nvidia stock now trades around the clock on Aero",
+      "headline": "Anthropic to subsidize $5.3B TeraWulf loan interest for Kentucky AI campus",
+      "take": "Anthropic subsidizes 5.3 billion dollar TeraWulf loan for Kentucky AI campus",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-tokenized-nvidia-stock-aero-usdc/"
+      "link": "https://cryptobriefing.com/anthropic-to-subsidize-53b-terawulf-loan-interest-for-kentucky-ai-campus/"
     },
     {
-      "headline": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "take": "WisdomTree secured SEC relief for tokenized ETF shares",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "MF Markets launches perpetual futures market for AppLovin stock",
+      "take": "MF Markets launches perpetual futures market for AppLovin stock",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/mf-markets-applovin-perpetual-futures/"
     },
     {
-      "headline": "Zcash Foundation ships Zebra 8.0.0 ahead of first post-quantum mainnet upgrade",
-      "take": "Zcash Foundation shipped Zebra 8.0.0 ahead of post-quantum mainnet upgrade",
+      "headline": "ZKsync tokenholders vote to end mandatory approval for protocol upgrades",
+      "take": "ZKsync tokenholders vote to end mandatory approval requirement for protocol upgrades",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/zcash-zebra-8-post-quantum-nu8-upgrade/"
+      "link": "https://cryptobriefing.com/zksync-tokenholders-end-mandatory-upgrade-approval/"
     },
     {
-      "headline": "OpenAI\u2019s Ari Weinstein and Frontier Interfaces team launch Skydive",
-      "take": "OpenAI's Ari Weinstein and team launched Skydive application",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/openai-skydive-ari-weinstein-computer-interface/"
+      "headline": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+      "take": "Curve Finance integrates Chainlink into Block Oracle with LayerZero",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755"
     }
   ],
   "security": [
     {
-      "headline": "AI-assisted attacker exploited VMware vCenter flaw to steal SSO signing key, The Register reports",
-      "take": "AI-assisted attacker exploited VMware vCenter flaw to steal SSO signing key",
+      "headline": "Chainflip unveils recovery fund covering $8.5M in claims after $12.3M exploit",
+      "take": "Chainflip establishes recovery fund covering 8.5 million dollars in exploit claims",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/vmware-vcenter-bug-exploited-sso-signing-key/"
+      "link": "https://cryptobriefing.com/chainflip-recovery-fund-12-3m-exploit/"
     },
     {
-      "headline": "Air Security details AI-Hulud, a self-replicating worm that spreads through AI coding agents",
-      "take": "AI-Hulk is self-replicating worm spreading through AI coding agents",
+      "headline": "ESET tracks Iran-aligned group using RandReaper wiper against Israeli firm",
+      "take": "ESET tracks Iran-aligned group using RandReaper wiper against Israeli firm",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ai-hulud-worm-targets-ai-coding-agents/"
+      "link": "https://cryptobriefing.com/eset-randreaper-uefi-wiper-israeli-firm/"
     },
     {
-      "headline": "Researcher publishes iOS sandbox escape zero day, says Apple sat on report for months",
-      "take": "Researcher published iOS sandbox escape zero day after Apple delayed response",
+      "headline": "GitLab patches critical ExifTool flaw that could allow Perl code execution",
+      "take": "GitLab patches critical ExifTool flaw allowing Perl code execution",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ios-zero-day-hotd0g-apple-sandbox-escape/"
-    },
-    {
-      "headline": "Bitcoin Holders Move Tokens to Reduce Exposure to Quantum Attack",
-      "take": "Bitcoin holders moving tokens to reduce exposure to quantum computing attacks",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack"
+      "link": "https://cryptobriefing.com/gitlab-patches-critical-exiftool-flaw/"
     }
   ],
   "policy": [
     {
-      "headline": "Tom Emmer says he wanted the House to pass GENIUS and Clarity as a package",
-      "take": "Tom Emmer said House should pass GENIUS and Clarity crypto bills as package",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/emmer-genius-clarity-package/"
-    },
-    {
-      "headline": "Bank of England lays out final terms for sterling stablecoins",
-      "take": "Bank of England set final terms for sterling stablecoins regulation",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Solana Policy Institute urges CFTC to exempt non-custodial wallets from registration",
-      "take": "Solana Policy Institute urged CFTC to exempt non-custodial wallets from registration",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/solana-policy-institute-cftc-wallet-exemption/"
-    },
-    {
-      "headline": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
-      "take": "Senators pressed OCC over World Liberty Financial bank charter application",
+      "headline": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm\u2019s motion for acquittal",
+      "take": "US court schedules January 8 oral ruling on Tornado Cash developer Storm's acquittal motion",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693"
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725"
     },
     {
-      "headline": "US government equity stakes in strategic industries near $31 billion, trackers show",
-      "take": "US government equity stakes in strategic industries reached nearly thirty-one billion dollars",
+      "headline": "Senate Banking members seek nearly seven years of intel on chip diversion to China",
+      "take": "Senate Banking members seek seven years of intelligence on chip diversion to China",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/us-government-equity-stakes-31-billion/"
+      "link": "https://cryptobriefing.com/senate-banking-intel-ai-chip-diversion-china/"
+    },
+    {
+      "headline": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+      "take": "Kalshi pays 150K to settle Michigan contempt motion in sports betting lawsuit",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
+    },
+    {
+      "headline": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
+      "take": "Ava Labs CEO denies promoting prediction markets amid Turkey regulatory probe",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

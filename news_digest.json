@@ -1,114 +1,126 @@
 {
-  "generated": "2026-12-16T11:47:09.839050+00:00",
-  "ts": 1797421629,
+  "generated": "2026-12-16T21:11:28.585870+00:00",
+  "ts": 1797455488,
   "market": [
     {
-      "headline": "$226 million in crypto long positions liquidated in 24 hours",
-      "take": "226 million dollars in crypto long positions liquidated in 24 hours",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/226-million-crypto-longs-liquidated-24-hours/"
+      "headline": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "take": "Bitcoin declining amid extreme fear sentiment across crypto markets",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
     },
     {
-      "headline": "Gemini may sell Bitcoin to fund redemptions on $50 million yield notes",
-      "take": "Gemini may sell Bitcoin to fund 50 million dollars in yield note redemptions",
+      "headline": "Chip index averages 4.1% daily moves in its wildest stretch since 2000",
+      "take": "Chip index posts wildest trading stretch since 2000 with 4.1% daily swings",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gemini-yield-notes-funding-redemptions/"
+      "link": "https://cryptobriefing.com/semiconductor-index-most-volatile-since-2000/"
     },
     {
-      "headline": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-      "take": "Ark Invest accumulates Coinbase and Circle shares at 52-week lows",
+      "headline": "Stablecoin Supply Lowest Level Since 2025",
+      "take": "Stablecoin supply drops to lowest level since start of 2025",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785"
     },
     {
-      "headline": "Goldman Sachs: Fed may raise rates in January 2027 after Williams\u2019 comments",
-      "take": "Goldman Sachs expects Fed rate increase in January 2027 after Williams comments",
+      "headline": "Galaxy Research says 23,100 BTC moved after more than 15 years of dormancy",
+      "take": "23,100 Bitcoin moved after dormancy exceeding 15 years, signals potential selling",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/goldman-sachs-fed-may-raise-rates-in-january-2027-after-williams-comments/"
+      "link": "https://cryptobriefing.com/galaxy-research-23100-btc-dormant-moved/"
     },
     {
-      "headline": "TRON adds 265,941 new accounts in a day as daily growth hits 29.92%",
-      "take": "TRON adds 265K accounts in single day amid accelerating network growth",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tron-adds-265941-new-accounts-daily-growth/"
+      "headline": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "take": "ARK adds Coinbase and Circle positions at one-year low valuations",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
     }
   ],
   "business": [
     {
-      "headline": "WisdomTree launches tokenized Treasury money market fund on Tempo",
-      "take": "WisdomTree launches tokenized Treasury money market fund on Tempo",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/wisdomtree-tokenized-treasury-fund-tempo/"
-    },
-    {
-      "headline": "Anthropic to subsidize $5.3B TeraWulf loan interest for Kentucky AI campus",
-      "take": "Anthropic subsidizes 5.3 billion dollar TeraWulf loan for Kentucky AI campus",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-to-subsidize-53b-terawulf-loan-interest-for-kentucky-ai-campus/"
-    },
-    {
-      "headline": "MF Markets launches perpetual futures market for AppLovin stock",
-      "take": "MF Markets launches perpetual futures market for AppLovin stock",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/mf-markets-applovin-perpetual-futures/"
-    },
-    {
-      "headline": "ZKsync tokenholders vote to end mandatory approval for protocol upgrades",
-      "take": "ZKsync tokenholders vote to end mandatory approval requirement for protocol upgrades",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/zksync-tokenholders-end-mandatory-upgrade-approval/"
-    },
-    {
-      "headline": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-      "take": "Curve Finance integrates Chainlink into Block Oracle with LayerZero",
+      "headline": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "take": "Robinhood seeks OCC national trust bank charter for crypto custody services",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755"
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+    },
+    {
+      "headline": "Coinbase offers non-US investors Anthropic exposure via tokenized stock on Base",
+      "take": "Coinbase offers tokenized Anthropic stock exposure to non-US investors via Base",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/coinbase-anthropic-tokenized-stock-base/"
+    },
+    {
+      "headline": "Anthropic reportedly plans bond sale worth tens of billions, faces split credit rating",
+      "take": "Anthropic plans bond sale worth tens of billions amid split credit rating",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/anthropic-bond-sale-split-credit-rating/"
+    },
+    {
+      "headline": "TRON\u2019s TIP-899 would make average TRX transfers about 9.5 times larger with Falcon-512",
+      "take": "TRON proposal would increase average TRX transfer size 9.5 times using Falcon-512",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/tron-tip-899-falcon-512-trx-transfer-size/"
+    },
+    {
+      "headline": "Drift Foundation says recovery efforts will continue despite Velocity shutdown",
+      "take": "Drift Foundation continues recovery efforts following Velocity protocol shutdown",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/drift-foundation-recovery-velocity-shutdown/"
     }
   ],
   "security": [
     {
-      "headline": "Chainflip unveils recovery fund covering $8.5M in claims after $12.3M exploit",
-      "take": "Chainflip establishes recovery fund covering 8.5 million dollars in exploit claims",
+      "headline": "Cisco warns critical CVSS 10.0 VPN flaw in ASA and FTD firewalls is being exploited",
+      "take": "Cisco warns critical VPN flaw in ASA firewalls actively exploited in wild",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/chainflip-recovery-fund-12-3m-exploit/"
+      "link": "https://cryptobriefing.com/cisco-asa-ftd-vpn-flaw-exploited/"
     },
     {
-      "headline": "ESET tracks Iran-aligned group using RandReaper wiper against Israeli firm",
-      "take": "ESET tracks Iran-aligned group using RandReaper wiper against Israeli firm",
+      "headline": "Linux kernel flaw Dirty Wrap lets unprivileged users gain root access",
+      "take": "Linux kernel Dirty Wrap flaw allows unprivileged users to gain root access",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/eset-randreaper-uefi-wiper-israeli-firm/"
+      "link": "https://cryptobriefing.com/linux-kernel-dirty-wrap-root-access/"
     },
     {
-      "headline": "GitLab patches critical ExifTool flaw that could allow Perl code execution",
-      "take": "GitLab patches critical ExifTool flaw allowing Perl code execution",
+      "headline": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "take": "Justice Department hit by AI-powered hackers exploiting unpatched Microsoft vulnerability",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
+    },
+    {
+      "headline": "Bybit Card processor Thredd hit by data breach exposing some cardholder info",
+      "take": "Bybit card processor Thredd breached, exposing some cardholder information",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/gitlab-patches-critical-exiftool-flaw/"
+      "link": "https://cryptobriefing.com/bybit-card-thredd-data-breach/"
+    },
+    {
+      "headline": "Principal Financial CEO says cyberattack with signs of AI involvement caused 12-day outage",
+      "take": "Principal Financial's 12-day outage caused by cyberattack showing AI involvement signs",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/principal-financial-cyberattack-ai-outage/"
     }
   ],
   "policy": [
     {
-      "headline": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm\u2019s motion for acquittal",
-      "take": "US court schedules January 8 oral ruling on Tornado Cash developer Storm's acquittal motion",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725"
-    },
-    {
-      "headline": "Senate Banking members seek nearly seven years of intel on chip diversion to China",
-      "take": "Senate Banking members seek seven years of intelligence on chip diversion to China",
+      "headline": "Senate Banking to question Lutnick on AI chip sales, China smuggling risks",
+      "take": "Senate Banking Committee to question Lutnick on AI chip exports and China risks",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/senate-banking-intel-ai-chip-diversion-china/"
+      "link": "https://cryptobriefing.com/senate-banking-to-question-lutnick-on-ai-chip-sales-china-smuggling-risks/"
     },
     {
-      "headline": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-      "take": "Kalshi pays 150K to settle Michigan contempt motion in sports betting lawsuit",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716"
-    },
-    {
-      "headline": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
-      "take": "Ava Labs CEO denies promoting prediction markets amid Turkey regulatory probe",
+      "headline": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "take": "Dutch Senate passes tax reform maintaining crypto unrealized gains taxation",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Resistance Money authors argue courts should reject undisclosed chain analysis in Bitcoin Fog case",
+      "take": "Bitcoin Fog defendants argue courts should reject undisclosed chain analysis evidence",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/resistance-money-bitcoin-fog-chain-analysis/"
+    },
+    {
+      "headline": "UK parliamentary committee again asks Anthropic for unredacted METR report",
+      "take": "UK parliament again requests Anthropic provide unredacted METR safety report",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/uk-committee-anthropic-unredacted-metr-report/"
     }
   ]
 }

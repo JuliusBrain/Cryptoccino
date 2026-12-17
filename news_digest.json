@@ -1,102 +1,120 @@
 {
-  "generated": "2026-12-17T10:00:17.903191+00:00",
-  "ts": 1797501617,
+  "generated": "2026-12-17T17:57:07.338404+00:00",
+  "ts": 1797530227,
   "market": [
     {
-      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
-      "take": "Ether gains relative strength against Bitcoin amid quantum computing security concerns",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears"
+      "headline": "Ethereum regains $1,500 after 13.7% jump in under a day, CoinGecko says",
+      "take": "Ethereum jumps 13.7% to reclaim $1,500 in under a day",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/ethereum-regains-1500-after-13-percent-jump/"
     },
     {
-      "headline": "China\u2019s central bank sets yuan rate stronger than expected, first since March",
-      "take": "China's central bank sets yuan stronger than expected in first move since March",
+      "headline": "Bitcoin\u2019s exposed supply falls to 30.3% as 530,000 BTC moves in six days",
+      "take": "Bitcoin's exposed supply drops to 30.3% as 530,000 BTC moves",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/chinas-central-bank-sets-yuan-rate-stronger-than-expected-first-since-march/"
+      "link": "https://cryptobriefing.com/bitcoin-exposed-supply-falls-530k-btc/"
     },
     {
-      "headline": "Bank of England considers rate hike above 4% amid weak economic data",
-      "take": "Bank of England considers rate hike above 4% despite weak economic data",
+      "headline": "Bitcoin rises 7.4% as tech stocks rally and dollar slips",
+      "take": "Bitcoin rises 7.4% as tech stocks rally and dollar weakens",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bank-of-england-considers-rate-hike-above-4-amid-weak-economic-data/"
+      "link": "https://cryptobriefing.com/bitcoin-rises-tech-stocks-rally-dollar-slips/"
+    },
+    {
+      "headline": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "take": "Bitcoin rebounds above $45,000 amid $500M in daily liquidations",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966"
+    },
+    {
+      "headline": "US spot Bitcoin ETF buyers sit 36% underwater but still hold 87% of peak holdings, Maartunn says",
+      "take": "US spot Bitcoin ETF holders remain 36% underwater but hold strong",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/spot-bitcoin-etf-buyers-36-percent-underwater/"
     }
   ],
   "business": [
     {
-      "headline": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
-      "take": "Kraken tokenizes 88 Hong Kong equities via xStocks, expanding to South Korea",
+      "headline": "Box and Anthropic expand partnership to let Claude agents work securely across enterprise files",
+      "take": "Box and Anthropic expand partnership for secure Claude enterprise agents",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/box-anthropic-expand-partnership-claude-agents/"
+    },
+    {
+      "headline": "Coinbase enables staking for Bittensor\u2019s TAO token",
+      "take": "Coinbase enables staking for Bittensor's TAO token",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/coinbase-enables-bittensor-tao-staking/"
+    },
+    {
+      "headline": "Stacks plans Bitcoin staking, borrowing and security upgrades for 2027",
+      "take": "Stacks plans Bitcoin staking, borrowing and security upgrades for 2027",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/stacks-2027-bitcoin-staking-borrowing-security/"
+    },
+    {
+      "headline": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+      "take": "Eigen Labs proposes ending token inflation, scaling back crypto operations",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896"
+      "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
     },
     {
-      "headline": "Binance plans to seek Ukrainian crypto license and launch local exchange in 2027",
-      "take": "Binance seeks Ukrainian crypto license and plans local exchange launch by 2027",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/binance-ukraine-crypto-license-local-exchange-2027/"
-    },
-    {
-      "headline": "Robinhood joins crypto firms seeking US national bank charters",
-      "take": "Robinhood joins crypto firms pursuing US national bank charter applications",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
-      "take": "AI video startup Higgsfield reportedly preparing funding at fifteen billion valuation",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/"
+      "headline": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "take": "Kraken parent unveils new way to buy into pre-IPO private companies",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo"
     }
   ],
   "security": [
     {
-      "headline": "Zcash activates NU8 upgrade, introducing first post-quantum protections on mainnet",
-      "take": "Zcash activates mainnet post-quantum protections in Network Upgrade Eight",
+      "headline": "Glassnode data shows roughly 30% of Bitcoin supply sits in quantum-exposed addresses",
+      "take": "Roughly 30% of Bitcoin supply sits in quantum-exposed addresses",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/zcash-nu8-post-quantum-protections/"
+      "link": "https://cryptobriefing.com/glassnode-bitcoin-quantum-exposed-supply/"
     },
     {
-      "headline": "HyperJar says breach at card processor exposed customer details, including children\u2019s",
-      "take": "HyperJar card processor breach exposed customer details including children's information",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/hyperjar-card-processor-breach-children/"
+      "headline": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "take": "Ethereum Foundation found more devastating attack on Bitcoin cryptography",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin"
     },
     {
-      "headline": "Attackers exploit critical Barracuda ESG flaw for root access and log wiping, company says",
-      "take": "Attackers exploit critical Barracuda ESG flaw for root access and log deletion",
+      "headline": "US State Department takes some systems offline after potential security incident",
+      "take": "US State Department takes systems offline after potential security incident",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/barracuda-esg-flaw-exploited-root-access/"
-    },
-    {
-      "headline": "Redis says attackers stole credentials and accessed backup data from 26 users",
-      "take": "Redis confirms credential theft and backup data access affecting twenty-six users",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/redis-breach-credentials-backups-26-users/"
-    },
-    {
-      "headline": "Drupal says attackers are exploiting critical JSON:API flaw, releases fixes",
-      "take": "Drupal releases fixes as attackers actively exploit critical JSON:API vulnerability",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/drupal-json-api-flaw-actively-exploited/"
+      "link": "https://cryptobriefing.com/us-state-department-systems-offline-security-incident/"
     }
   ],
   "policy": [
     {
-      "headline": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-      "take": "SEC staff clarifies certain DeFi lending pools outside securities registration scope",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Brazil Senate approves bill requiring crypto firms to segregate client funds",
-      "take": "Brazil Senate approves bill requiring crypto firms to segregate client funds",
+      "headline": "US senators summon Nvidia board, attorney over China chip smuggling",
+      "take": "US senators summon Nvidia board over alleged China chip smuggling",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/brazil-senate-crypto-client-funds-bill/"
+      "link": "https://cryptobriefing.com/us-senators-summon-nvidia-board-attorney-over-china-chip-smuggling/"
     },
     {
-      "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-      "take": "Nebraska sues Crypto.com and Underdog over sports betting prediction market contracts",
+      "headline": "US tightens export controls on chip design software tied to TSMC\u2019s A16 node",
+      "take": "US tightens export controls on chip design software for TSMC A16",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/us-export-controls-tsmc-a16-chip-design-software/"
+    },
+    {
+      "headline": "Sen. Andy Kim calls for Commerce Secretary Lutnick\u2019s resignation over AI chip exports",
+      "take": "Senator calls for Commerce Secretary Lutnick resignation over AI chip exports",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/sen-andy-kim-calls-for-commerce-secretary-lutnicks-resignation-over-ai-chip/"
+    },
+    {
+      "headline": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+      "take": "KuCoin Global challenges EU transaction ban over Russia sanctions",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872"
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
+    },
+    {
+      "headline": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "take": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

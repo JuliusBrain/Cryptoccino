@@ -1,126 +1,120 @@
 {
-  "generated": "2026-12-16T21:11:28.585870+00:00",
-  "ts": 1797455488,
+  "generated": "2026-12-17T01:48:35.221019+00:00",
+  "ts": 1797472115,
   "market": [
     {
-      "headline": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "take": "Bitcoin declining amid extreme fear sentiment across crypto markets",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
-    },
-    {
-      "headline": "Chip index averages 4.1% daily moves in its wildest stretch since 2000",
-      "take": "Chip index posts wildest trading stretch since 2000 with 4.1% daily swings",
+      "headline": "Polymarket odds of Nvidia ending 2026 as world\u2019s largest company fall below 1%",
+      "take": "Nvidia's odds of ending 2026 as world's largest company fall below one percent",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/semiconductor-index-most-volatile-since-2000/"
+      "link": "https://cryptobriefing.com/polymarket-nvidia-largest-company-odds-fall/"
     },
     {
-      "headline": "Stablecoin Supply Lowest Level Since 2025",
-      "take": "Stablecoin supply drops to lowest level since start of 2025",
-      "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785"
-    },
-    {
-      "headline": "Galaxy Research says 23,100 BTC moved after more than 15 years of dormancy",
-      "take": "23,100 Bitcoin moved after dormancy exceeding 15 years, signals potential selling",
+      "headline": "Oracle stock jumps nearly 4% as AI cloud demand accelerates",
+      "take": "Oracle stock jumps nearly four percent as AI cloud demand accelerates",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/galaxy-research-23100-btc-dormant-moved/"
+      "link": "https://cryptobriefing.com/oracle-stock-jumps-ai-cloud-demand/"
     },
     {
-      "headline": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "take": "ARK adds Coinbase and Circle positions at one-year low valuations",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
+      "headline": "Strategy stock falls 5.5% as $1.18 billion Bitcoin transfer raises questions",
+      "take": "Strategy stock falls five point five percent after one point one eight billion dollar Bitcoin transfer",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/strategy-stock-falls-bitcoin-transfer/"
+    },
+    {
+      "headline": "Chinese bonds may break records in 2027 as easing anticipated",
+      "take": "Chinese bonds may break records in twenty twenty-seven as easing anticipated",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/chinese-bonds-may-break-records-in-2027-as-easing-anticipated/"
+    },
+    {
+      "headline": "Middle East tensions steady oil prices amid supply concerns",
+      "take": "Middle East tensions steady oil prices amid supply concerns",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/middle-east-tensions-steady-oil-prices-amid-supply-concerns/"
     }
   ],
   "business": [
     {
-      "headline": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-      "take": "Robinhood seeks OCC national trust bank charter for crypto custody services",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+      "headline": "Coinbase launches Collect, a feature for buying digital packs of graded Pok\u00e9mon cards",
+      "take": "Coinbase launches Collect feature for buying digital packs of graded Pok\u00e9mon cards",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/coinbase-collect-pokemon-cards-launch/"
     },
     {
-      "headline": "Coinbase offers non-US investors Anthropic exposure via tokenized stock on Base",
-      "take": "Coinbase offers tokenized Anthropic stock exposure to non-US investors via Base",
+      "headline": "Arcus launches onchain options for crypto and US stocks in private alpha",
+      "take": "Arcus launches onchain options for crypto and US stocks in private alpha",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-anthropic-tokenized-stock-base/"
+      "link": "https://cryptobriefing.com/arcus-launches-onchain-options-crypto-stocks/"
     },
     {
-      "headline": "Anthropic reportedly plans bond sale worth tens of billions, faces split credit rating",
-      "take": "Anthropic plans bond sale worth tens of billions amid split credit rating",
+      "headline": "Ribbit Capital targets $1.5 billion across three new funds, SEC filings show",
+      "take": "Ribbit Capital targets one point five billion dollars across three new funds",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-bond-sale-split-credit-rating/"
+      "link": "https://cryptobriefing.com/ribbit-capital-targets-1-5b-three-funds/"
     },
     {
-      "headline": "TRON\u2019s TIP-899 would make average TRX transfers about 9.5 times larger with Falcon-512",
-      "take": "TRON proposal would increase average TRX transfer size 9.5 times using Falcon-512",
+      "headline": "Shinhan Asset Management joins DTCC\u2019s digital assets working group",
+      "take": "Shinhan Asset Management joins DTCC's digital assets working group",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tron-tip-899-falcon-512-trx-transfer-size/"
+      "link": "https://cryptobriefing.com/shinhan-asset-management-joins-dtcc-working-group/"
     },
     {
-      "headline": "Drift Foundation says recovery efforts will continue despite Velocity shutdown",
-      "take": "Drift Foundation continues recovery efforts following Velocity protocol shutdown",
+      "headline": "Ledger Atom to support more than 1,800 Solana Mobile Seeker apps",
+      "take": "Ledger Atom to support more than one thousand eight hundred Solana Mobile Seeker apps",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/drift-foundation-recovery-velocity-shutdown/"
+      "link": "https://cryptobriefing.com/ledger-atom-solana-seeker-apps/"
     }
   ],
   "security": [
     {
-      "headline": "Cisco warns critical CVSS 10.0 VPN flaw in ASA and FTD firewalls is being exploited",
-      "take": "Cisco warns critical VPN flaw in ASA firewalls actively exploited in wild",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/cisco-asa-ftd-vpn-flaw-exploited/"
-    },
-    {
-      "headline": "Linux kernel flaw Dirty Wrap lets unprivileged users gain root access",
-      "take": "Linux kernel Dirty Wrap flaw allows unprivileged users to gain root access",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/linux-kernel-dirty-wrap-root-access/"
-    },
-    {
       "headline": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "take": "Justice Department hit by AI-powered hackers exploiting unpatched Microsoft vulnerability",
+      "take": "US Justice Department hit by AI-powered hackers exploiting Microsoft flaw",
       "source": "decrypt",
       "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
     },
     {
-      "headline": "Bybit Card processor Thredd hit by data breach exposing some cardholder info",
-      "take": "Bybit card processor Thredd breached, exposing some cardholder information",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bybit-card-thredd-data-breach/"
+      "headline": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
+      "take": "Chinese researcher uses OpenAI to attack Bitcoin's cryptography",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
     },
     {
-      "headline": "Principal Financial CEO says cyberattack with signs of AI involvement caused 12-day outage",
-      "take": "Principal Financial's 12-day outage caused by cyberattack showing AI involvement signs",
+      "headline": "ETH Zurich researchers show coding models can trigger their own backdoors",
+      "take": "ETH Zurich researchers show coding models can trigger their own backdoors",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/principal-financial-cyberattack-ai-outage/"
+      "link": "https://cryptobriefing.com/eth-zurich-self-activating-backdoors-coding-models/"
+    },
+    {
+      "headline": "OpenAI says GPT-6 Cyber exploited NGINX flaw under heavy traffic",
+      "take": "OpenAI says GPT-6 Cyber exploited NGINX flaw under heavy traffic",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/openai-gpt-6-cyber-nginx-exploit/"
     }
   ],
   "policy": [
     {
-      "headline": "Senate Banking to question Lutnick on AI chip sales, China smuggling risks",
-      "take": "Senate Banking Committee to question Lutnick on AI chip exports and China risks",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/senate-banking-to-question-lutnick-on-ai-chip-sales-china-smuggling-risks/"
-    },
-    {
-      "headline": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "take": "Dutch Senate passes tax reform maintaining crypto unrealized gains taxation",
+      "headline": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+      "take": "SEC staff says certain DeFi lending activities don't require registration",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Resistance Money authors argue courts should reject undisclosed chain analysis in Bitcoin Fog case",
-      "take": "Bitcoin Fog defendants argue courts should reject undisclosed chain analysis evidence",
+      "headline": "Binance to close accounts in France, Spain, Italy and Poland by December 31",
+      "take": "Binance to close accounts in France, Spain, Italy and Poland by December thirty-first",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/resistance-money-bitcoin-fog-chain-analysis/"
+      "link": "https://cryptobriefing.com/binance-close-accounts-france-spain-italy-poland/"
     },
     {
-      "headline": "UK parliamentary committee again asks Anthropic for unredacted METR report",
-      "take": "UK parliament again requests Anthropic provide unredacted METR safety report",
+      "headline": "Robinhood joins crypto firms seeking US national bank charters",
+      "take": "Robinhood joins crypto firms seeking US national bank charters",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "State Department cable says at least $1.2 billion in Nvidia chips were smuggled into China",
+      "take": "State Department cable says at least one point two billion dollars in Nvidia chips smuggled to China",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/uk-committee-anthropic-unredacted-metr-report/"
+      "link": "https://cryptobriefing.com/state-department-nvidia-chips-smuggled-china/"
     }
   ]
 }

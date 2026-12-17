@@ -1,120 +1,102 @@
 {
-  "generated": "2026-12-17T01:48:35.221019+00:00",
-  "ts": 1797472115,
+  "generated": "2026-12-17T10:00:17.903191+00:00",
+  "ts": 1797501617,
   "market": [
     {
-      "headline": "Polymarket odds of Nvidia ending 2026 as world\u2019s largest company fall below 1%",
-      "take": "Nvidia's odds of ending 2026 as world's largest company fall below one percent",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/polymarket-nvidia-largest-company-odds-fall/"
+      "headline": "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
+      "take": "Ether gains relative strength against Bitcoin amid quantum computing security concerns",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/languishing-ether-finds-rare-edge-over-bitcoin-on-quantum-fears"
     },
     {
-      "headline": "Oracle stock jumps nearly 4% as AI cloud demand accelerates",
-      "take": "Oracle stock jumps nearly four percent as AI cloud demand accelerates",
+      "headline": "China\u2019s central bank sets yuan rate stronger than expected, first since March",
+      "take": "China's central bank sets yuan stronger than expected in first move since March",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/oracle-stock-jumps-ai-cloud-demand/"
+      "link": "https://cryptobriefing.com/chinas-central-bank-sets-yuan-rate-stronger-than-expected-first-since-march/"
     },
     {
-      "headline": "Strategy stock falls 5.5% as $1.18 billion Bitcoin transfer raises questions",
-      "take": "Strategy stock falls five point five percent after one point one eight billion dollar Bitcoin transfer",
+      "headline": "Bank of England considers rate hike above 4% amid weak economic data",
+      "take": "Bank of England considers rate hike above 4% despite weak economic data",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/strategy-stock-falls-bitcoin-transfer/"
-    },
-    {
-      "headline": "Chinese bonds may break records in 2027 as easing anticipated",
-      "take": "Chinese bonds may break records in twenty twenty-seven as easing anticipated",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/chinese-bonds-may-break-records-in-2027-as-easing-anticipated/"
-    },
-    {
-      "headline": "Middle East tensions steady oil prices amid supply concerns",
-      "take": "Middle East tensions steady oil prices amid supply concerns",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/middle-east-tensions-steady-oil-prices-amid-supply-concerns/"
+      "link": "https://cryptobriefing.com/bank-of-england-considers-rate-hike-above-4-amid-weak-economic-data/"
     }
   ],
   "business": [
     {
-      "headline": "Coinbase launches Collect, a feature for buying digital packs of graded Pok\u00e9mon cards",
-      "take": "Coinbase launches Collect feature for buying digital packs of graded Pok\u00e9mon cards",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-collect-pokemon-cards-launch/"
+      "headline": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "take": "Kraken tokenizes 88 Hong Kong equities via xStocks, expanding to South Korea",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896"
     },
     {
-      "headline": "Arcus launches onchain options for crypto and US stocks in private alpha",
-      "take": "Arcus launches onchain options for crypto and US stocks in private alpha",
+      "headline": "Binance plans to seek Ukrainian crypto license and launch local exchange in 2027",
+      "take": "Binance seeks Ukrainian crypto license and plans local exchange launch by 2027",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/arcus-launches-onchain-options-crypto-stocks/"
+      "link": "https://cryptobriefing.com/binance-ukraine-crypto-license-local-exchange-2027/"
     },
     {
-      "headline": "Ribbit Capital targets $1.5 billion across three new funds, SEC filings show",
-      "take": "Ribbit Capital targets one point five billion dollars across three new funds",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ribbit-capital-targets-1-5b-three-funds/"
+      "headline": "Robinhood joins crypto firms seeking US national bank charters",
+      "take": "Robinhood joins crypto firms pursuing US national bank charter applications",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Shinhan Asset Management joins DTCC\u2019s digital assets working group",
-      "take": "Shinhan Asset Management joins DTCC's digital assets working group",
+      "headline": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
+      "take": "AI video startup Higgsfield reportedly preparing funding at fifteen billion valuation",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/shinhan-asset-management-joins-dtcc-working-group/"
-    },
-    {
-      "headline": "Ledger Atom to support more than 1,800 Solana Mobile Seeker apps",
-      "take": "Ledger Atom to support more than one thousand eight hundred Solana Mobile Seeker apps",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ledger-atom-solana-seeker-apps/"
+      "link": "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/"
     }
   ],
   "security": [
     {
-      "headline": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "take": "US Justice Department hit by AI-powered hackers exploiting Microsoft flaw",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-    },
-    {
-      "headline": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
-      "take": "Chinese researcher uses OpenAI to attack Bitcoin's cryptography",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
-    },
-    {
-      "headline": "ETH Zurich researchers show coding models can trigger their own backdoors",
-      "take": "ETH Zurich researchers show coding models can trigger their own backdoors",
+      "headline": "Zcash activates NU8 upgrade, introducing first post-quantum protections on mainnet",
+      "take": "Zcash activates mainnet post-quantum protections in Network Upgrade Eight",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/eth-zurich-self-activating-backdoors-coding-models/"
+      "link": "https://cryptobriefing.com/zcash-nu8-post-quantum-protections/"
     },
     {
-      "headline": "OpenAI says GPT-6 Cyber exploited NGINX flaw under heavy traffic",
-      "take": "OpenAI says GPT-6 Cyber exploited NGINX flaw under heavy traffic",
+      "headline": "HyperJar says breach at card processor exposed customer details, including children\u2019s",
+      "take": "HyperJar card processor breach exposed customer details including children's information",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/openai-gpt-6-cyber-nginx-exploit/"
+      "link": "https://cryptobriefing.com/hyperjar-card-processor-breach-children/"
+    },
+    {
+      "headline": "Attackers exploit critical Barracuda ESG flaw for root access and log wiping, company says",
+      "take": "Attackers exploit critical Barracuda ESG flaw for root access and log deletion",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/barracuda-esg-flaw-exploited-root-access/"
+    },
+    {
+      "headline": "Redis says attackers stole credentials and accessed backup data from 26 users",
+      "take": "Redis confirms credential theft and backup data access affecting twenty-six users",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/redis-breach-credentials-backups-26-users/"
+    },
+    {
+      "headline": "Drupal says attackers are exploiting critical JSON:API flaw, releases fixes",
+      "take": "Drupal releases fixes as attackers actively exploit critical JSON:API vulnerability",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/drupal-json-api-flaw-actively-exploited/"
     }
   ],
   "policy": [
     {
       "headline": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-      "take": "SEC staff says certain DeFi lending activities don't require registration",
+      "take": "SEC staff clarifies certain DeFi lending pools outside securities registration scope",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Binance to close accounts in France, Spain, Italy and Poland by December 31",
-      "take": "Binance to close accounts in France, Spain, Italy and Poland by December thirty-first",
+      "headline": "Brazil Senate approves bill requiring crypto firms to segregate client funds",
+      "take": "Brazil Senate approves bill requiring crypto firms to segregate client funds",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/binance-close-accounts-france-spain-italy-poland/"
+      "link": "https://cryptobriefing.com/brazil-senate-crypto-client-funds-bill/"
     },
     {
-      "headline": "Robinhood joins crypto firms seeking US national bank charters",
-      "take": "Robinhood joins crypto firms seeking US national bank charters",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "State Department cable says at least $1.2 billion in Nvidia chips were smuggled into China",
-      "take": "State Department cable says at least one point two billion dollars in Nvidia chips smuggled to China",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/state-department-nvidia-chips-smuggled-china/"
+      "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "take": "Nebraska sues Crypto.com and Underdog over sports betting prediction market contracts",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872"
     }
   ]
 }

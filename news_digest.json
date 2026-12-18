@@ -1,96 +1,108 @@
 {
-  "generated": "2026-12-18T05:32:52.225441+00:00",
-  "ts": 1797571972,
+  "generated": "2026-12-18T12:57:19.151403+00:00",
+  "ts": 1797598639,
   "market": [
     {
-      "headline": "Uncomfortable Conversations After a Record Rout in Crypto",
-      "take": "Crypto markets face discomfort after record losses amid uncertainty",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/uncomfortable-conversations-after-a-record-rout-in-crypto"
+      "headline": "Crypto market loses record $1.2T in Q4 2026",
+      "take": "Crypto market lost record $1.2 trillion in Q4 2026",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/crypto-market-loses-record-12t-in-q4-2026/"
     },
     {
-      "headline": "USDC Treasury mints 250 million USDC on Solana",
-      "take": "Circle mints 250 million USDC on Solana, expanding stablecoin liquidity",
+      "headline": "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop",
+      "take": "Bitcoin struggles near $45,000 as traders brace for decline",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop"
+    },
+    {
+      "headline": "Deutsche Bank lists three conditions Bitcoin needs for a 2027 recovery",
+      "take": "Deutsche Bank outlines three conditions Bitcoin needs for 2027 recovery",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/usdc-treasury-mints-250-million-solana-2/"
+      "link": "https://cryptobriefing.com/deutsche-bank-three-conditions-bitcoin-2027-recovery/"
+    },
+    {
+      "headline": "Swiss Bitcoin ETF investors are buying the dip, says BIT\u2019s Cynthia Wu",
+      "take": "Swiss Bitcoin ETF investors buying dips, says BIT executive",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/swiss-bitcoin-etf-investors-buy-dip/"
+    },
+    {
+      "headline": "OKX credits regulated derivatives for European volume surge",
+      "take": "OKX credits regulated derivatives for European volume surge",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/okx-regulated-derivatives-european-volume-surge/"
     }
   ],
   "business": [
     {
-      "headline": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-      "take": "Coinbase shifts strategy focus toward agentic finance and AI agents",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
-    },
-    {
-      "headline": "French retail giant Carrefour uses Circle\u2019s USDC for first cross-border financial transfer",
-      "take": "Carrefour uses Circle's USDC for first cross-border retail transfer",
+      "headline": "BNB Chain plans to bring Hong Kong Gold Exchange-backed gold onchain",
+      "take": "BNB Chain plans to bring Hong Kong Gold Exchange-backed gold onchain",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/french-retail-giant-cross-border-stablecoin-transfer/"
+      "link": "https://cryptobriefing.com/bnb-chain-hong-kong-gold-exchange-onchain-gold/"
     },
     {
-      "headline": "Sui opens Agent Payments public beta, letting AI agents pay in USDC under onchain limits",
-      "take": "Sui launches Agent Payments beta enabling AI agents to pay in USDC",
+      "headline": "Scroll plans to migrate SCR to Ethereum mainnet ahead of chain upgrade",
+      "take": "Scroll plans to migrate SCR token to Ethereum mainnet",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sui-agent-payments-public-beta-usdc/"
+      "link": "https://cryptobriefing.com/scroll-migrates-scr-ethereum-mainnet/"
     },
     {
-      "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "take": "Base forms quantum security group with Coinbase, Ledger, Uniswap",
+      "headline": "Sharon AI secures $400 million GPU-backed debt facility from Brookfield",
+      "take": "Sharon AI secures $400 million GPU-backed debt facility from Brookfield",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/sharon-ai-400-million-brookfield-gpu-facility/"
+    },
+    {
+      "headline": "Micron\u2019s planned $100 billion AI memory chip complex takes shape in upstate New York",
+      "take": "Micron's planned $100 billion AI memory chip complex takes shape in New York",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/micron-100-billion-ai-chip-megafab-new-york/"
+    },
+    {
+      "headline": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "take": "Aave weighs $53M treasury contribution to clear Kelp debt",
       "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Nodle introduces Mutual Contact Discovery to match contacts without uploading address books",
-      "take": "Nodle introduces privacy-preserving contact matching without address book uploads",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nodle-mutual-contact-discovery-private-connections/"
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
   "security": [
     {
-      "headline": "Bitcoin developers publish revised \u2018Waystone\u2019 quantum upgrade proposal following community pushback",
-      "take": "Bitcoin developers revise Waystone quantum-resistant upgrade after community feedback",
+      "headline": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "take": "FBI says TraderTraitor targeted crypto firms; North Korean thefts near $8B",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
     },
     {
-      "headline": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-      "take": "Ledger customer data exposed again through Bitcoin wallet vendor's review platform",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
-    },
-    {
-      "headline": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "take": "North Korean hackers record $8B haul as AI IPOs enter crypto ecosystem",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "The Ethereum Foundation reportedly discovers \u2018devastating attack\u2019 on elliptic curve cryptography",
-      "take": "Ethereum Foundation discovers potential devastating attack on elliptic curve cryptography",
+      "headline": "LiteLLM discloses critical proxy flaws that could enable admin takeover and API key theft",
+      "take": "LiteLLM discloses critical proxy flaws enabling admin takeover and key theft",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
+      "link": "https://cryptobriefing.com/litellm-critical-proxy-flaws-admin-takeover/"
+    },
+    {
+      "headline": "JPMorgan says quantum fears turn bitcoin traders \u2018extremely bearish\u2019, Justin Drake warns of a more serious cryptographic attack, and more",
+      "take": "Quantum fears turn Bitcoin traders extremely bearish; serious cryptographic attack warned",
+      "source": "theblock",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033"
     }
   ],
   "policy": [
     {
-      "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "take": "Block agrees to $964M penalty for Cash App anti-money laundering failures",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Jack Dorsey\u2019s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "take": "Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
     },
     {
-      "headline": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
-      "take": "Senate panel threatens to compel Nvidia board chair testimony on China AI chip exports",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+      "headline": "Japan\u2019s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "take": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092"
     },
     {
-      "headline": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
-      "take": "EU 22nd Russia sanctions package targets KuCoin and Kyrgyzstan crypto providers",
-      "source": "chainalysis",
-      "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
+      "headline": "Morocco delays Revolut authorization as banks prepare for competition",
+      "take": "Morocco delays Revolut authorization as banks prepare for competition",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/revolut-morocco-delay-competition/"
     }
   ]
 }

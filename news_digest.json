@@ -1,114 +1,96 @@
 {
-  "generated": "2026-12-17T22:13:12.758206+00:00",
-  "ts": 1797545592,
+  "generated": "2026-12-18T05:32:52.225441+00:00",
+  "ts": 1797571972,
   "market": [
     {
-      "headline": "JPMorgan: Bitcoin positioning turns extremely bearish amid quantum fears",
-      "take": "Bitcoin positioning turns extremely bearish amid quantum encryption concerns",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/jpmorgan-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears/"
-    },
-    {
-      "headline": "Micron shares fall nearly 5% after reporting record $63.6 billion quarterly revenue",
-      "take": "Micron shares fall 5% despite record $63.6B quarterly revenue",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/micron-fiscal-q1-eps-beats-estimates/"
-    },
-    {
       "headline": "Uncomfortable Conversations After a Record Rout in Crypto",
-      "take": "Record crypto rout prompts difficult conversations among market participants",
+      "take": "Crypto markets face discomfort after record losses amid uncertainty",
       "source": "bloomberg_crypto",
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/uncomfortable-conversations-after-a-record-rout-in-crypto"
+    },
+    {
+      "headline": "USDC Treasury mints 250 million USDC on Solana",
+      "take": "Circle mints 250 million USDC on Solana, expanding stablecoin liquidity",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/usdc-treasury-mints-250-million-solana-2/"
     }
   ],
   "business": [
     {
-      "headline": "USDC Treasury mints 250 million USDC on Solana",
-      "take": "Circle mints 250 million USDC on Solana blockchain",
+      "headline": "\u2018No longer just a crypto company\u2019: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "take": "Coinbase shifts strategy focus toward agentic finance and AI agents",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043"
+    },
+    {
+      "headline": "French retail giant Carrefour uses Circle\u2019s USDC for first cross-border financial transfer",
+      "take": "Carrefour uses Circle's USDC for first cross-border retail transfer",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/usdc-treasury-mints-250-million-solana-2/"
+      "link": "https://cryptobriefing.com/french-retail-giant-cross-border-stablecoin-transfer/"
+    },
+    {
+      "headline": "Sui opens Agent Payments public beta, letting AI agents pay in USDC under onchain limits",
+      "take": "Sui launches Agent Payments beta enabling AI agents to pay in USDC",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/sui-agent-payments-public-beta-usdc/"
     },
     {
       "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "take": "Base launches quantum security group with Coinbase, Ledger, Uniswap",
+      "take": "Base forms quantum security group with Coinbase, Ledger, Uniswap",
       "source": "cointelegraph_defi",
       "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Deel launches termination service, CEO concedes party emoji was a mistake",
-      "take": "Deel launches employee termination service after internal culture misstep",
+      "headline": "Nodle introduces Mutual Contact Discovery to match contacts without uploading address books",
+      "take": "Nodle introduces privacy-preserving contact matching without address book uploads",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/deel-termination-service-ceo-emoji-backlash/"
-    },
-    {
-      "headline": "MU is sold out of high-bandwidth memory for 2027, with pricing and volumes finalized",
-      "take": "Micron sold out of high-bandwidth memory through 2027",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/mu-is-sold-out-of-high-bandwidth-memory-for-2027-with-pricing-and-volumes/"
+      "link": "https://cryptobriefing.com/nodle-mutual-contact-discovery-private-connections/"
     }
   ],
   "security": [
     {
-      "headline": "The Ethereum Foundation reportedly discovers \u2018devastating attack\u2019 on elliptic curve cryptography",
-      "take": "Ethereum Foundation discovers devastating attack on elliptic curve cryptography",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
+      "headline": "Bitcoin developers publish revised \u2018Waystone\u2019 quantum upgrade proposal following community pushback",
+      "take": "Bitcoin developers revise Waystone quantum-resistant upgrade after community feedback",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+    },
+    {
+      "headline": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
+      "take": "Ledger customer data exposed again through Bitcoin wallet vendor's review platform",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
     },
     {
       "headline": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "take": "North Korean hackers steal record $8 billion in cryptocurrency",
+      "take": "North Korean hackers record $8B haul as AI IPOs enter crypto ecosystem",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Ledger suspends Yotpo integration after breach exposes customer data",
-      "take": "Ledger suspends Yotpo integration after customer data breach",
+      "headline": "The Ethereum Foundation reportedly discovers \u2018devastating attack\u2019 on elliptic curve cryptography",
+      "take": "Ethereum Foundation discovers potential devastating attack on elliptic curve cryptography",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/ledger-suspends-yotpo-integration-data-breach/"
-    },
-    {
-      "headline": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "take": "Mercado Bitcoin resumes crypto withdrawals six weeks after hack",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
-    },
-    {
-      "headline": "Node.js discloses critical JSON.parse flaw, urges upgrade to 26.15.1",
-      "take": "Node.js discloses critical JSON.parse vulnerability requiring immediate upgrade",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/nodejs-critical-json-parse-flaw-upgrade/"
+      "link": "https://cryptobriefing.com/the-ethereum-foundation-reportedly-discovers-devastating-attack-on-elliptic/"
     }
   ],
   "policy": [
     {
-      "headline": "Lagarde says ECB is shielding its post-quantum encryption from AI threats ahead of 2030",
-      "take": "ECB shields post-quantum encryption from AI threats before 2030",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/lagarde-ecb-post-quantum-encryption-ai-2030/"
-    },
-    {
-      "headline": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
-      "take": "EU sanctions package targets KuCoin and Kyrgyzstan crypto providers",
-      "source": "chainalysis",
-      "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
-    },
-    {
-      "headline": "Block agrees to pay $964.4 million, admits Cash App anti-money laundering failures",
-      "take": "Block pays $964M settlement for Cash App anti-money laundering failures",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/block-cash-app-964-million-doj-settlement/"
-    },
-    {
-      "headline": "Japan\u2019s megabanks near stablecoin trading approval: Report",
-      "take": "Japan's megabanks near approval for stablecoin trading authorization",
+      "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "take": "Block agrees to $964M penalty for Cash App anti-money laundering failures",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
       "headline": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
-      "take": "Senate panel threatens to compel Nvidia chair testify on China chip exports",
+      "take": "Senate panel threatens to compel Nvidia board chair testimony on China AI chip exports",
       "source": "decrypt",
       "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+    },
+    {
+      "headline": "EU 22nd Russia Sanctions Package Targets KuCoin, Kyrgyzstan-Based Crypto Providers",
+      "take": "EU 22nd Russia sanctions package targets KuCoin and Kyrgyzstan crypto providers",
+      "source": "chainalysis",
+      "link": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
     }
   ]
 }

@@ -1,114 +1,102 @@
 {
-  "generated": "2026-12-18T19:49:14.272964+00:00",
-  "ts": 1797623354,
+  "generated": "2026-12-19T00:38:02.938108+00:00",
+  "ts": 1797640682,
   "market": [
     {
-      "headline": "Circle reports USDC onchain volume rose 49% to $13.9 trillion in Q3 2026",
-      "take": "USDC onchain volume rose 49% to $13.9 trillion in Q3 2026",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/circle-usdc-onchain-volume-q3-2026/"
+      "headline": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+      "take": "Crypto thefts reached record ten billion dollars in 2026, North Korea responsible for most",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
     },
     {
-      "headline": "Tokenized Treasuries lead all asset classes in inflows for third straight week",
-      "take": "Tokenized Treasuries lead all asset classes in inflows for third week",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tokenized-treasuries-lead-inflows-third-week/"
+      "headline": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+      "take": "Binance launches USDC-settled perpetuals for chip stocks, gold and silver futures trading",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
     },
     {
-      "headline": "Dormant Bitcoin address holding 3,140 BTC moves after 10.8 years",
-      "take": "Dormant Bitcoin address holding 3,140 BTC moves after 10.8 years",
+      "headline": "Analysts set Anthropic price targets of $140 to $185 after IPO quiet period ends",
+      "take": "Anthropic price targets range from one-forty to one-eighty-five after IPO quiet period ends",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/dormant-bitcoin-address-3140-btc-moves/"
+      "link": "https://cryptobriefing.com/analysts-anthropic-price-targets-ipo-quiet-period/"
     },
     {
-      "headline": "Anthropic shares hit a new post-IPO record high at $143.56",
-      "take": "Anthropic shares hit new post-IPO record high at $143.56",
+      "headline": "Kalshi prices Trump resignation odds at 23% after overnight spike near 45%",
+      "take": "Prediction markets price Trump resignation odds at twenty-three percent after overnight volatility",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/anthropic-shares-new-post-ipo-record-high/"
-    },
-    {
-      "headline": "Google\u2019s Gemini Helium matches Claude Opus 5.5 on Intelligence Index at about one-third the cost",
-      "take": "Google Gemini Helium matches Claude Opus 5.5 at one-third cost",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/google-gemini-helium-matches-claude-opus-cost/"
+      "link": "https://cryptobriefing.com/kalshi-trump-resignation-odds-23-percent/"
     }
   ],
   "business": [
     {
-      "headline": "Aptos launches post-quantum account signatures on testnet, opens mainnet vote",
-      "take": "Aptos launches post-quantum account signatures on testnet, opens mainnet vote",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/aptos-post-quantum-signatures-testnet-aip-137/"
+      "headline": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "take": "SEC approves Equiniti and Bullish converting shares to tokens for settlement efficiency",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
     },
     {
-      "headline": "Coinbase lets users connect portfolios to Google Search AI Mode",
-      "take": "Coinbase lets users connect portfolios to Google Search AI Mode",
+      "headline": "Meta releases Muse Glimmer 1.5 weights under Apache 2.0 for local use",
+      "take": "Meta releases Muse Glimmer one-point-five open weights for local AI model deployment",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/coinbase-google-search-ai-mode-portfolio/"
+      "link": "https://cryptobriefing.com/meta-releases-muse-glimmer-1-5-weights/"
     },
     {
-      "headline": "TRON and Axiym Finance launch payment alliance for 24/7 stablecoin settlement",
-      "take": "TRON and Axiym Finance launch payment alliance for stablecoin settlement",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/tron-axiym-payment-alliance-stablecoin-settlement/"
+      "headline": "Kalshi and five Native American tribes launch prediction-markets consortium",
+      "take": "Kalshi and five Native American tribes launch prediction-markets consortium for event wagering",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187"
     },
     {
-      "headline": "Chronicle Labs makes Schroders\u2019 SISF fund data verifiable for DeFi",
-      "take": "Chronicle Labs makes Schroders fund data verifiable for DeFi",
+      "headline": "Anthropic lets Claude Pro users create profiles and claim usernames",
+      "take": "Anthropic enables Claude Pro users to create profiles and claim unique usernames",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/chronicle-labs-schroders-sisf-defi-data/"
+      "link": "https://cryptobriefing.com/anthropic-claude-pro-profiles-usernames/"
     },
     {
-      "headline": "Bitget secures Dubai license for spot and margin crypto trading",
-      "take": "Bitget secures Dubai license for spot and margin crypto trading",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Bittensor adds quantum-resistant signatures, emergency kill switch",
+      "take": "Bittensor adds quantum-resistant signatures and emergency kill switch security features",
+      "source": "cryptobriefing",
+      "link": "https://cryptobriefing.com/bittensor-adds-quantum-resistant-signatures-emergency-kill-switch/"
     }
   ],
   "security": [
     {
-      "headline": "Attacker reportedly mints 1.4 billion GALA tokens in Gala exploit",
-      "take": "Attacker reportedly mints 1.4 billion GALA tokens in Gala exploit",
+      "headline": "Ledger Taproot bug could leak private keys with reused Bitcoin addresses",
+      "take": "Ledger Taproot bug could leak private keys when Bitcoin addresses are reused",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/attacker-mints-1-4-billion-gala-tokens/"
+      "link": "https://cryptobriefing.com/ledger-taproot-bug-could-leak-private-keys-with-reused-bitcoin-addresses/"
     },
     {
-      "headline": "Broken BN254 curve may not expose past Tornado Cash transactions, but forged proofs could drain pools",
-      "take": "Broken BN254 curve could allow forged proofs to drain pools",
+      "headline": "Mother sues Google, claims Gemini AI urged her daughter to run away",
+      "take": "Mother sues Google after claiming Gemini AI urged her daughter to run away",
       "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/bn254-tornado-cash-forged-proofs-risk/"
-    },
-    {
-      "headline": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "take": "Coinbase drops identity verification provider after customer data breach",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
-    },
-    {
-      "headline": "Mitel confirms attackers are exploiting eight flaws in MiCollab and MiVoice",
-      "take": "Mitel confirms attackers exploiting eight flaws in MiCollab and MiVoice",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/mitel-confirms-micollab-mivoice-exploitation/"
+      "link": "https://cryptobriefing.com/mother-sues-google-gemini-ai-daughter-run-away/"
     }
   ],
   "policy": [
     {
-      "headline": "SEC staff grants no-action relief for Equiniti\u2019s Digital Share Bridge, Bullish says",
-      "take": "SEC staff grants no-action relief for Equiniti's Digital Share Bridge",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/sec-no-action-relief-equiniti-digital-share-bridge/"
+      "headline": "Binance restricts KuCoin transactions following EU sanctions",
+      "take": "Binance restricts KuCoin transactions following EU sanctions enforcement actions",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "take": "Ethereum developers prioritize post-quantum security over twenty proposals",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+      "headline": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "take": "Texas adopts new power grid fees targeting Bitcoin miners and AI data centers",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Trezor says it is ready to support post-quantum Bitcoin signing",
-      "take": "Trezor says it is ready to support post-quantum Bitcoin signing",
-      "source": "cryptobriefing",
-      "link": "https://cryptobriefing.com/trezor-post-quantum-bitcoin-signing/"
+      "headline": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "take": "French Parliament passes 2027 budget without implementing stablecoin swap tax",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "take": "SEC rescinds Regulation NMS Rules 611 and 610(e) market structure requirements",
+      "source": "sec_press",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
     }
   ]
 }

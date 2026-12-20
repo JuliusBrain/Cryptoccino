@@ -1,21 +1,27 @@
 {
-  "generated": "2026-12-19T21:27:06.346083+00:00",
-  "ts": 1797715626,
+  "generated": "2026-12-20T05:14:30.408853+00:00",
+  "ts": 1797743670,
   "market": [],
   "business": [
     {
-      "headline": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "take": "Base and Arbitrum preparing quantum-resistant wallet protections within three years",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
+      "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "take": "Canton Network deploys post-quantum cryptography after accelerated development timeline",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
     }
   ],
   "security": [
     {
       "headline": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "take": "Gala Games exploit steals $4.5 million; vulnerability linked to Fusionist attack",
+      "take": "Gala Games loses $4.5 million; attack resembles recent Fusionist exploit pattern",
       "source": "theblock",
       "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    },
+    {
+      "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "take": "Audited DeFi protocols Panoptic and EVAA suffer $1.5 million combined exploit losses",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
     }
   ],
   "policy": []

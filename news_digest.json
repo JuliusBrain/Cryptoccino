@@ -1,28 +1,42 @@
 {
-  "generated": "2026-12-20T05:14:30.408853+00:00",
-  "ts": 1797743670,
-  "market": [],
+  "generated": "2026-12-20T19:22:58.340706+00:00",
+  "ts": 1797794578,
+  "market": [
+    {
+      "headline": "Here\u2019s what happened in crypto today",
+      "take": "Daily crypto market movements and price updates",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    }
+  ],
   "business": [
     {
-      "headline": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-      "take": "Canton Network deploys post-quantum cryptography after accelerated development timeline",
+      "headline": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019",
+      "take": "Bitcoin developers debate Hashstone quantum upgrade amid systemic risk concerns",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
     }
   ],
   "security": [
     {
-      "headline": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "take": "Gala Games loses $4.5 million; attack resembles recent Fusionist exploit pattern",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+      "headline": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "take": "North Korea rapidly drains exchanges; cashing out stolen funds takes months",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
     },
     {
-      "headline": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "take": "Audited DeFi protocols Panoptic and EVAA suffer $1.5 million combined exploit losses",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+      "headline": "How the fight against financial crime is helping criminals",
+      "take": "Financial crime enforcement tools inadvertently aiding criminal actors",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ],
-  "policy": []
+  "policy": [
+    {
+      "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "take": "Senate confirms SEC and CFTC commissioners; crypto oversight tightens",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+    }
+  ]
 }

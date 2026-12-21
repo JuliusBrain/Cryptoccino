@@ -1,42 +1,41 @@
 {
-  "generated": "2026-12-21T00:28:42.120229+00:00",
-  "ts": 1797812922,
+  "generated": "2026-12-21T10:48:00.077411+00:00",
+  "ts": 1797850080,
   "market": [
     {
-      "headline": "ONDO drops 14% as late founder\u2019s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-      "take": "ONDO token drops 14% amid Delaware court ruling over founder control",
+      "headline": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "take": "Long-dormant Ethereum whale moved $152 million ETH after six-year silence",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
     }
   ],
   "business": [
     {
-      "headline": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019",
-      "take": "Bitcoin developers debate Hashstone quantum upgrade, systemic risk concerns raised",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236"
-    }
-  ],
-  "security": [
-    {
-      "headline": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-      "take": "Attacker exploits doge.gay bridge to mint septillion fake DOGE, steals $5M",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+      "headline": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "take": "Coinbase CEO dismisses most crypto tokens as noise and speculation",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation"
     },
     {
-      "headline": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "take": "North Korea drains crypto exchanges quickly but struggles to cash out stolen funds",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
+      "headline": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "take": "Bitget obtained MiCA license in Austria, plans European market expansion",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "South Korea\u2019s Kakao Pay partners with Coinbase on won stablecoin push",
+      "take": "South Korea's Kakao Pay partners with Coinbase on won stablecoin",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
     }
   ],
+  "security": [],
   "policy": [
     {
-      "headline": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-      "take": "Senate confirms SEC and CFTC commissioners as crypto oversight intensifies",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+      "headline": "US Senate confirms four new SEC, CFTC commissioners",
+      "take": "US Senate confirms four new commissioners for SEC and CFTC",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

@@ -1,47 +1,78 @@
 {
-  "generated": "2026-12-22T10:25:23.858463+00:00",
-  "ts": 1797935123,
+  "generated": "2026-12-22T19:26:03.241046+00:00",
+  "ts": 1797967563,
   "market": [
     {
-      "headline": "Bitcoin Nears Its Worst Quarter Since 2022 Crypto Collapse",
-      "take": "Bitcoin heads toward worst quarter performance since 2022 collapse",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-heads-for-worst-quarter-since-the-2022-crypto-winter"
-    },
-    {
       "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "take": "Bitcoin rebounds above $45K while Asian stocks decline on US chip policy",
+      "take": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Strategy\u2019s Saylor warns against rushing Bitcoin\u2019s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "take": "MicroStrategy CEO cautions against hasty Bitcoin quantum computing upgrades",
-      "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446"
+      "headline": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "take": "Leverage remains in market as Bitcoin holds near $45K",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
+    },
+    {
+      "headline": "Bitcoin Nears Its Worst Quarter Since 2022 Crypto Collapse",
+      "take": "Bitcoin nearing worst quarter since 2022 crypto collapse",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-heads-for-worst-quarter-since-the-2022-crypto-winter"
     }
   ],
   "business": [
     {
-      "headline": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-      "take": "BitGo stock jumps after court orders Galaxy Digital to pay $100 million",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+      "headline": "Hyperliquid Rival Teams Up With Circle in $300 Million Deal",
+      "take": "Circle backs Variational with $300 million in infrastructure deal",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/hyperliquid-rival-teams-up-with-circle-in-300-million-deal"
+    },
+    {
+      "headline": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "take": "Galaxy Digital ordered to pay BitGo $100M over scrapped merger",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
+    },
+    {
+      "headline": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "take": "VanEck joins race for stablecoin reserves ahead of GENIUS Act",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ],
   "security": [
     {
       "headline": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "take": "DOJ seizes 48 domains operating crypto Ponzi scheme targeting investors",
+      "take": "DOJ seizes 48 domains behind PO Wealth Sharing crypto Ponzi scheme",
       "source": "decrypt",
       "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
     },
     {
-      "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "take": "ShinyHunters members indicted with allegations including murder-for-hire charges",
-      "source": "krebsonsecurity",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      "headline": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "take": "Swedish prosecutors target VPN-friendly crypto casino Rainbet",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
     }
   ],
-  "policy": []
+  "policy": [
+    {
+      "headline": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
+      "take": "CFTC sues California over Kalshi crackdown, warns of liquidity crisis",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+    },
+    {
+      "headline": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "take": "Russia passes bill imposing up to five years prison for illegal mining",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "CFTC Obtains Civil Monetary Penalty and Trading Ban Against Former Head of Rates for Interest Rate Swap Violations",
+      "take": "CFTC penalizes former rates head for interest rate swap violations",
+      "source": "cftc_enforcement",
+      "link": "https://www.cftc.gov/PressRoom/PressReleases/9340-26"
+    }
+  ]
 }

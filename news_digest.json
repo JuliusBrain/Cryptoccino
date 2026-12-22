@@ -1,66 +1,47 @@
 {
-  "generated": "2026-12-22T02:43:10.789225+00:00",
-  "ts": 1797907390,
+  "generated": "2026-12-22T10:25:23.858463+00:00",
+  "ts": 1797935123,
   "market": [
     {
-      "headline": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "take": "Strategy and Strive accumulate bitcoin, now holding 855,000 BTC combined",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+      "headline": "Bitcoin Nears Its Worst Quarter Since 2022 Crypto Collapse",
+      "take": "Bitcoin heads toward worst quarter performance since 2022 collapse",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-heads-for-worst-quarter-since-the-2022-crypto-winter"
     },
     {
-      "headline": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "take": "Bitcoin declines toward $45K amid geopolitical tensions in Middle East",
+      "headline": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "take": "Bitcoin rebounds above $45K while Asian stocks decline on US chip policy",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "take": "Bitmine controls 5% of Ether supply despite substantial unrealized losses",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "headline": "Strategy\u2019s Saylor warns against rushing Bitcoin\u2019s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "take": "MicroStrategy CEO cautions against hasty Bitcoin quantum computing upgrades",
+      "source": "theblock",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446"
     }
   ],
   "business": [
     {
-      "headline": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-      "take": "Arch Network acquires quant trading firm Velox for $35 million",
+      "headline": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+      "take": "BitGo stock jumps after court orders Galaxy Digital to pay $100 million",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339"
+      "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
     }
   ],
   "security": [
     {
-      "headline": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
-      "take": "Hong Kong regulator demands tighter broker security or faces withdrawal halts",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325"
+      "headline": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "take": "DOJ seizes 48 domains operating crypto Ponzi scheme targeting investors",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
     },
     {
       "headline": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "take": "ShinyHunters members indicted; alleged murder-for-hire charges emerge in case",
+      "take": "ShinyHunters members indicted with allegations including murder-for-hire charges",
       "source": "krebsonsecurity",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
     }
   ],
-  "policy": [
-    {
-      "headline": "House passes bill banning prediction market bets on war and death, sending it to Trump\u2019s desk",
-      "take": "Congress passes bill banning prediction market bets on war and death",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425"
-    },
-    {
-      "headline": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "take": "SEC charges Broad Street Capital and SRN Advisors in $68M fraud scheme",
-      "source": "sec_press",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
-    },
-    {
-      "headline": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-      "take": "DOJ shuts down 48 websites tied to alleged crypto Ponzi-style scheme",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459"
-    }
-  ]
+  "policy": []
 }

@@ -1,66 +1,41 @@
 {
-  "generated": "2026-12-23T01:27:57.942460+00:00",
-  "ts": 1797989277,
+  "generated": "2026-12-23T10:20:45.064142+00:00",
+  "ts": 1798021245,
   "market": [
     {
-      "headline": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-      "take": "Zcash surges 25% after Anthropic publishes post-quantum cryptography research",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
-    },
-    {
-      "headline": "Bitcoin Bears See More Pain Even After a 65% Plunge From Peak",
-      "take": "Bitcoin bears anticipate further losses despite 65% decline from recent peaks",
+      "headline": "Battered Bitcoin Braces for $9 Billion Christmas Options Expiry",
+      "take": "Bitcoin faces nine billion dollars in options expiry around Christmas",
       "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-bears-see-more-pain-even-after-a-65-plunge-from-peak"
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry"
     },
     {
-      "headline": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "take": "Leverage remains in market as bitcoin holds near forty-five thousand dollars",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
+      "headline": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "take": "Zcash and bitcoin rise following Anthropic cryptography research publication",
+      "source": "theblock",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
     }
   ],
   "business": [
     {
-      "headline": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "take": "VanEck enters stablecoin reserves competition before GENIUS Act implementation",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Gemini expands prediction market business as crypto trading slows",
-      "take": "Gemini expands prediction market operations as crypto trading volume slows",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Circle backs Variational with $300 million as Omni moves to Arc",
-      "take": "Circle invests three hundred million in Variational; Omni transitions to Arc",
+      "headline": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "take": "Circle invests three hundred million dollars in Variational",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
     }
   ],
-  "security": [
-    {
-      "headline": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "take": "Swedish prosecutors investigate VPN-friendly crypto casino Rainbet operations",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
-    }
-  ],
+  "security": [],
   "policy": [
     {
-      "headline": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
-      "take": "CFTC sues California over prediction market crackdown, warns liquidity risk",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+      "headline": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "take": "China targets cryptocurrency mining rig production in latest regulatory action",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "CFTC Obtains Civil Monetary Penalty and Trading Ban Against Former Head of Rates for Interest Rate Swap Violations",
-      "take": "CFTC penalizes former rates head for interest rate swap violations",
-      "source": "cftc_enforcement",
-      "link": "https://www.cftc.gov/PressRoom/PressReleases/9340-26"
+      "headline": "\u2018No-fail mission\u2019: US lawmakers press financial and crypto firms on quantum readiness",
+      "take": "US lawmakers push financial and crypto firms on quantum computing readiness",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632"
     }
   ]
 }

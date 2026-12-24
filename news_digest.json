@@ -1,22 +1,60 @@
 {
-  "generated": "2026-12-24T10:35:48.769575+00:00",
-  "ts": 1798108548,
-  "market": [],
+  "generated": "2026-12-24T18:53:31.952126+00:00",
+  "ts": 1798138411,
+  "market": [
+    {
+      "headline": "Bitcoin Approaches $50,000 as \u2018Quantum Problem\u2019 Concern Eases",
+      "take": "Bitcoin approaches fifty thousand as quantum concerns ease",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease"
+    },
+    {
+      "headline": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "take": "XRP and SOL lead altcoin ETF inflows; ZEC and HYPE emerge",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+    },
+    {
+      "headline": "One Token Is a Third of Tokenized Commodities",
+      "take": "Single token dominates one-third of tokenized commodities market",
+      "source": "theblock",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598"
+    }
+  ],
   "business": [
     {
       "headline": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "take": "Ondo Finance partners with Mizuho to tokenize Japanese ETFs",
+      "take": "Ondo Finance and Mizuho explore tokenization of Japanese ETFs",
       "source": "theblock",
       "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+    },
+    {
+      "headline": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "take": "Solana network delivers faster speeds despite challenging market conditions",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
     }
   ],
   "security": [
     {
-      "headline": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "take": "Evernode shutting down after hack, warns users against buying EVR",
+      "headline": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "take": "Butter Network exploit losses exceed three million; users urged to revoke approvals",
       "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
-  "policy": []
+  "policy": [
+    {
+      "headline": "US Treasury finalizes rules for state oversight of stablecoins",
+      "take": "US Treasury finalizes rules for state stablecoin oversight",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
+      "headline": "Asia\u2019s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "take": "Asia crypto regulation matures with stablecoins as central focus",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121"
+    }
+  ]
 }

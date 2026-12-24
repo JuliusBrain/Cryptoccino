@@ -1,78 +1,22 @@
 {
-  "generated": "2026-12-24T01:31:40.523249+00:00",
-  "ts": 1798075900,
-  "market": [
-    {
-      "headline": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "take": "Bitcoin investors spooked by war and cryptography threats in 2026",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
-    },
-    {
-      "headline": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "take": "Ethereum navigates quantum and AI risks while evolving protocol design",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"
-    },
-    {
-      "headline": "Bitcoin\u2019s Attention Vacuum",
-      "take": "Bitcoin faces attention vacuum amid competing crypto narratives",
-      "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563"
-    }
-  ],
+  "generated": "2026-12-24T10:35:48.769575+00:00",
+  "ts": 1798108548,
+  "market": [],
   "business": [
     {
-      "headline": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "take": "Evernode shutting down after hack, relaunching with warnings against EVR purchases",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Ethereum Foundation tests whether AI can handle the network\u2019s future upgrades",
-      "take": "Ethereum Foundation testing AI capabilities for network upgrade handling",
+      "headline": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "take": "Ondo Finance partners with Mizuho to tokenize Japanese ETFs",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
-    },
-    {
-      "headline": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "take": "Tokenized stock swaps enable direct wallet-based equity trading mechanisms",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works"
+      "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
     }
   ],
   "security": [
     {
       "headline": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "take": "Evernode hack prompts immediate shutdown and relaunch of platform",
+      "take": "Evernode shutting down after hack, warns users against buying EVR",
       "source": "cointelegraph_defi",
       "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
-  "policy": [
-    {
-      "headline": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-      "take": "SEC and CFTC reshape crypto and prediction market rules amid political pressure",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028"
-    },
-    {
-      "headline": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
-      "take": "Ukraine legalizes cryptocurrency trading with profit taxation framework",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "take": "OCC considers loosening stablecoin regulations before GENIUS Act implementation",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-      "take": "Crypto inflows to sanctioned entities dropped 32% to sixty billion in 2026",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655"
-    }
-  ]
+  "policy": []
 }

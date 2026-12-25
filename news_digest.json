@@ -1,22 +1,35 @@
 {
-  "generated": "2026-12-25T10:44:38.048248+00:00",
-  "ts": 1798195478,
-  "market": [],
-  "business": [
+  "generated": "2026-12-25T18:47:37.086161+00:00",
+  "ts": 1798224457,
+  "market": [
     {
-      "headline": "Asia\u2019s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-      "take": "Singapore and Hong Kong accelerate tokenization initiatives across Asia",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761"
+      "headline": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+      "take": "Dogecoin gained institutional interest while facing mainstream skepticism",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp"
+    },
+    {
+      "headline": "The 10 Most-Hyped Crypto Projects of 2026",
+      "take": "Ten crypto projects generated significant hype during 2026",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
     }
   ],
-  "security": [],
-  "policy": [
+  "business": [
     {
-      "headline": "Here\u2019s what happened in crypto today",
-      "take": "Daily crypto regulatory developments and policy updates",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "take": "Crypto DATs faced reckoning year with shifting business models",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765"
     }
-  ]
+  ],
+  "security": [
+    {
+      "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "take": "AI systems demonstrated autonomous hacking capabilities in 2026",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+    }
+  ],
+  "policy": []
 }

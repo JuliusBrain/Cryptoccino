@@ -1,27 +1,46 @@
 {
-  "generated": "2026-12-26T17:43:28.178834+00:00",
-  "ts": 1798307008,
+  "generated": "2026-12-26T21:59:12.035214+00:00",
+  "ts": 1798322352,
   "market": [
     {
       "headline": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-      "take": "XRP price declines below one dollar amid Ripple transformation",
+      "take": "XRP fell below $1 as Ripple pursues banking operations",
       "source": "decrypt",
       "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
     }
   ],
   "business": [
     {
-      "headline": "Every AI Tool You Need in 2027",
-      "take": "AI tools expand across crypto and broader technology landscape",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
+      "headline": "UAE \u2018spy sheikh\u2019 gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "take": "UAE investor divests 49% stake in Trump-backed World Liberty Financial",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863"
     }
   ],
-  "security": [],
+  "security": [
+    {
+      "headline": "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+      "take": "North Korean hackers compromised Binance executives before $6.3B theft",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+    },
+    {
+      "headline": "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data",
+      "take": "Coinbase Christmas Day hack caused $86 million loss on-chain",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    }
+  ],
   "policy": [
     {
+      "headline": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+      "take": "US crypto regulation review highlights key stakes entering 2027",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+    },
+    {
       "headline": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-      "take": "EU's MiCA regulatory framework encounters implementation challenges",
+      "take": "EU MiCA crypto register encounters implementation issues two years in",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }

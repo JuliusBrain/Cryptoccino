@@ -1,41 +1,29 @@
 {
-  "generated": "2026-12-26T01:17:16.722878+00:00",
-  "ts": 1798247836,
+  "generated": "2026-12-26T17:43:28.178834+00:00",
+  "ts": 1798307008,
   "market": [
     {
-      "headline": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "take": "Bitcoin declined sharply; major exchange suffered $6.3 billion hack this year",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
-    },
-    {
-      "headline": "Crypto DATs in 2026: A year of reckoning and changing business models",
-      "take": "Crypto DATs faced reckoning in 2026 as business models shifted",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765"
+      "headline": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "take": "XRP price declines below one dollar amid Ripple transformation",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
     }
   ],
   "business": [
     {
-      "headline": "The 10 Most-Hyped Crypto Projects of 2026",
-      "take": "Several crypto projects generated significant market attention during 2026",
+      "headline": "Every AI Tool You Need in 2027",
+      "take": "AI tools expand across crypto and broader technology landscape",
       "source": "decrypt",
-      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
     }
   ],
-  "security": [
+  "security": [],
+  "policy": [
     {
-      "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "take": "Lido operator Launchnodes exiting after security breach affected validators",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "take": "AI systems demonstrated autonomous hacking capabilities in 2026 security landscape",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+      "headline": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+      "take": "EU's MiCA regulatory framework encounters implementation challenges",
+      "source": "cointelegraph_regulation",
+      "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
-  ],
-  "policy": []
+  ]
 }

@@ -1,13 +1,39 @@
 {
-  "generated": "2026-12-27T13:32:31.123908+00:00",
-  "ts": 1798378351,
-  "market": [],
-  "business": [],
+  "generated": "2026-12-27T19:51:22.476997+00:00",
+  "ts": 1798401082,
+  "market": [
+    {
+      "headline": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash\u2019s fund takes the crown",
+      "take": "Bitcoin ETFs recover $282M on Christmas Eve; Zcash fund leads",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    },
+    {
+      "headline": "The $10B question: Where is crypto safe after 2026?",
+      "take": "Crypto custody and safety concerns mount after 2026 developments",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+    }
+  ],
+  "business": [
+    {
+      "headline": "The Year in Gaming 2026: AI Changes the Game",
+      "take": "AI integration reshapes gaming sector in 2026",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game"
+    }
+  ],
   "security": [],
   "policy": [
     {
+      "headline": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "take": "Prediction markets spark insider trading concerns among regulators",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers"
+    },
+    {
       "headline": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
-      "take": "Bitcoin government adoption in 2026 involved significant fiscal costs",
+      "take": "Government Bitcoin adoption in 2026 came with significant costs",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }

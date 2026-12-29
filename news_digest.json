@@ -1,64 +1,94 @@
 {
-  "generated": "2026-12-29T17:22:05.104051+00:00",
-  "ts": 1798564925,
+  "generated": "2026-12-29T23:45:09.159820+00:00",
+  "ts": 1798587909,
   "market": [
     {
-      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "take": "Ethereum buying streak ends after 76 weeks; Bitmine shifts to buybacks",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends"
+      "headline": "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin",
+      "take": "Satoshi Nakamoto reemergence poses potential risk to Bitcoin's stability",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/satoshi-reemergence-risk-hangs-over-beleaguered-bitcoin"
     },
     {
-      "headline": "Crypto\u2019s biggest market winners and losers of 2026",
-      "take": "Crypto market sees winners and losers across 2026 trading",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "take": "Ethereum buying streak ends after 76 weeks amid market shifts",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends"
     }
   ],
   "business": [
     {
+      "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "take": "Solana lender Save shutting down following security exploit discovery",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+    },
+    {
       "headline": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "take": "Initia shuts blockchain after $6.8M in exploits, migrates to Ethereum",
+      "take": "Initia blockchain sunsets after $6.8M in exploits, migrates to Ethereum",
       "source": "theblock",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
     },
     {
-      "headline": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "take": "Artemis ceases crypto operations following Token Terminal acquisition",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964"
-    },
-    {
-      "headline": "Lido plans January governance vote for post-quantum staking transition",
-      "take": "Lido schedules January governance vote for post-quantum staking upgrade",
+      "headline": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "take": "BitMart liquidators dispute founder over unauthorized crypto transfers",
       "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
   "security": [
     {
+      "headline": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "take": "Coinbase hacker stole $87M after preparing for 19 months",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+    },
+    {
       "headline": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "take": "North Korea's Lazarus Group and TraderTraitor hacking operations detailed",
+      "take": "North Korean Lazarus Group and TraderTraitor conduct major hacking operations",
       "source": "decrypt",
       "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups"
+    },
+    {
+      "headline": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
+      "take": "FBI investigates theft of Google's most powerful AI model code",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+    },
+    {
+      "headline": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "take": "Anthropic's Claude Desktop had spyware reaching user smartphones",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too"
     }
   ],
   "policy": [
     {
-      "headline": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "take": "Russia requires crypto exchanges to withhold investor taxes via new law",
+      "headline": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "take": "Judge rules CFTC overstepped authority approving stock perpetual futures",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
+    },
+    {
+      "headline": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "take": "Argentina rules out crypto payments for citizenship during recession",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
       "headline": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
-      "take": "South Korea's FTC backs plan allowing crypto exchanges to hire market makers",
+      "take": "South Korea's FTC approves plan for crypto exchanges to hire market makers",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     },
     {
+      "headline": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "take": "Major Bitcoin mining nation now mines exclusively for state control",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
+    },
+    {
       "headline": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "take": "Crypto Clarity Act stalls as Washington prepares for policy shifts",
+      "take": "Clarity Act stalls as Washington crypto policy landscape faces uncertainty",
       "source": "decrypt",
       "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change"
     }

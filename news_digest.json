@@ -1,60 +1,42 @@
 {
-  "generated": "2026-12-28T22:37:44.270018+00:00",
-  "ts": 1798497464,
+  "generated": "2026-12-29T07:19:42.512691+00:00",
+  "ts": 1798528782,
   "market": [
     {
-      "headline": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "take": "Mt. Gox moves $1.66B in Bitcoin, nearly emptying defunct exchange wallet",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
-    },
-    {
-      "headline": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "take": "Stablecoin supply shrinks as Wall Street participation grows through 2026",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks"
+      "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "take": "Aave seeks to accelerate unwinding of $477M leveraged ETH position",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
   "business": [
     {
       "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "take": "Aave approves $63M settlement for Kelp exploit debt on Ethereum",
+      "take": "Aave allocates $63M to settle Kelp exploit debt on Ethereum",
       "source": "cointelegraph_defi",
       "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-      "take": "Vietnam grants SCEX first regulated crypto exchange license",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
     }
   ],
   "security": [
     {
-      "headline": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-      "take": "Claude Desktop users find spyware; Anthropic confirms it was test code",
+      "headline": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "take": "Google restricts Gemini from assisting users in breaking encryption",
       "source": "decrypt",
-      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
     }
   ],
   "policy": [
+    {
+      "headline": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "take": "Russia imposes up to five years prison for illegal crypto mining",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+    },
     {
       "headline": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
       "take": "China advances sweeping AI law with new safety and liability rules",
       "source": "decrypt",
       "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules"
-    },
-    {
-      "headline": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "take": "South Korea plans quantum-risk checks for crypto listings mid-2027",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "take": "UK clarifies transfer tax rules applying to tokenized funds at 0.5%",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-29T23:45:09.159820+00:00",
-  "ts": 1798587909,
+  "generated": "2026-12-30T06:44:49.851575+00:00",
+  "ts": 1798613089,
   "market": [
     {
       "headline": "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin",
-      "take": "Satoshi Nakamoto reemergence poses potential risk to Bitcoin's stability",
+      "take": "Bitcoin faces uncertainty from potential Satoshi Nakamoto wallet activity",
       "source": "bloomberg_crypto",
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/satoshi-reemergence-risk-hangs-over-beleaguered-bitcoin"
     },
     {
-      "headline": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-      "take": "Ethereum buying streak ends after 76 weeks amid market shifts",
+      "headline": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "take": "Major Bitcoin mining nation shifts operations to state-controlled production",
       "source": "decrypt",
-      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends"
+      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
     }
   ],
   "business": [
     {
       "headline": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "take": "Solana lender Save shutting down following security exploit discovery",
+      "take": "Solana lender Save shutting down after exploit, blames AI security gaps",
       "source": "cointelegraph_defi",
       "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     },
     {
-      "headline": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "take": "Initia blockchain sunsets after $6.8M in exploits, migrates to Ethereum",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+      "headline": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "take": "Coinbase hacker prepared attack over 19 months, stole $87 million",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
     },
     {
       "headline": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "take": "BitMart liquidators dispute founder over unauthorized crypto transfers",
+      "take": "BitMart liquidators and founder dispute unauthorized cryptocurrency transfers",
       "source": "cointelegraph_defi",
       "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
@@ -38,59 +38,35 @@
   "security": [
     {
       "headline": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "take": "Coinbase hacker stole $87M after preparing for 19 months",
+      "take": "Coinbase hacker prepared attack over 19 months, stole $87 million",
       "source": "decrypt",
       "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
     },
     {
-      "headline": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-      "take": "North Korean Lazarus Group and TraderTraitor conduct major hacking operations",
-      "source": "decrypt",
-      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups"
-    },
-    {
       "headline": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
-      "take": "FBI investigates theft of Google's most powerful AI model code",
+      "take": "FBI investigating breach that compromised Google's most powerful AI model code",
       "source": "decrypt",
       "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
-    },
-    {
-      "headline": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-      "take": "Anthropic's Claude Desktop had spyware reaching user smartphones",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too"
     }
   ],
   "policy": [
     {
       "headline": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-      "take": "Judge rules CFTC overstepped authority approving stock perpetual futures",
+      "take": "Federal judge rules CFTC unlawfully approved single-stock perpetual futures",
       "source": "decrypt",
       "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
     },
     {
+      "headline": "Hyperliquid\u2019s Wall Street Ambitions Clouded by US Perps Ruling",
+      "take": "Hyperliquid's Wall Street ambitions complicated by US perpetuals regulatory ruling",
+      "source": "bloomberg_crypto",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/hyperliquid-s-wall-street-ambitions-clouded-by-us-perps-ruling"
+    },
+    {
       "headline": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "take": "Argentina rules out crypto payments for citizenship during recession",
+      "take": "Argentina rules out cryptocurrency payments for citizenship during economic downturn",
       "source": "cointelegraph_regulation",
       "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
-      "take": "South Korea's FTC approves plan for crypto exchanges to hire market makers",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
-    },
-    {
-      "headline": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-      "take": "Major Bitcoin mining nation now mines exclusively for state control",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve"
-    },
-    {
-      "headline": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-      "take": "Clarity Act stalls as Washington crypto policy landscape faces uncertainty",
-      "source": "decrypt",
-      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change"
     }
   ]
 }

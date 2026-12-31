@@ -1,48 +1,53 @@
 {
-  "generated": "2026-12-31T06:41:46.693586+00:00",
-  "ts": 1798699306,
+  "generated": "2026-12-31T17:18:25.753212+00:00",
+  "ts": 1798737505,
   "market": [
     {
-      "headline": "Bitcoin Tops $51,000 Amid Signs of Consensus on Quantum Security",
-      "take": "Bitcoin reaches $51,000 as quantum security concerns drive market sentiment",
-      "source": "bloomberg_crypto",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security"
-    },
-    {
-      "headline": "Crypto\u2019s 2027 outlook: Bitcoin\u2019s recovery, quantum security and a $600 billion stablecoin market",
-      "take": "Stablecoin market projected to reach $600 billion by 2027",
+      "headline": "Ethereum Fell From 80% of RWA Volume to 14%. Here\u2019s Who Took It",
+      "take": "Ethereum's share of RWA volume dropped from 80% to 14% recently",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360"
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979"
     }
   ],
-  "business": [
-    {
-      "headline": "\u2018All done behind the scenes\u2019: Vitalik Buterin details Ethereum\u2019s planned switch to quantum-safe wallets",
-      "take": "Ethereum planning transition to quantum-resistant wallet infrastructure",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064"
-    }
-  ],
+  "business": [],
   "security": [
     {
-      "headline": "NSA names cryptographic algorithms at risk from AI advances",
-      "take": "NSA identifies cryptographic algorithms vulnerable to AI-powered attacks",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "take": "Bittensor developers missed security patch before 229,000 TAO theft occurred",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+    },
+    {
+      "headline": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "take": "Fake Android VPN app reportedly exposed crypto wallet private keys to attackers",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+    },
+    {
+      "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "take": "Ethereum researcher warns privacy protocol has $500M at risk, urges withdrawals",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
   "policy": [
     {
-      "headline": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "take": "Trump administration bans prediction market bets on war and death",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "take": "NSA urges urgent migration from elliptic-curve to post-quantum algorithms",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
     },
     {
-      "headline": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "take": "New York updates stablecoin regulations before GENIUS Act implementation",
+      "headline": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+      "take": "Cambodia detained North Korean over fraud linked to $1.2B bitcoin transfers",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079"
+    },
+    {
+      "headline": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "take": "Polish crypto firms seek licenses in Latvia amid MiCA regulatory delays",
       "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
     }
   ]
 }

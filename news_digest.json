@@ -1,22 +1,29 @@
 {
-  "generated": "2027-01-01T07:09:08.161346+00:00",
-  "ts": 1798787348,
+  "generated": "2027-01-01T17:33:29.796682+00:00",
+  "ts": 1798824809,
   "market": [
     {
-      "headline": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-      "take": "Riot Platforms gains while Coinbase and Strategy decline in 2026",
+      "headline": "Prediction market mania: Where do they go from here?",
+      "take": "Prediction market activity surges; unclear where sector heads next",
       "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911"
     }
   ],
   "business": [
     {
-      "headline": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-      "take": "Crypto VC funding down 40% in 2026, consolidating into larger rounds",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
+      "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "take": "Relay pauses operations after suspected eleven million dollar exploit",
+      "source": "cointelegraph_defi",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
     }
   ],
-  "security": [],
+  "security": [
+    {
+      "headline": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "take": "Bitcoin holdings may face quantum computing threats; tools available to assess",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"
+    }
+  ],
   "policy": []
 }

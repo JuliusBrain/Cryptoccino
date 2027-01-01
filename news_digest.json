@@ -1,29 +1,48 @@
 {
-  "generated": "2027-01-01T17:33:29.796682+00:00",
-  "ts": 1798824809,
+  "generated": "2027-01-01T23:49:16.646002+00:00",
+  "ts": 1798847356,
   "market": [
     {
+      "headline": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "take": "Crypto venture capital adapted to bear market conditions through liquid fund strategies",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126"
+    },
+    {
       "headline": "Prediction market mania: Where do they go from here?",
-      "take": "Prediction market activity surges; unclear where sector heads next",
+      "take": "Prediction markets surged in popularity; sustainability and direction remain uncertain",
       "source": "theblock",
       "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911"
     }
   ],
   "business": [
     {
-      "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "take": "Relay pauses operations after suspected eleven million dollar exploit",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+      "headline": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "take": "Early Bitcoin wallets from Satoshi era continue moving coins after years dormant",
+      "source": "decrypt",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026"
     }
   ],
   "security": [
     {
       "headline": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
-      "take": "Bitcoin holdings may face quantum computing threats; tools available to assess",
+      "take": "Bitcoin holders can now assess their exposure risk to quantum computing threats",
       "source": "decrypt",
       "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"
     }
   ],
-  "policy": []
+  "policy": [
+    {
+      "headline": "South Korea\u2019s landmark crypto bill stuck in limbo over two major sticking points",
+      "take": "South Korea's crypto bill stalled by unresolved disagreements on two key issues",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+    },
+    {
+      "headline": "New year, new Congress poised to crash crypto\u2019s party as Warren, Waters and Brown take charge",
+      "take": "New Congressional leadership signals potential regulatory pushback against crypto industry",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986"
+    }
+  ]
 }

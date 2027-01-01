@@ -1,78 +1,22 @@
 {
-  "generated": "2026-12-31T23:42:07.170948+00:00",
-  "ts": 1798760527,
+  "generated": "2027-01-01T07:09:08.161346+00:00",
+  "ts": 1798787348,
   "market": [
     {
       "headline": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-      "take": "Riot Platforms outperforms as Coinbase and Strategy decline in 2026",
+      "take": "Riot Platforms gains while Coinbase and Strategy decline in 2026",
       "source": "theblock",
       "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
-    },
-    {
-      "headline": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
-      "take": "Crypto VC funding dropped 40% with consolidation toward larger rounds",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
-    },
-    {
-      "headline": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-      "take": "Bitcoin could reach $99,000 in 2027 depending on Fed and quantum shifts",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
-    },
-    {
-      "headline": "Ethereum Fell From 80% of RWA Volume to 14%. Here\u2019s Who Took It",
-      "take": "Ethereum's RWA dominance fell from 80% to 14% amid market shifts",
-      "source": "theblock",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979"
     }
   ],
   "business": [
     {
-      "headline": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "take": "Treasury firms shifted capital from crypto tokens to AI data centers",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
-    },
-    {
-      "headline": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "take": "Latvia attracts Polish crypto firms seeking licenses amid MiCA delays",
-      "source": "cointelegraph_regulation",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss_tag_regulation&utm_campaign=rss_partner_inbound"
+      "headline": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "take": "Crypto VC funding down 40% in 2026, consolidating into larger rounds",
+      "source": "theblock",
+      "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118"
     }
   ],
-  "security": [
-    {
-      "headline": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "take": "Bittensor theft of 229,000 TAO followed unpatched security vulnerability",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
-    },
-    {
-      "headline": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-      "take": "Fake Android VPN app exposed users' crypto wallet private keys",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
-    },
-    {
-      "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "take": "Ethereum privacy protocol faces $500M withdrawal risk, researcher warns",
-      "source": "cointelegraph_defi",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-    }
-  ],
-  "policy": [
-    {
-      "headline": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
-      "take": "Senator questions Polymarket CEO over suspicious bets before Cuba strikes",
-      "source": "theblock",
-      "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102"
-    },
-    {
-      "headline": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-      "take": "Congress remains uncertain on passing Clarity Act for crypto regulation",
-      "source": "decrypt",
-      "link": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
-    }
-  ]
+  "security": [],
+  "policy": []
 }
